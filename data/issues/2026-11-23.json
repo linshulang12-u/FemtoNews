@@ -4,7 +4,7 @@
   "date": "2026-11-23",
   "window": [
     "2026-11-23",
-    "2026-11-28"
+    "2026-11-29"
   ],
   "articles": [
     {
@@ -276,6 +276,29 @@
         "Metals & Alloys"
       ],
       "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3103-s1068335626601858-ad4f7a",
+      "date": "2026-11-28",
+      "title": "Writing Waveguides in the Bulk of Silicate Glass Using Ultrashort Laser Pulses",
+      "authors": "A. E. Rupasov, A. V. Gorevoi, S. I. Kudryashov, M. S. Kovalev",
+      "institutions": [],
+      "journal": "Bulletin of the Lebedev Physics Institute",
+      "doi": "10.3103/s1068335626601858",
+      "url": "https://doi.org/10.3103/s1068335626601858",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Glass & Silica"
+      ],
+      "glyph": "waveguide",
       "summary": "",
       "why": "",
       "pick": false,
@@ -1458,6 +1481,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-ejor-2026-11-023-4e4e1e",
+      "date": "2026-11-01",
+      "title": "Resource and precedence-constrained parallel machine scheduling with uncertain processing times: Formulations and a logic-based benders decomposition approach",
+      "authors": "Changxin Cao, Zhenzhen Zhang, Roberto Baldacci",
+      "institutions": [],
+      "journal": "European Journal of Operational Research",
+      "doi": "10.1016/j.ejor.2026.11.023",
+      "url": "https://doi.org/10.1016/j.ejor.2026.11.023",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "https-europepmc-org-article-pmc-pmc13805952-c55369",
       "date": "2026-10-31",
       "title": "Femtosecond Laser 3D Dynamic Focusing Technology–Mirror Sandblasting and Polishing Combined Process of Monocrystalline Silicon Microlens Array Research",
@@ -1542,5 +1587,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
