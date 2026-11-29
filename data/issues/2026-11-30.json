@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-30",
+  "number": 5,
+  "date": "2026-11-30",
+  "window": [
+    "2026-11-30",
+    "2026-11-30"
+  ],
+  "articles": [
+    {
+      "id": "10-3103-s1068335626601470-778bc2",
+      "date": "2026-11-28",
+      "title": "Lamellar Laser-Induced Graphitized Structures on the Surface of CVD Diamond: Structures, Models, and Functional Electrical Conductivity Characteristics",
+      "authors": "Д. Н. Бухаров, A. O. Kucherik, Anton S. Chernikov, Anastasia Lelekova",
+      "institutions": [
+        "Vladimir State University"
+      ],
+      "journal": "Bulletin of the Lebedev Physics Institute",
+      "doi": "10.3103/s1068335626601470",
+      "url": "https://doi.org/10.3103/s1068335626601470",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Sources & Systems",
+        "Diamond",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "source",
+      "summary": "We report the results of the laser synthesis of graphitized regions on the surface of CVD diamond fabricated using a femtosecond laser system. The laser processing technology involved varying the radiation pulse energy and the scanning speed of the focal point across the surface. The resulting structures were investigated using Raman spectroscopy with mapping, enabling an assessment of the diamond-to-graphite phase transition in the context of the resulting topology. A diffusion-based structural model was proposed for the obtained samples. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-11-30"
+}
