@@ -4,9 +4,134 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-11-30"
+    "2026-12-01"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-ijthermalsci-2026-111547-f92e83",
+      "date": "2027-04-01",
+      "title": "Energy deposition and thermal confinement in BF33 borosilicate glass under femtosecond laser irradiation",
+      "authors": "Xintian Cai, Ao Li, Jing Sun, Jian Cheng, Qing Peng, Sheng Liu",
+      "institutions": [],
+      "journal": "International Journal of Thermal Sciences",
+      "doi": "10.1016/j.ijthermalsci.2026.111547",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111547",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Glass & Silica"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-622934-deb60f",
+      "date": "2026-11-30",
+      "title": "Femtosecond Laser-Induced Transfer Enables Controllable Halide Exchange for Multicolor Perovskite Patterning",
+      "authors": "Zhikun ji, Zhao-Yun Quan, Jian Yang, Yue-Feng Liu, Jing Feng",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.622934",
+      "url": "https://doi.org/10.1364/ol.622934",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Thin Films & 2D Materials",
+        "Perovskites & 2D"
+      ],
+      "glyph": "film",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-mi17121396-b0f2fc",
+      "date": "2026-11-30",
+      "title": "Directional Counterball Wear on Femtosecond Laser-Textured Cemented Carbide in Dry Sliding",
+      "authors": "Ruisheng Tong, Xiang Chen, Mengcheng Gong, Huan Yang, Meng Wang, Chunbo Li, Zhixing Zhang, Jide Han",
+      "institutions": [
+        "Sino-German College of Intelligent Manufacturing"
+      ],
+      "journal": "Micromachines",
+      "doi": "10.3390/mi17121396",
+      "url": "https://doi.org/10.3390/mi17121396",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "Cemented carbide tool texturing is widely studied to reduce adhesion and friction at the chip–tool interface, yet textured tools are usually judged by their own wear and friction coefficient, whereas the damage imposed on the softer mating component is often the limiting factor in many tribological pairs. This work therefore evaluates counterball wear on textured cemented carbide under dry reciprocating sliding, establishing a complete experimental chain from femtosecond laser processing to groove geometry and then to direction-dependent wear. Grooves were fabricated on YW2 cemented carbide using a femtosecond laser. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-nano16231564-2d586a",
+      "date": "2026-11-30",
+      "title": "Ball Milling of Coffee Chaff Powder for Improved Conductivity of Biomass-Derived Laser-Induced Graphene",
+      "authors": "Ha Seong Joo, Woo Yeon Shim, Seoung Heon Lee, Ha Eun Choi, Srinivasan Arthanari, Huseng Lee, June Sik Hwang",
+      "institutions": [
+        "Gyeongsang National University (GNU)",
+        "School of Sciences and Humanities",
+        "Chungnam National University (CNU)"
+      ],
+      "journal": "Nanomaterials",
+      "doi": "10.3390/nano16231564",
+      "url": "https://doi.org/10.3390/nano16231564",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Ultrafast Sources & Systems",
+        "Glass & Silica"
+      ],
+      "glyph": "carbon",
+      "summary": "Laser-induced graphene (LIG) from biomass offers a chemical-free route to conductive carbon, but powder precursors often yield heterogeneous films with high sheet resistance. Coffee chaff, the lignin-rich silverskin released during roasting, remains far less studied than spent coffee grounds as an LIG precursor. The chaff was refined with a custom-built roller-type ball mill and converted into LIG on glass with a 1064 nm nanosecond fiber laser. Ball milling reduced the median particle size from 72.0 to 24.0 μm and the fraction of particles larger than 100 μm from 38.8 to 3.0 vol%. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adhm-72021-fe8452",
+      "date": "2026-11-29",
+      "title": "3D-Printing Meets Spheroid Technology: A Hybrid Approach to Recapitulate Glioblastoma Core-Edge Heterogeneity",
+      "authors": "Barin N, Bremer CSD, Olivari A, Head R, de Wit M, Lamfers MLM, Balcioglu HE, French PJ, Accardo A",
+      "institutions": [
+        "Delft University of Technology",
+        "Erasmus MC Cancer Institute"
+      ],
+      "journal": "Advanced healthcare materials",
+      "doi": "10.1002/adhm.72021",
+      "url": "https://doi.org/10.1002/adhm.72021",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Polymers & Resins",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "tpp",
+      "summary": "Glioblastoma (GB) is a highly infiltrative brain tumor with a dense core and invasive edge cells that migrate into surrounding tissue, often along blood vessels. High failure rates of clinical trials highlight the need for more physiologically relevant preclinical models. To recapitulate core-edge heterogeneity, a 3D scaffold-based system was combined with precise spheroid injection to develop an in vitro model featuring a dense core surrounded by capillary-like structures guiding cell migration. The scaffold architecture was fabricated by two-photon polymerization and included a central cavity for positioning GB cell spheroids using a robotic microinjector. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
     {
       "id": "10-3103-s1068335626601470-778bc2",
       "date": "2026-11-28",
@@ -32,8 +157,171 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012005-2413cf",
+      "date": "2026-10-01",
+      "title": "Femtosecond Laser Patterning of Metallized Curved Polymer Surfaces Using Surface-Tracked Toolpaths",
+      "authors": "Stephen M. Schultz, Gregory N. Nielson, Christopher Chinh, Bradley Ferguson",
+      "institutions": [
+        "Brigham Young University"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012005",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012005",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metals & Alloys"
+      ],
+      "glyph": "pulse",
+      "summary": "Surface-tracked femtosecond laser ablation fabricated metal features as small as 6 µm on curved soft contact lenses, maintaining focus within a ±1.77 µm tolerance while patterning nonplanar polymer surfaces.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012127-13c8b5",
+      "date": "2026-10-01",
+      "title": "Long-term Annealing and Stability at High Temperature of Femtosecond Laser Sapphire Fiber Bragg Grating",
+      "authors": "Antoine Bourel, Thomas Blanchet, Léo Colliard, Geraud Bouwmans, Sylvain Magne, Guillaume Laffont",
+      "institutions": [
+        "Université Paris-Saclay",
+        "Université de Lille"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012127",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012127",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fiber Gratings & Devices",
+        "Glass & Silica"
+      ],
+      "glyph": "fiber",
+      "summary": "We report on the thermal stability of phase-mask femtosecond photowritten Fiber Bragg Gratings in sapphire fibers at temperature up to 1500°C. Passive spectral smoothing via 70 m multimode silica fiber enabled reliable Bragg wavelength tracking across the full temperature range. The interrogation setup was first validated through repeated thermal cycle up to 1500°C. The same configuration was then used to monitor a continuous temperature hold at 1500°C over a month.",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012052-9a2a4b",
+      "date": "2026-10-01",
+      "title": "Femtosecond-Laser-Inscribed Mach-Zehnder Interferometer in a Multicore Fiber for Temperature Sensing",
+      "authors": "Lucía Arques, Elham Nazemosadat, David Barrera, Tina Eschrich, Javier Madrigal, Elena Lorente, Salvador Sales",
+      "institutions": [
+        "Universitat Politècnica de València",
+        "Leibniz Institute of Photonic Technology (IPHT)"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012052",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012052",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Sensing"
+      ],
+      "glyph": "waveguide",
+      "summary": "A femtosecond-laser-inscribed Mach-Zehnder interferometer integrated in a multicore fiber is demonstrated for temperature sensing, exhibiting a high sensitivity of 352.3 pm/ºC and enabling compact, multiplexable sensing through coupling between laser-written waveguides and fiber cores.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012017-e36940",
+      "date": "2026-10-01",
+      "title": "Nested Dual-Cavity Refractive Index Sensor Combining Selective Chemical Etching and Fiber Bragg Gratings",
+      "authors": "David Barrera, Elena Lorente, Emanuele de Cristofaro, Lucía Arques, Elham Nazemosadat, Javier Madrigal, Salvador Sales",
+      "institutions": [
+        "Universitat Politècnica de València",
+        "University of Sannio"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012017",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012017",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fiber Gratings & Devices",
+        "Selective Etching & Microfluidics",
+        "Sensing"
+      ],
+      "glyph": "fiber",
+      "summary": "We present a refractive index sensor in a multi-core fiber that combines two femtosecond-laser microfabrication techniques. The sensor consists of two nested cavities formed by fiber Bragg gratings and a selectively etched micro-cavity.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1742-6596-3341-1-012116-aa614e",
+      "date": "2026-10-01",
+      "title": "Oil-free fabrication of Bragg gratings in coated fibers using adaptive optics",
+      "authors": "Zipei Song, Tongyu Liu, Mohan Wang, Patrick S. Salter, Martin J. Booth, Julian A. J. Fells",
+      "institutions": [
+        "University of Oxford"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3341/1/012116",
+      "url": "https://doi.org/10.1088/1742-6596/3341/1/012116",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fiber Gratings & Devices",
+        "Laser-Induced Graphene & Carbon",
+        "Beam Shaping & SLM",
+        "Polymers & Resins"
+      ],
+      "glyph": "fiber",
+      "summary": "We demonstrate oil-free femtosecond laser inscription of fiber Bragg gratings in both polyacrylate- and polyimide-coated fibers. A spatial light modulator is used adaptively to apply aberration correction.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s12886-026-05308-4-74522e",
+      "date": "2026-09-07",
+      "title": "Efficacy and safety of five femtosecond laser platforms in cataract surgery: a network meta-analysis informing platform-specific clinical decision-making",
+      "authors": "Zhang G, Luo H, Yang Y, Guo Y, Wang B, He J, Li G, Feng R, Yin L, Qu C",
+      "institutions": [
+        "Affiliated Hospital of Southwest Jiaotong University",
+        "Sichuan Provincial People's Hospital",
+        "Mianyang Wanjiang Ophthalmic Hospital"
+      ],
+      "journal": "BMC ophthalmology",
+      "doi": "10.1186/s12886-026-05308-4",
+      "url": "https://doi.org/10.1186/s12886-026-05308-4",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Biological Tissue",
+        "Ophthalmology & Dentistry",
+        "Reviews"
+      ],
+      "glyph": "pulse",
+      "summary": "To compare the efficacy and safety of five femtosecond laser platforms (FLPs) in femtosecond laser-assisted cataract surgery (FLACS) and guide clinical selection. Systematic searches (PubMed, Cochrane Library, Web of Science, Embase, ClinicalTrials.gov, Chinese databases) identified randomized controlled trials and cohort studies (from January 2009 to May 2024) on FLACS for age-related cataracts. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1186-s12886-026-05308-4-74522e.jpg",
+        "kind": "figure",
+        "credit": "CC BY · via link.springer.com"
+      },
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
