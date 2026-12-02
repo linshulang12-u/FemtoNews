@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-02"
   ],
   "articles": [
     {
@@ -22,6 +22,360 @@
         "Glass & Silica"
       ],
       "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117177-bd826a",
+      "date": "2027-03-01",
+      "title": "Recent advances in anti-counterfeiting technology using femtosecond laser processing of silica glass-based biomimetic micro- and nanostructures",
+      "authors": "Guangyu Yang, Fang Li, Sijia Liu, Yuxin Fan, Jiabao Zeng, Zhe Lei",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117177",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117177",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Optical Data Storage",
+        "Glass & Silica",
+        "Imaging & Displays",
+        "Reviews"
+      ],
+      "glyph": "storage",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117207-8b8262",
+      "date": "2027-03-01",
+      "title": "Direct laser writing of phase change VO2-based RF shunt switch",
+      "authors": "Hemadri Bandhu, Abhishek Mishra, Amit Verma",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117207",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117207",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117188-5aeb04",
+      "date": "2027-02-01",
+      "title": "Chemical-assisted laser direct writing of superhydrophobic hierarchical graphene surface for enhanced heat transfer and anti-icing",
+      "authors": "Jianqiang He, Haozhe Chang, Peng Wang, Chang Li, Wenjun Tong, Hongrui Sun, Guojun Zhang, Zhen Zhang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117188",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117188",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Perovskites & 2D",
+        "Thermal Management"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117066-a66b0c",
+      "date": "2027-02-01",
+      "title": "Laser-induced graphene photodetectors: laser processing, structure–property relationships, and device performance",
+      "authors": "Sajjad Amoopour, Fatemeh Saeedi, Reza Ansari",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117066",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117066",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-jot-93-000248-a5b502",
+      "date": "2026-12-02",
+      "title": "Laser method for protecting aluminum alloy against mineral deposits",
+      "authors": "Maxim A. Mikhalevich, Evgenia A. Davydova, Snezhana I. Zhukova, Victoria R. Petrova, Roman R. Suslov, Alena I. Grishina, Mikhail K. Moskvin, Galina V. Romanova",
+      "institutions": [
+        "ITMO University"
+      ],
+      "journal": "Journal of Optical Technology",
+      "doi": "10.1364/jot.93.000248",
+      "url": "https://doi.org/10.1364/jot.93.000248",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "Subject of study. The effect of laser microstructuring of a duralumin surface on reducing mineral-deposit formation is comprehensively investigated. Aim of study. The study aims to develop a laser method for protecting AMtsM aluminum alloy against mineral deposits. Method. The developed method is based on the effects of the geometric parameters of laser-induced microstructures and wetting state of the aluminum-alloy surface on the degree of mineral-deposit formation. Main results. Forming periodic microreliefs followed by chemical hydrophobization enables a stable Cassie–Baxter wetting state. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-jot-93-000254-769600",
+      "date": "2026-12-02",
+      "title": "Formation of topological microfluidic elements on the surface of a metal mold by laser micromachining",
+      "authors": "Valeriĭ V. Lavrinenko, Olga S. Gribovskaya, Anastasia V. Vasilieva, Roman A. Kurenkov, Alena Yu. Gagarina, Sergeĭ A. Tarasov, Dmitriĭ A. Kozodaev",
+      "institutions": [
+        "V. I. Ulyanov (Lenin) St. Petersburg State Electrotechnical University LETI"
+      ],
+      "journal": "Journal of Optical Technology",
+      "doi": "10.1364/jot.93.000254",
+      "url": "https://doi.org/10.1364/jot.93.000254",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Precision Micromachining & Trimming",
+        "Metals & Alloys"
+      ],
+      "glyph": "etch",
+      "summary": "Subject of study. Formation of a microfluidic topology on the surface of a stainless-steel plate by laser micromachining under near-infrared irradiation is investigated. Systems based on microfluidic topologies enable the control of fluid flows on a micrometer scale, making them beneficial for a number of research tasks in medicine, chemistry, and biology. Aim of study. The aim is to identify laser-treatment modes that enable the formation of model microchannels on a stainless-steel surface and to evaluate the surface roughness parameter R a and factors influencing its change. Method. Laser ablation is used as the main method. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-smtd-71272-946233",
+      "date": "2026-12-01",
+      "title": "Quinoid-Rich PEDOT:PSS-Derived Laser-Induced Graphene Enabling Monolithic Organic Electrochemical Transistors for Bioelectronics",
+      "authors": "Kim C, Kwon S, Choi H, Park SC, Lee JH, Shin T, Yeo WH, Ahn JH",
+      "institutions": [
+        "Chungnam National University",
+        "Hanbat National University",
+        "Daegu Gyeongbuk Institute of Science and Technology (DGIST)"
+      ],
+      "journal": "Small methods",
+      "doi": "10.1002/smtd.71272",
+      "url": "https://doi.org/10.1002/smtd.71272",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins",
+        "Integrated Photonics & Telecom"
+      ],
+      "glyph": "carbon",
+      "summary": "Bioelectronic interfaces combining efficient electrical coupling, low contact resistance, and multifunctional sensing are essential for next-generation wearable and skin-interfaced bioelectronics. However, conventional top-down integration of conductive polymers and graphene often suffers from interfacial discontinuities and structural mismatch at heterogeneous interfaces, limiting charge transport and device performance. Here, we report a monolithic quinoid-rich poly(3,4-ethylenedioxythiophene)/laser-induced graphene (QP-LIG) heterostructure fabricated via in-situ photothermal conversion, where EG-associated structural reorganization facilitates laser-induced graphitization. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-38124-ijisrt-26nov1102-911a32",
+      "date": "2026-12-01",
+      "title": "Odd–Even Burst Parity for Predicting Femtosecond Laser Breakthrough Time at Unseen Pulse Counts in Aluminum and Copper Foils",
+      "authors": "Sami Shadman Sakib Md, Mehedy Abdul Mukit Al, Hassan Md Hasibul, Xie Ying Li, Nahid Hasan Rupok",
+      "institutions": [],
+      "journal": "International Journal of Innovative Science and Research Technology",
+      "doi": "10.38124/ijisrt/26nov1102",
+      "url": "https://doi.org/10.38124/ijisrt/26nov1102",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys"
+      ],
+      "glyph": "drill",
+      "summary": "MHz-burst femtosecond lasers ablate with an efficiency that alternates between odd and even numbers of pulses per burst. This article tests whether it improves the prediction of breakthrough time at pulse counts absent from training. Public percussion-drilling measurements on 50-μm aluminum and copper foils (300 fs, 1030 nm, 42-MHz intra-burst rate) are used, with one pulse count held out at a time.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1361-6439-aec88b-cd7dc7",
+      "date": "2026-12-01",
+      "title": "Direct laser-written polymer MEMS resonators with integrated transducers",
+      "authors": "Hagen Gress, M. Çağatay Karakan, Kamil L Ekinci",
+      "institutions": [
+        "Boston University"
+      ],
+      "journal": "Journal of Micromechanics and Microengineering",
+      "doi": "10.1088/1361-6439/aec88b",
+      "url": "https://doi.org/10.1088/1361-6439/aec88b",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "drill",
+      "summary": "Owing to their large functional volume and tunable chemistry, polymeric micromechanical resonators are particularly attractive for sensing applications requiring high sensitivity and selectivity. One of the remaining bottlenecks in translating these resonators into practical technologies is the robust integration of electromechanical transducers for reliable actuation and readout. In this work, stencil masks are printed together with doubly-clamped beam resonators using direct laser writing, enabling conductive electrodes for electrothermal actuation and piezoresistive detection to be defined by a single gold deposition step without sacrificial etching or alignment processes. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-micromechanics-and-microengineering.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Micromechanics and Microengineering"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-sna-2026-118876-e75e92",
+      "date": "2026-12-01",
+      "title": "Selective Laser-Induced Etching: A Metastable-State Engineering Perspective",
+      "authors": "Songxiang Ji, Chunyan Yin, Shuai Gao, Litao Sun, Guangbin Dou",
+      "institutions": [],
+      "journal": "Sensors and Actuators A: Physical",
+      "doi": "10.1016/j.sna.2026.118876",
+      "url": "https://doi.org/10.1016/j.sna.2026.118876",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Reviews"
+      ],
+      "glyph": "etch",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-surfin-2026-111443-503c6b",
+      "date": "2026-12-01",
+      "title": "Silver decorated GaN nanocomposite by Laser Ablation in Liquid and Hydrothermal Method",
+      "authors": "Rawan B. Fadhil, Evan T. Salim, Subash C.B. Gopinath, Motahher A. Qaeed",
+      "institutions": [],
+      "journal": "Surfaces and Interfaces",
+      "doi": "10.1016/j.surfin.2026.111443",
+      "url": "https://doi.org/10.1016/j.surfin.2026.111443",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Nanoparticles & Ablation in Liquids",
+        "SiC & Wide-Bandgap"
+      ],
+      "glyph": "nano",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00339-026-10568-4-ef49b0",
+      "date": "2026-12-01",
+      "title": "Laser-induced surface structuring of silicon for enhanced antibacterial performance of silver thin films",
+      "authors": "Lynda Lounis, Barthélemy Aspe, Pierre Birnal, Hervé Rabat, Loïc Gimenez, Arnaud Stolz, Fabienne Brulé-Morabito, Anne-Lise Thomann, Eric Millon, Nadjib Semmar",
+      "institutions": [],
+      "journal": "Applied Physics A",
+      "doi": "10.1007/s00339-026-10568-4",
+      "url": "https://doi.org/10.1007/s00339-026-10568-4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Thin Films & 2D Materials",
+        "Silicon & Semiconductors",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/applied-physics-a.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Applied Physics A"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120492-43a555",
+      "date": "2026-12-01",
+      "title": "Intelligent flexible electrochemical sensor: Ti3C2TX nanosheet-functionalized laser-induced graphene electrode coupled with machine learning for highly sensitive and selective detection of bisphenol A and estradiol",
+      "authors": "Yao Meng, Yongrui Zhu, Yanlin Qu, Jiaming Guo, Xunqi Tu, Jizan Liu, Jing Li, Xiaoying Lin, Tao Guo",
+      "institutions": [],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120492",
+      "url": "https://doi.org/10.1016/j.microc.2026.120492",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "AI & Process Optimization",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-biosx-2026-100852-f3cfaa",
+      "date": "2026-12-01",
+      "title": "Discriminative sensing in blood for apo- and holo- retinol binding protein 4 using aptamer functionalized laser-induced graphene interdigitated electrodes",
+      "authors": "Manova Santhosh Yesupatham, Murad Jamalieh, Daniel Gruber, Jan-Christoph Walter, Benedikt Miegel, Shantanu Sanjay Sangam, Abdellah Hambli, Adriana Hvizdošová Annušová, Matej Mičušík, Matúš Mat’ko, Xavier Libouton, Jean-Luc Gala, Omar Nyabi, Chiara Pastorio, Guillermo Gosálbez, Frank Kirchhoff, Rabah Boukherroub, Markus Bohrer, Ann-Kathrin Kissmann, Frank Rosenau et al.",
+      "institutions": [],
+      "journal": "Biosensors and Bioelectronics: X",
+      "doi": "10.1016/j.biosx.2026.100852",
+      "url": "https://doi.org/10.1016/j.biosx.2026.100852",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
       "summary": "",
       "why": "",
       "pick": false,
@@ -99,6 +453,87 @@
       ],
       "glyph": "carbon",
       "summary": "Laser-induced graphene (LIG) from biomass offers a chemical-free route to conductive carbon, but powder precursors often yield heterogeneous films with high sheet resistance. Coffee chaff, the lignin-rich silverskin released during roasting, remains far less studied than spent coffee grounds as an LIG precursor. The chaff was refined with a custom-built roller-type ball mill and converted into LIG on glass with a 1064 nm nanosecond fiber laser. Ball milling reduced the median particle size from 72.0 to 24.0 μm and the fraction of particles larger than 100 μm from 38.8 to 3.0 vol%. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1039-d6cc06281d-a67ea0",
+      "date": "2026-11-30",
+      "title": "Screen-printed, self-powered humidity sensor based on a PVA-silk fibroin/LiCl hydrogel and laser-induced graphene for respiratory monitoring",
+      "authors": "Chen Y, Sun W, Wang L, Li W, Wang S, Chen X, Pan Y, Jiang Y",
+      "institutions": [
+        "Nanjing Tech University",
+        "Yangtze River Pharmaceutical Group (China)"
+      ],
+      "journal": "Chemical communications (Cambridge, England)",
+      "doi": "10.1039/d6cc06281d",
+      "url": "https://doi.org/10.1039/d6cc06281d",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins",
+        "Energy & Batteries"
+      ],
+      "glyph": "carbon",
+      "summary": "A battery-free self-powered potentiometric humidity sensor was fabricated on fabric by combining laser-induced graphene with a PVA-silk fibroin (SF)/LiCl hydrogel. It operates over 6-98% RH with response/recovery of 0.1 s/57.32 s, hysteresis of 5.24%, and good repeatability and long-term stability, enabling real-time respiratory monitoring on a face mask.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/chemical-communications-cambridge-england.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Chemical communications (Cambridge, England)"
+      },
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1364-oe-614621-8615e4",
+      "date": "2026-11-30",
+      "title": "Feasibility study of laser parameter estimation from high-order harmonic spectra using an input-dependent gated multilayer perceptron",
+      "authors": "Tomoya Mizuno, Takaya Ozaki, Minoru Komatsu",
+      "institutions": [
+        "Anan National College of Technology"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.614621",
+      "url": "https://doi.org/10.1364/oe.614621",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal & Burst Control"
+      ],
+      "glyph": "burst",
+      "summary": "We propose a machine-learning framework based on a gated multilayer perceptron (MLP) for simultaneously retrieving the peak electric-field amplitude, the pulse duration, and the carrier-envelope phase (CEP) of few-cycle laser pulses from high-order harmonic generation spectra. Trained on simulated spectra for pulse durations between 1.5 and 2 optical cycles, the gated MLP achieves R 2 ≥ ~0.994 for the amplitude and the duration, slightly outperforming a conventional MLP, and an ambiguity-aware mean absolute CEP error below 1 ∘ in all five runs, where the CEP is determined up to the π ambiguity inherent to centrosymmetric targets. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-21315-jps2026-37-3-2-489f81",
+      "date": "2026-11-30",
+      "title": "Forecasting and Characterisation of Femtosecond Laser- Induced Tracks in Silver-Containing Zinc Phosphate Glass Using Random Forest",
+      "authors": "Hayder Ayyed Naser, Salim Oudah Mezan, Mohammed Zorah Hassan",
+      "institutions": [
+        "Imam Alkadhim University College",
+        "Studies AL-Muthanna Centre"
+      ],
+      "journal": "Journal of Physical Science",
+      "doi": "10.21315/jps2026.37.3.2",
+      "url": "https://doi.org/10.21315/jps2026.37.3.2",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spatiotemporal & Burst Control",
+        "Glass & Silica"
+      ],
+      "glyph": "burst",
+      "summary": "This research presents an analytical development that integrates previously published ex-perimental data 20 on the formation of tracks produced by ultrashort laser writing using a ytterbium-doped potassium gadolinium tungstate (Yb:KGW) laser (1,030 nm, 180 fs) in sil-ver-containing zinc phosphate glass (8Ag₂O–53ZnO–39P₂O₅ mol%) with a predictive model based on the Random Forest algorithm. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -323,5 +758,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

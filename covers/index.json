@@ -143,5 +143,10 @@
     "src": "covers/international-ophthalmology.jpg",
     "kind": "cover",
     "credit": "Journal cover · International Ophthalmology"
+  },
+  "chemical communications (cambridge, england)": {
+    "src": "covers/chemical-communications-cambridge-england.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Chemical communications (Cambridge, England)"
   }
 }
