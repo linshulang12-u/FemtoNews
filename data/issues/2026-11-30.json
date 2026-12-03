@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-02"
+    "2026-12-03"
   ],
   "articles": [
     {
@@ -174,6 +174,56 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-83043-y-be8a0e",
+      "date": "2026-12-02",
+      "title": "Investigation of tuning light output of scintillation crystals by femtosecond laser direct writing V-microgrooves",
+      "authors": "Jie Wang, Yang Liu, Ji Huang, Misheng Liang, Quan Hong, Jingjing Zhang, Zijie Dai, Pengfei Li",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-83043-y",
+      "url": "https://doi.org/10.1038/s41598-026-83043-y",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1361-6463-aec967-9884ae",
+      "date": "2026-12-02",
+      "title": "Numerical modeling for femtosecond laser processing",
+      "authors": "Tomohito Otobe, Yusuke Ito, Kenichi L Ishikawa",
+      "institutions": [
+        "The University of Tokyo"
+      ],
+      "journal": "Journal of Physics D: Applied Physics",
+      "doi": "10.1088/1361-6463/aec967",
+      "url": "https://doi.org/10.1088/1361-6463/aec967",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spatiotemporal & Burst Control"
+      ],
+      "glyph": "burst",
+      "summary": "Femtosecond laser processing involves strongly nonlinear and nonequilibrium dynamics that connect optical- eld propagation, electronic excitation, heat transport, phase transition, material removal, melt ow, and resolidi cation over widely separated time and length scales. This topical review discusses how numerical models at di erent levels of description|from microscopic electronic-response theories to atomistic, continuum, and process-scale simulations|can be connected to describe this cascade. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-physics-d-applied-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Physics D: Applied Physics"
+      },
       "source": "crossref"
     },
     {
@@ -384,6 +434,58 @@
       "source": "crossref"
     },
     {
+      "id": "10-3390-eng7120678-53b704",
+      "date": "2026-12-01",
+      "title": "532 nm Femtosecond Laser Polishing of Silicon Nitride Ceramics: Surface Roughness Evolution, Post-Annealing Hardness Recovery and Process Optimization",
+      "authors": "Jian Huang, Xiaojun Tan, Min Li, Monsak Pimsarn, Naoki Maruyama, Thiri Shoon Wai, Masafumi Hirota, Suriya Chokphoemphun, Smith Eiamsa-ard",
+      "institutions": [
+        "Mahanakorn University of Technology",
+        "Sino-German College of Intelligent Manufacturing",
+        "School of Engineering"
+      ],
+      "journal": "Eng",
+      "doi": "10.3390/eng7120678",
+      "url": "https://doi.org/10.3390/eng7120678",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Hard & Brittle Materials",
+        "AI & Process Optimization",
+        "Ceramics & Coatings",
+        "Imaging & Displays"
+      ],
+      "glyph": "dicing",
+      "summary": "Silicon nitride (Si3N4) ceramics possess high hardness and brittleness, rendering precision surface finishing exceptionally challenging. In this study, a 532 nm green femtosecond laser combined with post-laser thermal annealing was employed to process ground Si3N4 substrates across seventy systematically varied conditions (laser power: 20–100% of 30 W, scanning speed: 20–100 mm/s, repetition frequency: 50–1000 kHz). The results demonstrate that, within the investigated power-adapted parameter windows, laser power acts as the primary factor governing surface roughness (Sa) and microhardness evolution, coupled with pulse overlap and repetition frequency. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jmst-2026-11-047-2b9d67",
+      "date": "2026-12-01",
+      "title": "Flash femtosecond laser heating of multifunctional graphene/perovskite quantum dots for intelligent encryption",
+      "authors": "Bin Zhou, Jianqiang Xiao, Kai Yin, Tingni Wu, Hao Song, Lingxiao Wang, Jun He, Ji-an Duan, Fan Zhang, Sergey Makarov",
+      "institutions": [],
+      "journal": "Journal of Materials Science &amp; Technology",
+      "doi": "10.1016/j.jmst.2026.11.047",
+      "url": "https://doi.org/10.1016/j.jmst.2026.11.047",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Thin Films & 2D Materials",
+        "Perovskites & 2D"
+      ],
+      "glyph": "film",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-ol-622934-deb60f",
       "date": "2026-11-30",
       "title": "Femtosecond Laser-Induced Transfer Enables Controllable Halide Exchange for Multicolor Perovskite Patterning",
@@ -539,6 +641,32 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jddst-2026-109210-0f4e60",
+      "date": "2026-11-30",
+      "title": "Bypassing the mould: Vat photopolymerisation strategies for personalised dissolving microneedles, from rapid tooling to direct pharmaceutical printing",
+      "authors": "Rutuja N. Meshram, Dimitrios A. Lamprou",
+      "institutions": [
+        "Queen's University Belfast"
+      ],
+      "journal": "Journal of Drug Delivery Science and Technology",
+      "doi": "10.1016/j.jddst.2026.109210",
+      "url": "https://doi.org/10.1016/j.jddst.2026.109210",
+      "oa": true,
+      "license": "CC BY-NC",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Polymers & Resins",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "tpp",
+      "summary": "Dissolving microneedles (DMNs) offer a minimally invasive route for transdermal drug delivery; however, their manufacture remains dominated by multistep micromoulding. Vat photopolymerisation (VPP), including stereolithography, digital light processing, masked stereolithography and continuous photopolymerisation variants, provides a digitally controlled alternative capable of rapid geometric modification and, in direct configurations, elimination of the mould; two-photon polymerisation (2PP) is considered separately as a high-resolution multiphoton direct-writing strategy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1002-adhm-72021-fe8452",
@@ -758,5 +886,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
