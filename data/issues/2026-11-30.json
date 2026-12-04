@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-03"
+    "2026-12-04"
   ],
   "articles": [
     {
@@ -119,6 +119,105 @@
       ],
       "glyph": "carbon",
       "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsami-6c19407-c3a99a",
+      "date": "2026-12-03",
+      "title": "Nonthermal Melting under Ultrafast Laser Excitation: Mechanisms, Control, and Implications for Materials Processing",
+      "authors": "Soleimani M, Peng P, Zhou YN",
+      "institutions": [
+        "University of Waterloo",
+        "Centre for Advanced Materials Joining"
+      ],
+      "journal": "ACS applied materials & interfaces",
+      "doi": "10.1021/acsami.6c19407",
+      "url": "https://doi.org/10.1021/acsami.6c19407",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Diagnostics & Pump-Probe",
+        "Reviews"
+      ],
+      "glyph": "weld",
+      "summary": "Ultrafast laser excitation can destabilize crystalline order by modifying interatomic forces before electron-lattice equilibration. However, distinguishing electronically initiated structural instability from rapid thermal melting remains challenging because both mechanisms can evolve on overlapping timescales. This Perspective examines the mechanisms, experimental identification, and material dependence of nonthermal melting, emphasizing excitation-induced bond weakening, phonon dynamics, and coupled electronic-thermal responses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1093-epl-afdag056-7ec901",
+      "date": "2026-12-03",
+      "title": "A compact coupled density–energy model for femtosecond laser-induced breakdown in dielectrics",
+      "authors": "Boultif Oussama",
+      "institutions": [
+        "Laboratory of Physics of Radiations and their Interactions with Matter (LRPRIM)"
+      ],
+      "journal": "Europhysics Letters",
+      "doi": "10.1093/epl/afdag056",
+      "url": "https://doi.org/10.1093/epl/afdag056",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Glass & Silica"
+      ],
+      "glyph": "pulse",
+      "summary": "The optical breakdown of fused silica under femtosecond laser pulses results from the competition between generation, heating, multiplication, and loss of free electrons. We propose a compact dynamical model of two coupled equations for the free-electron density and the mean electron kinetic energy. Photoionization is described by Keldysh theory, impact ionization by Thornber’s law, and electron heating by Drude collisional absorption. Two loss mechanisms are included: ultrafast relaxation and Auger recombination. Ultrafast relaxation limits electron accumulation from the early stages of plasma growth, whereas Auger recombination becomes significant mainly at high densities. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-prj-613517-41822a",
+      "date": "2026-12-03",
+      "title": "Dual-Eccentric Spring-Structured Fiber-Tip Magnetic-Field Probe Fabricated via Femtosecond Laser Two-Photon Polymerization",
+      "authors": "Xiangshuo Shang, Chang-Xu Li, Xue-Hong Fu, Wei-Jian Zhong, Dong-Dong Han, Yonglai Zhang",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.613517",
+      "url": "https://doi.org/10.1364/prj.613517",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Fiber Gratings & Devices",
+        "Polymers & Resins"
+      ],
+      "glyph": "tpp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-78280-0-a8e0e5",
+      "date": "2026-12-03",
+      "title": "High-speed X-ray imaging of borehole geometry formation during deep ultrafast laser percussion drilling using spatially shaped beams",
+      "authors": "Robin Klöpfer, Tobias Spieth, Felix Teufel, Michael Haas, Tobias Florian, Christoph Spurk, Alexander Olowinsky, Guilherme Abreu Faria, Andreas Otto, Christian Hagenlocher, Thomas Graf",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-78280-0",
+      "url": "https://doi.org/10.1038/s41598-026-78280-0",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Beam Shaping & SLM",
+        "Metals & Alloys"
+      ],
+      "glyph": "drill",
+      "summary": "The evolution of the borehole geometry during laser percussion drilling with spatially shaped beams was investigated using synchrotron X-ray imaging with high temporal and spatial resolution. The application of Gaussian, flattop, and doughnut-shaped intensity distributions were compared with respect to the resulting borehole geometry and depth progress in stainless steel and copper. The beam profile affects the ablation crater and borehole geometry during the early drilling stage. As the borehole’s aspect ratio increases, the differences in borehole geometry become less pronounced, while the achievable depth differs for the investigated parameters. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -486,6 +585,103 @@
       "source": "crossref"
     },
     {
+      "id": "10-1039-d6ra07347f-01c686",
+      "date": "2026-12-01",
+      "title": "Laser-induced graphene-based non-enzymatic glucose sensor using CuO nanoparticles for electrochemical detection",
+      "authors": "Yeasmin F, Jhuma FA, Islam S, Sabur MA, Rashid MJ",
+      "institutions": [
+        "University of Dhaka",
+        "BRAC University",
+        "Bangladesh University of Professionals"
+      ],
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra07347f",
+      "url": "https://doi.org/10.1039/d6ra07347f",
+      "oa": true,
+      "license": "CC BY-NC",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "The growing global burden of diabetes mellitus has created an urgent demand for rapid, accurate, and low-cost glucose monitoring technologies. Conventional enzymatic glucose sensors, although widely used, often suffer from limited operational stability, enzyme denaturation, temperature sensitivity, and higher fabrication cost. To overcome these limitations, this study presents a non-enzymatic electrochemical glucose sensor based on copper oxide (CuO) nanoparticle-modified laser-engraved graphene (LEG) electrodes. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-surfcoat-2026-134214-4e3a48",
+      "date": "2026-12-01",
+      "title": "Geometry-dependent regulation of 4H-SiC machinability by laser-induced periodic surface structures",
+      "authors": "Yuliang Zhang, Libin Lu, Yingchun Guan",
+      "institutions": [],
+      "journal": "Surface and Coatings Technology",
+      "doi": "10.1016/j.surfcoat.2026.134214",
+      "url": "https://doi.org/10.1016/j.surfcoat.2026.134214",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Surface Structuring & LIPSS",
+        "SiC & Wide-Bandgap"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-pdpdt-2026-105739-907706",
+      "date": "2026-12-01",
+      "title": "Centration and cyclotorsion control in femtosecond laser–based keratorefractive lenticule extraction: a narrative review",
+      "authors": "Joon Yul Choi, Tae Keun Yoo",
+      "institutions": [],
+      "journal": "Photodiagnosis and Photodynamic Therapy",
+      "doi": "10.1016/j.pdpdt.2026.105739",
+      "url": "https://doi.org/10.1016/j.pdpdt.2026.105739",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jvoice-2026-10-056-996fd6",
+      "date": "2026-12-01",
+      "title": "Postoperative Voice Quality After CO2 Laser Microsurgery for Early Glottic Carcinoma: Evaluation Using Voice Handicap Index and Acoustic Analysis",
+      "authors": "Minh Tran Quang Le, Uyen Hanh Tran, Cuong Minh Ngo",
+      "institutions": [],
+      "journal": "Journal of Voice",
+      "doi": "10.1016/j.jvoice.2026.10.056",
+      "url": "https://doi.org/10.1016/j.jvoice.2026.10.056",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-ol-622934-deb60f",
       "date": "2026-11-30",
       "title": "Femtosecond Laser-Induced Transfer Enables Controllable Halide Exchange for Multicolor Perovskite Patterning",
@@ -667,6 +863,31 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-3390-s26237588-b329a7",
+      "date": "2026-11-30",
+      "title": "Fabrication and Characterization of a Structure Produced Using a Laser-Induced Graphene Method for RFID Applications",
+      "authors": "Michał Oleksyk, Piotr Jankowski-Mihułowicz, Mariusz Węglarski, Barbara Kościelniak",
+      "institutions": [
+        "Rzeszow University of Technology"
+      ],
+      "journal": "Sensors",
+      "doi": "10.3390/s26237588",
+      "url": "https://doi.org/10.3390/s26237588",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins"
+      ],
+      "glyph": "carbon",
+      "summary": "Growing environmental awareness, the pursuit of sustainable development, and scientific progress are contributing to the emergence of numerous initiatives aimed at reducing the amount of waste generated by the consumption of consumer goods. One of the European Union’s strategic initiatives is the introduction of the Digital Product Passport (DPP), which is in line with these contemporary development trends. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1002-adhm-72021-fe8452",
@@ -883,8 +1104,36 @@
         "credit": "CC BY · via link.springer.com"
       },
       "source": "europepmc"
+    },
+    {
+      "id": "10-1021-acs-jpca-6c03885-324f3a",
+      "date": "2026-08-05",
+      "title": "Physicochemical Insights into Laser-Induced Graphene via Data-Driven Materials-Genome Analysis of Natural and Synthetic Precursors",
+      "authors": "Ghavipanjeh A, Sadeghzadeh S",
+      "institutions": [
+        "Smart Micro/Nano Electromechanical Systems (SMNEMS) Laboratory"
+      ],
+      "journal": "The journal of physical chemistry. A",
+      "doi": "10.1021/acs.jpca.6c03885",
+      "url": "https://doi.org/10.1021/acs.jpca.6c03885",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Modeling & Simulation",
+        "Polymers & Resins",
+        "Sensing",
+        "Reviews"
+      ],
+      "glyph": "carbon",
+      "summary": "The Materials Genome (MG) approach aims to accelerate the development of functional carbon materials by quantitatively linking precursor chemistry, atomic structure, and material properties. This study used ReaxFF molecular dynamics simulations to examine laser-induced graphene (LIG) formation from seven typical precursors: natural precursors (cellulose, chitosan, lignin, and coal) and synthetic polymer precursors (PC, PEEK, and PI). Structural analysis showed that precursor chemistry significantly affects graphitization, defect topology, and network order, with distortions primarily associated with five- and seven-membered carbon rings. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
