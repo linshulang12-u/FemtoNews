@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-04"
+    "2026-12-05"
   ],
   "articles": [
     {
@@ -78,6 +78,52 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-optlastec-2026-117314-3623d8",
+      "date": "2027-03-01",
+      "title": "Femtosecond pulsed laser ablation in liquid assisted synthesis of sub-stoichiometric molybdenum oxide nanoparticles and their SERS applications",
+      "authors": "Palash Makumuria, Amrit Kumar, Venugopal Rao Soma, Ashwini Kumar Sharma",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117314",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117314",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "nano",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117336-ea93f8",
+      "date": "2027-03-01",
+      "title": "Deterministic nanofabrication of LNOI microdisk resonators via femtosecond laser and FIB",
+      "authors": "Jianfei Xu, Qifeng Hou, Ni Yao, Renhong Gao, Xinzhi Zheng, Guanghui Zhao, Chuntao Li, Xiaochao Luo, Yingnuo Qiu, Yixuan Yang, Xinke Xing, Min Wang, Jintian Lin, Ya Cheng",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117336",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117336",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-optlastec-2026-117188-5aeb04",
       "date": "2027-02-01",
       "title": "Chemical-assisted laser direct writing of superhydrophobic hierarchical graphene surface for enhanced heat transfer and anti-icing",
@@ -123,6 +169,84 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-621969-a5f3ea",
+      "date": "2026-12-04",
+      "title": "High-Power Near-Diffraction-Limited 355-nm Picosecond Laser",
+      "authors": "Chenggong Zhang, Zilei Liu, Haozhu Wang, Yan Xu, xingwei yan, Zhongzheng Chen, Dong Xueyan",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.621969",
+      "url": "https://doi.org/10.1364/ol.621969",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-mi17121415-67dfb3",
+      "date": "2026-12-04",
+      "title": "In-Process Data-Driven Holographic Laser Self-Regulating Machining Method",
+      "authors": "Yong Pang, Shufeng Sun, Haitao Dong, Yoshio Hayasaki, Harith Bin Ahmad, Tao Wei, Xi Wang, Jin Wang",
+      "institutions": [
+        "School of Information Management",
+        "Center for Optical Research and Education (CORE)",
+        "Photonics Research Center"
+      ],
+      "journal": "Micromachines",
+      "doi": "10.3390/mi17121415",
+      "url": "https://doi.org/10.3390/mi17121415",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "etch",
+      "summary": "An in-process data-driven (IPDD) method is proposed for holographic laser processing, enabling the self-regulated fabrication of parallel microchannels with a highly stable width ratio. During laser processing, the deviation between the actual and target processing outcomes is quantified via in-process image analysis. Optimization of the computer-generated hologram (CGH) and regulation of the multi-beam array’s intensity distribution are achieved. Through iterative loops, static imperfections of the entire optical system are automatically compensated for, achieving the target uniformity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00339-026-10562-w-bba6b4",
+      "date": "2026-12-04",
+      "title": "Influence of initial surface topology on occurrence and evolution of irregularities during laser ablation in stainless steel",
+      "authors": "Robin Klöpfer, Daniel Holder, Tobias Florian, Christian Hagenlocher, Andreas Otto, Thomas Graf",
+      "institutions": [],
+      "journal": "Applied Physics A",
+      "doi": "10.1007/s00339-026-10562-w",
+      "url": "https://doi.org/10.1007/s00339-026-10562-w",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Thin Films & 2D Materials",
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "The paper presents an investigation of the influence of the surface topology on the evolution of laser-induced surface structures in stainless steel. Ablation experiments were performed using ultrashort laser pulses with a wavelength of 800 nm and a pulse duration of 2 ps, covering a fluence range of 0.2 J/cm² to 3.6 J/cm². A wide range of surface structures was observed, including laser-induced periodic surface structures (LIPSS), grooves, micro-voids, and melt films. Our findings demonstrate that the combination of the surface condition and the number of pulses critically affect the initial formation and the subsequent progress of different transient types of surface structures. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/applied-physics-a.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Applied Physics A"
+      },
       "source": "crossref"
     },
     {
@@ -223,6 +347,96 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117258-d5385b",
+      "date": "2026-12-03",
+      "title": "Increased particle retention against sedimentation in polystyrene microsphere suspensions under femtosecond laser irradiation",
+      "authors": "Hafsa Moazzamia, İrem Hazal Tan, Alpan Bek, Sinan Genç",
+      "institutions": [],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117258",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117258",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Polymers & Resins"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117318-8998f7",
+      "date": "2026-12-03",
+      "title": "Large-scale and high-strength welding of thick fused silica using femtosecond laser pulses",
+      "authors": "Manon Lafargue, Théo Guilberteau, Bastien Gavory, John Lopez, Inka B. Manek-Hönninger",
+      "institutions": [],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117318",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117318",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Glass & Silica"
+      ],
+      "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-jpowsour-2026-242036-557f2f",
+      "date": "2026-12-03",
+      "title": "Ultrafast laser-induced nanoarchitectonics of sub-5 nm Mo2C-Ni catalyst for enhanced hydrogen evolution reaction",
+      "authors": "Jijun Shi, Zihao Chen, Sun Liangliang, Yan Jipeng, 吴永新",
+      "institutions": [],
+      "journal": "Journal of Power Sources",
+      "doi": "10.1016/j.jpowsour.2026.242036",
+      "url": "https://doi.org/10.1016/j.jpowsour.2026.242036",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Energy & Batteries"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-opticaopen-35203477-89dd0b",
+      "date": "2026-12-03",
+      "title": "Selecting and verifying laser pulse energy meters for excimer deposition and laser micromachining",
+      "authors": "Radu Mihail Udrea, Stefan Capatina",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35203477",
+      "url": "https://doi.org/10.1364/opticaopen.35203477",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Spatiotemporal & Burst Control"
+      ],
+      "glyph": "drill",
+      "summary": "An energy reading is meaningful only for a specified plane and time interval. In excimer pulsed laser deposition, a calibrated upstream monitor can track individual shots while missing a change in energy at the target. In micromachining, average power and pulse count give the mean energy even when the first pulse of a burst differs substantially from the last. We relate these two problems to the signals produced by thermal and photoelectric detectors. A selection table identifies the first specification to inspect for five measurement requirements. A bench procedure tests collection, linearity, recovery and absolute agreement, with an explicit decision rule for borderline results.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1364-jot-93-000248-a5b502",
@@ -682,6 +896,97 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-cej-2026-185091-4fc869",
+      "date": "2026-12-01",
+      "title": "Bioinspired femtosecond laser texturing couples capillary transport and geometry-confined molecular anchoring for enhanced CFRP adhesive bonding",
+      "authors": "Zihao Li, Zhengxiong Yao, Shengtao Sun, Kangmei Li, Jun Hu",
+      "institutions": [],
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2026.185091",
+      "url": "https://doi.org/10.1016/j.cej.2026.185091",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Polymers & Resins"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120520-32b53b",
+      "date": "2026-12-01",
+      "title": "Integrated femtosecond laser fabrication of superwetting 3D micro-nano NiCuO electrodes for efficient alkaline hydrogen evolution",
+      "authors": "Mowei Tian, Yaowen He, Lin Song, Ying Yang, Ying Sun, Xue Chen, Haiyan Tao",
+      "institutions": [],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120520",
+      "url": "https://doi.org/10.1016/j.microc.2026.120520",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Sources & Systems",
+        "Energy & Batteries"
+      ],
+      "glyph": "source",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jelechem-2026-120842-b204b3",
+      "date": "2026-12-01",
+      "title": "Silver nanoparticle-modified laser-induced graphene electrodes for sensitive voltammetric determination of vitamin D3 in pharmaceutical formulations",
+      "authors": "Franklin W.M. das Chagas, Jurandir R. de Souza, Camila L. Ribeiro, Mariana L.I. Sado, Alysson M.A. da Silva, Sebastião W. da Silva, Leonardo G. Paterno",
+      "institutions": [],
+      "journal": "Journal of Electroanalytical Chemistry",
+      "doi": "10.1016/j.jelechem.2026.120842",
+      "url": "https://doi.org/10.1016/j.jelechem.2026.120842",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-fmre-2026-11-013-dd7a93",
+      "date": "2026-12-01",
+      "title": "Extreme Manufacturing Driven by Ultrashort Pulse Lasers",
+      "authors": "Chun-Qi Jin, Zhen-Ze Li, Qi-Dai Chen, Ya Cheng, Hong-Bo Sun",
+      "institutions": [],
+      "journal": "Fundamental Research",
+      "doi": "10.1016/j.fmre.2026.11.013",
+      "url": "https://doi.org/10.1016/j.fmre.2026.11.013",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-ol-622934-deb60f",
       "date": "2026-11-30",
       "title": "Femtosecond Laser-Induced Transfer Enables Controllable Halide Exchange for Multicolor Perovskite Patterning",
@@ -943,6 +1248,56 @@
       "source": "openalex"
     },
     {
+      "id": "10-1109-lpt-2026-3755407-4d04bc",
+      "date": "2026-11-18",
+      "title": "Energy-Dependent Acoustic Shockwaves From Picosecond Laser Filamentation in Water",
+      "authors": "J. Yellaiah",
+      "institutions": [
+        "Visva-Bharati University"
+      ],
+      "journal": "IEEE Photonics Technology Letters",
+      "doi": "10.1109/lpt.2026.3755407",
+      "url": "https://doi.org/10.1109/lpt.2026.3755407",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Diagnostics & Pump-Probe"
+      ],
+      "glyph": "probe",
+      "summary": "This study investigates the spatial, temporal, and time-resolved spectral dynamics of acoustic shockwaves generated by ~30 ps laser-induced filamentation in water across incident pulse energies of 10 to 25 mJ. Using a calibrated needle hydrophone, transient pressure profiles were recorded as a function of propagation distance (0.5 – 15 cm) and orientation (0° vs. 90°). The total acoustic shockwave energy and optoacoustic conversion efficiency exhibit a linear scaling with incident laser energy, with efficiency exceeding 10%. Directional measurements reveal strong spatial anisotropy: transverse radial peak overpressures are an order of magnitude higher than forward axial emissions. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1109-lpt-2026-3751061-2f7d42",
+      "date": "2026-11-06",
+      "title": "Pulse-Repetition-Dependent Critical Power for Self-Focusing of Femtosecond Laser in Bulk Dielectrics",
+      "authors": "Xiaowei Li, Qiangshen Chen, Jianqiang Ye, Guoying Feng",
+      "institutions": [
+        "Sichuan University"
+      ],
+      "journal": "IEEE Photonics Technology Letters",
+      "doi": "10.1109/lpt.2026.3751061",
+      "url": "https://doi.org/10.1109/lpt.2026.3751061",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal & Burst Control",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "burst",
+      "summary": "We systematically investigate the dependence of the self-focusing critical power on pulse repetition and polarization state for YAG, Nd:YAG, and fluorite, using ultrashort laser pulses at 1030 nm wavelength with different repetition rates (1-100 kHz). With the repetition frequency increasing, thermal accumulation effects and incubation effects induce an exponential decay of the critical power, which eventually stabilizes in the high frequency regime, and the evolution is closely correlated with the thermal diffusion characteristics of the materials. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1088-1742-6596-3341-1-012005-2413cf",
       "date": "2026-10-01",
       "title": "Femtosecond Laser Patterning of Metallized Curved Polymer Surfaces Using Surface-Tracked Toolpaths",
@@ -1135,5 +1490,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
