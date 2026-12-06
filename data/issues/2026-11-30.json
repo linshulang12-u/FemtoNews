@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-05"
+    "2026-12-06"
   ],
   "articles": [
     {
@@ -114,6 +114,28 @@
       "license": "",
       "categories": [
         "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117303-82a99d",
+      "date": "2027-03-01",
+      "title": "Femtosecond laser fabrication of optical elements on ZIF-62 metal-organic framework glass",
+      "authors": "Zhijuan Sun, Xilin Li, Yuqing Liu, Dongdong Han, Yonglai Zhang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117303",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117303",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Glass & Silica"
       ],
       "glyph": "pulse",
       "summary": "",
@@ -247,6 +269,53 @@
         "kind": "cover",
         "credit": "Journal cover · Applied Physics A"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1142-s0218625x26300121-82ad17",
+      "date": "2026-12-04",
+      "title": "Surface Engineering of TiAl Alloys: The Role of Laser Microtexturing in Improving Coating Adhesion and Mechanical Performance",
+      "authors": "Guang-Hui Dong, Shu-Feng Sun, Jin Wang, Feng-Yun Zhang, Ming-Sai Zhang, Tao Wei",
+      "institutions": [],
+      "journal": "Surface Review and Letters",
+      "doi": "10.1142/s0218625x26300121",
+      "url": "https://doi.org/10.1142/s0218625x26300121",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "γ-TiAl intermetallic alloys are attractive for lightweight high-temperature components, but oxidation, wear, and surface-initiated cracking limit their service performance. This review examines laser surface texturing as a route to modifying surface geometry and coating interfaces. A process-morphology-performance framework organizes reported relationships among laser parameters, texture geometry, and functional response. Evidence obtained directly from γ-TiAl is distinguished from findings on related alloy and coating systems. Micro-dimples, grooves, and laser-induced periodic surface structures can promote mechanical interlocking, lubricant retention, and debris trapping. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1142-s021797922750041x-bc91d3",
+      "date": "2026-12-04",
+      "title": "Synthesis and Characterization of TiO 2 /α-Fe 2 O 3 Heterojunction Nanocomposites Prepared by Pulsed Laser Ablation in Liquid for Photocatalytic Degradation of Organic Dyes",
+      "authors": "Qasim Hassan Ubaid, Faisal RaheemAl-Behadili, Mohammed H. jawad, Rajaa Obayes Abdulsada",
+      "institutions": [],
+      "journal": "International Journal of Modern Physics B",
+      "doi": "10.1142/s021797922750041x",
+      "url": "https://doi.org/10.1142/s021797922750041x",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids",
+        "Metals & Alloys"
+      ],
+      "glyph": "nano",
+      "summary": "TiO 2 /α-Fe 2 O 3 nanocomposites were prepared by pulsed laser ablation of a titanium target in an aqueous suspension of preformed hematite at pulse energies of 300, 600, and 900 mJ. The resulting composites, designated S1, S2, and S3, were evaluated for the photocatalytic degradation of methylene blue and rhodamine B under natural sunlight. X-ray diffraction identified anatase TiO 2 and hematite α-Fe 2 O 3 in all three composites. S2, prepared at 600 mJ, exhibited the largest estimated anatase coherent diffraction domain size (31.6 nm), a more open aggregate morphology, and the lowest apparent optical band gap among the composites (2.48 eV). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -432,6 +501,32 @@
       ],
       "glyph": "drill",
       "summary": "An energy reading is meaningful only for a specified plane and time interval. In excimer pulsed laser deposition, a calibrated upstream monitor can track individual shots while missing a change in energy at the target. In micromachining, average power and pulse count give the mean energy even when the first pulse of a burst differs substantially from the last. We relate these two problems to the signals produced by thermal and photoelectric detectors. A selection table identifies the first specification to inspect for five measurement requirements. A bench procedure tests collection, linearity, recovery and absolute agreement, with an explicit decision rule for borderline results.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-06182-81b384",
+      "date": "2026-12-03",
+      "title": "Controlled Atmospheric Turbulence Emulation for Free-Space Optical Links: CW and Ultrashort-Pulse Laser Comparison",
+      "authors": "Antonio García-Zambrana, José María Garrido-Balsells, Antonio Puerta-Notario, Beatriz Castillo-Vázquez, F. López-González, John Rosses, Pere Pérez‐Millán",
+      "institutions": [
+        "AT4 wireless (Spain)",
+        "Universidad de Málaga",
+        "Universitat Jaume I"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.06182",
+      "url": "https://doi.org/10.48550/arxiv.2612.06182",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "Free-space optical (FSO) links are strongly affected by atmospheric turbulence, which induces irradiance fluctuations, temporal fading, and link outages. Laboratory turbulence emulation provides a statistically stable framework for characterizing these effects and evaluating alternative optical sources under equivalent channel conditions. We present a controlled atmospheric turbulence emulation chamber for FSO link studies and characterize its behavior using normalized irradiance variance, probability density function fitting, temporal coherence time, outage probability, level-crossing rate, and average fade duration. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -987,6 +1082,52 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-ceramint-2026-155871-01c475",
+      "date": "2026-12-01",
+      "title": "Synergistic Eu/Sm modified Gd2Zr2O7 and picosecond laser-induced micro/nano surface engineering for improved natural molten volcanic ash corrosion resistance",
+      "authors": "Z. Zhang, K.H. Sun, S.B. Li, H.Y. Chen, C.C. Hu, D.Q. Li, Y. Wu",
+      "institutions": [],
+      "journal": "Ceramics International",
+      "doi": "10.1016/j.ceramint.2026.155871",
+      "url": "https://doi.org/10.1016/j.ceramint.2026.155871",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-xpro-2026-105040-657cb0",
+      "date": "2026-12-01",
+      "title": "Protocol for the fabrication, dynamic maintenance, and in vivo transplantation of biomimetic woven bone organoids with multifocal centers",
+      "authors": "Jasper Wang, Juncen Zhou, Donghui Zhu",
+      "institutions": [],
+      "journal": "STAR Protocols",
+      "doi": "10.1016/j.xpro.2026.105040",
+      "url": "https://doi.org/10.1016/j.xpro.2026.105040",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Beam Shaping & SLM",
+        "Biological Tissue"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-ol-622934-deb60f",
       "date": "2026-11-30",
       "title": "Femtosecond Laser-Induced Transfer Enables Controllable Halide Exchange for Multicolor Perovskite Patterning",
@@ -1490,5 +1631,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
