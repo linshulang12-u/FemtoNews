@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-07",
+  "number": 6,
+  "date": "2026-12-07",
+  "window": [
+    "2026-12-07",
+    "2026-12-07"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117306-573928",
+      "date": "2027-04-01",
+      "title": "An optimized SNV-XGBoost framework for real-time multi-layer classification: application to femtosecond laser thin-film processing",
+      "authors": "Inseok Jang, Junsu Park, Hoon-Seok Jang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117306",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117306",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Thin Films & 2D Materials"
+      ],
+      "glyph": "film",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117373-d5cd14",
+      "date": "2027-04-01",
+      "title": "Formation of shock wave and weld seam at the sapphire/invar alloy interface under femtosecond laser excitation",
+      "authors": "Manlou Ye, Jingya Sun, Binhang Gao, Zhuangge Yang, Ziqian Ning, Kailong Luo, Ziqi Ding, Ruochen Zhang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117373",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117373",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsami-6c19066-58c1b2",
+      "date": "2026-12-07",
+      "title": "Mapping Structural Heterogeneities in Two-Photon Polymerized Microstructures via Electronic Light Scattering",
+      "authors": "Kazantseva AV, Battalova EI, Baldacchini T, Kharintsev SS",
+      "institutions": [
+        "Kazan Federal University",
+        "Edwards Lifesciences (United States)"
+      ],
+      "journal": "ACS applied materials & interfaces",
+      "doi": "10.1021/acsami.6c19066",
+      "url": "https://doi.org/10.1021/acsami.6c19066",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Polymers & Resins",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "tpp",
+      "summary": "Two-photon polymerization (TPP) enables direct fabrication of heterogeneous microstructures whose disordered, cross-linked polymeric domains critically affect their optical and mechanical properties. Chemical heterogeneity and spatial confinement modulate the energy band structure of cross-linked polymeric networks by inducing additional electronic states within the bandgap. Inelastic light scattering via electronic excitations leads to a featureless broadband emission in Raman spectra, known as electronic light scattering (ELS). In this study, we present the structural characterization of two-photon polymerized microstructures using ELS spectroscopy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1007-s42247-026-01580-8-35033f",
+      "date": "2026-12-07",
+      "title": "Comparative surface chemistry and electrochemical properties of infrared- and violet UV laser-induced graphene",
+      "authors": "Aseel Alnaimi, Anurag Adiraju, Tianqi Lu, Lazar Rakočević, Igor A. Pašti, Olfa Kanoun",
+      "institutions": [],
+      "journal": "Emergent Materials",
+      "doi": "10.1007/s42247-026-01580-8",
+      "url": "https://doi.org/10.1007/s42247-026-01580-8",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "Laser-induced graphene (LIG) offers a cost-effective, eco-friendly route to porous graphene directly from polymer substrates, enabling the creation of flexible and miniaturized sensing platforms. While LIG can be produced using infrared and visible lasers, there have been few systematic comparisons linking laser-dependent material properties to distinct sensing mechanisms. Here, LIG electrodes fabricated using a 10.6 μm CO₂ laser and a 405 nm violet laser were evaluated in terms of their electrochemical performance, graphene-enhanced Raman spectroscopy (GERS), and methanol gas sensing using CoPc/MWCNT-modified transducers. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-matdes-2026-117673-bb5ab4",
+      "date": "2026-12-01",
+      "title": "Controlling nematic fields through shape optimization",
+      "authors": "David Li, Santiago Gomez Melo, Manuel Weiß, Stephan Schmidt, Roland W. Herzog, Ulrich S. Schwarz",
+      "institutions": [
+        "Heidelberg University",
+        "Universität Trier"
+      ],
+      "journal": "Materials & Design",
+      "doi": "10.1016/j.matdes.2026.117673",
+      "url": "https://doi.org/10.1016/j.matdes.2026.117673",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Polymers & Resins"
+      ],
+      "glyph": "tpp",
+      "summary": "Nematic elastomers have emerged as a very attractive class of stimuli-responsive materials that can be printed on the micrometer scale by two-photon polymerization. After actuation by temperature, the printed structure will undergo controlled shape changes. The outcome depends strongly on the initial alignment of the nematic field, which is notoriously difficult to control. Here we develop a computational control strategy based on Landau-de Gennes theory and shape optimization that allows us to predict the shape of a domain that leads to a desired nematic orientation field. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-colsurfa-2026-142535-8ae52b",
+      "date": "2026-12-01",
+      "title": "Ultrafast laser-fabricated open wettability-gradient microgrooves for SERS detection",
+      "authors": "Chunsen Huang, Chunbo Li, Lingjian Meng, Mengcheng Gong, Jide Han, Huan Yang",
+      "institutions": [],
+      "journal": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+      "doi": "10.1016/j.colsurfa.2026.142535",
+      "url": "https://doi.org/10.1016/j.colsurfa.2026.142535",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Sensing"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-07"
+}
