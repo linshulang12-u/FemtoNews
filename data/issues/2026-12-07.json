@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-07"
+    "2026-12-08"
   ],
   "articles": [
     {
@@ -45,6 +45,51 @@
         "Sapphire & Crystals"
       ],
       "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117317-fccd8d",
+      "date": "2027-04-01",
+      "title": "Physics-informed cross-modal acoustic emission monitoring of ultrathin Ti-6Al-4V surface characteristics during ultrafast laser shock peening",
+      "authors": "Wenhe Wang, Rui Qin, Peng He, Yushuo Zhang, Dongbao Huang, Shaopeng Meng, Xinlei Pan, Qiang Chen, Liucheng Zhou",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117317",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117317",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-surfcoat-2026-134231-6f2255",
+      "date": "2027-01-01",
+      "title": "Femtosecond laser regulation of multiscale groove evolution in K424 superalloy for self-cleaning carbon deposits",
+      "authors": "Xinming Wang, Chen Zhang, Han Wang, Bingzhen Zhang, Huibin Chen, Jinlong Song",
+      "institutions": [],
+      "journal": "Surface and Coatings Technology",
+      "doi": "10.1016/j.surfcoat.2026.134231",
+      "url": "https://doi.org/10.1016/j.surfcoat.2026.134231",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metals & Alloys",
+        "Aerospace & Nuclear"
+      ],
+      "glyph": "pulse",
       "summary": "",
       "why": "",
       "pick": false,
@@ -105,6 +150,216 @@
       "source": "crossref"
     },
     {
+      "id": "10-1002-admt-71543-0a5241",
+      "date": "2026-12-07",
+      "title": "Femtosecond Laser Processing of Transparent Materials for Anti‐Reflective Window: Fundamentals, Technologies, and Applications",
+      "authors": "Yue‐Zhang Sun, Xin‐Ran Yuan, Hong‐Yu Li, Zhi‐Yong Hu, Ying Xu, Lei Wang, Qi‐Dai Chen, Xue‐Qing Liu",
+      "institutions": [],
+      "journal": "Advanced Materials Technologies",
+      "doi": "10.1002/admt.71543",
+      "url": "https://doi.org/10.1002/admt.71543",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Micro-Optics & Metasurfaces",
+        "AI & Process Optimization",
+        "Energy & Batteries"
+      ],
+      "glyph": "microoptics",
+      "summary": "Intrinsic Fresnel reflection at transparent material interfaces limits the optical performance of devices in signal detection, imaging, and photovoltaics. Construction of subwavelength surface structures creates a gradient refractive‐index transition that effectively suppresses reflection and enhances broadband light transmission. Benefiting from its mask‐free processing, high precision and programmability, ultrafast laser processing has become a highly effective strategy for manufacturing anti‐reflective structures. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsmaterialslett-6c00774-6d5df8",
+      "date": "2026-12-07",
+      "title": "Multiphoton Lithography for Engineering Dynamic Cellular Microenvironments",
+      "authors": "Amal George Kurian, Sofia Danilchenko, Dmitry Sivun, Heinz Redl, Paul Slezak, Jaroslaw Jacak",
+      "institutions": [
+        "Ludwig Boltzmann Institute for Traumatology",
+        "University of Applied Sciences Upper Austria"
+      ],
+      "journal": "ACS Materials Letters",
+      "doi": "10.1021/acsmaterialslett.6c00774",
+      "url": "https://doi.org/10.1021/acsmaterialslett.6c00774",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Biological Tissue"
+      ],
+      "glyph": "tpp",
+      "summary": "The ability to regulate cellular behavior through engineered microenvironments is a central goal in bioengineering. Conventional microfabrication enables precise spatial patterning but remains limited in reproducing the multiscale heterogeneity and dynamic evolution of native extracellular microenvironments. Multiphoton lithography (MPL) addresses these limitations by combining sub-micrometer 3D fabrication with focal-volume-confined photochemistry, enabling localized patterning of structural, mechanical, topographical, and biochemical cues. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-rs18234220-efb119",
+      "date": "2026-12-06",
+      "title": "Can Hypertemporal SST-Derived Heterogeneity Metrics Characterise Continental Shelf Sea Surface Waters? An Evaluation Using the Ocean-Surface Heterogeneity MApping (OHMA) Algorithm",
+      "authors": "Rory Gordon Scarrott, Catherine Jordan, Caroline Cusack, Mark Jessopp, Fiona Cawkwell",
+      "institutions": [
+        "MaREI Centre",
+        "School of Natural Sciences",
+        "Marine Institute"
+      ],
+      "journal": "Remote Sensing",
+      "doi": "10.3390/rs18234220",
+      "url": "https://doi.org/10.3390/rs18234220",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spatiotemporal & Burst Control",
+        "Aerospace & Nuclear"
+      ],
+      "glyph": "burst",
+      "summary": "Characterising and monitoring dynamic continental shelf seas is challenging. Hypertemporal satellite-derived datasets of parameters such as temperature can contain rich insights into such seascapes. However, key information can be lost in the data volume. The Ocean-surface Heterogeneity MApping (OHMA) algorithm was used to extract thermally based spatio-temporal heterogeneity (STHT) information on the ocean’s surface from a hypertemporal ODYSSEA Sea Surface Temperature (SST) dataset of summertime (June–July 2019) imagery covering the Northwestern European shelf seas around Ireland and Great Britain. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-09647-84ad9c",
+      "date": "2026-12-06",
+      "title": "Influence of Femtosecond Laser Texturing on the Tribological Behavior of DLC Coatings",
+      "authors": "Vitor Oliveira, Rodrigo Soares, António Jorge Silvestre, Amélia Almeida, João Oliveira",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.09647",
+      "url": "https://arxiv.org/abs/2612.09647",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Thin Films & 2D Materials",
+        "Diamond"
+      ],
+      "glyph": "lipss",
+      "summary": "Diamond-like carbon (DLC) coatings stand out for their high hardness, wear resistance, and low friction coefficient. These properties make DLC coatings highly suitable for a wide range of applications, including protective and wear resistant coatings. The functional performance of DLC coatings can be significantly improved by applying surface texturing techniques. In this context, the aim of the present study is to investigate the tribological behavior of DLC coatings nanotextured using pulsed femtosecond laser radiation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-3390-nano16231600-fd6034",
+      "date": "2026-12-05",
+      "title": "Fe3O4@Au Core–Satellite Nanoparticles as Bimodal CT/MRI Contrast Agents in Ca755 and B16F10 Tumor Models",
+      "authors": "Yulia Finogenova, Vsevolod Skribitsky, Kristina Shpakova, Anton Kasianov, Alexey Lipengolts, Tigran Gevorkyan, Artem Laktionov, Daniil Tselikov, Angelina Skribitskaya, Anton Popov, Sergey Klimentov, Evgeny Kashtanov, Elena Grigorieva",
+      "institutions": [
+        "N.N. Blokhin National Medical Research Center of Oncology",
+        "Kurnakov Institute of General and Inorganic Chemistry",
+        "Institute for Physics and Engineering in Biomedicine"
+      ],
+      "journal": "Nanomaterials",
+      "doi": "10.3390/nano16231600",
+      "url": "https://doi.org/10.3390/nano16231600",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids",
+        "Metals & Alloys",
+        "Aerospace & Nuclear"
+      ],
+      "glyph": "nano",
+      "summary": "Fe3O4@Au core–satellite nanoparticles (Fe3O4@AuNPs) combine the high atomic number of gold with the superparamagnetic properties of iron oxide, making them promising contrast agents for computed tomography (CT) and magnetic resonance imaging (MRI). Here, we evaluate Fe3O4@AuNPs synthesized by surfactant-free pulsed laser ablation in liquids (PLAL) as bimodal contrast agents in two murine tumor models. Female C57BL/6 mice bearing subcutaneous Ca755 or B16F10 tumors received a single intravenous injection of Fe3O4@AuNPs (450 ± 20 mg Au/kg, 58 ± 5 mg Fe/kg), followed by serial CT/MRI of the tumor region up to 72 h. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-sym18122053-f47eec",
+      "date": "2026-12-04",
+      "title": "Wafer Polishing Scheduling on Identical Parallel Machines Considering Periodic Evolution of Polishing Pad Performance",
+      "authors": "Xiaolin Li, Tao Zhang, Kuanyi Zhang, Guoxuan Sun",
+      "institutions": [
+        "School of Mines"
+      ],
+      "journal": "Symmetry",
+      "doi": "10.3390/sym18122053",
+      "url": "https://doi.org/10.3390/sym18122053",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Hard & Brittle Materials",
+        "AI & Process Optimization",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "dicing",
+      "summary": "The periodic evolution of polishing pad performance introduces additional challenges to wafer polishing scheduling, particularly when orders have different quality requirements. This study investigates an identical parallel-machine scheduling problem considering three recurring phases of polishing pad performance: run-in, stable performance, and performance degradation. A position-indexed model minimizes the time that high-specification orders spend outside stable phases, supported by analytical lower bounds. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35203477-v1-756bb7",
+      "date": "2026-12-03",
+      "title": "Selecting and verifying laser pulse energy meters for excimer deposition and laser micromachining",
+      "authors": "Radu Udrea, Stefan Capatina",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35203477.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35203477.v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Spatiotemporal & Burst Control"
+      ],
+      "glyph": "drill",
+      "summary": "An energy reading is meaningful only for a specified plane and time interval. In excimer pulsed laser deposition, a calibrated upstream monitor can track individual shots while missing a change in energy at the target. In micromachining, average power and pulse count give the mean energy even when the first pulse of a burst differs substantially from the last. We relate these two problems to the signals produced by thermal and photoelectric detectors. A selection table identifies the first specification to inspect for five measurement requirements. A bench procedure tests collection, linearity, recovery and absolute agreement, with an explicit decision rule for borderline results.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-lpor-72312-3fb993",
+      "date": "2026-12-02",
+      "title": "Photoluminescent Mid‐Infrared Thermal Sensor With Metasurface‐Defined Spectral Selectivity",
+      "authors": "Yuxuan Dong, Ying Jin, Hanxi Lyu, Lingyu Huang, Zhaohan Huang, Ning Zeng, Feng Jin, Shenghua Tang, Shaolin Xu, Min Wang",
+      "institutions": [
+        "Southern University of Science and Technology",
+        "RMIT University"
+      ],
+      "journal": "Laser & Photonics Review",
+      "doi": "10.1002/lpor.72312",
+      "url": "https://doi.org/10.1002/lpor.72312",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Micro-Optics & Metasurfaces",
+        "Thin Films & 2D Materials",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "microoptics",
+      "summary": "Conventional uncooled mid‐infrared thermal detectors rely on spectrally integrated broadband absorption, complicating multispectral detection without pixel‐level wavelength‐selective absorbers. Translating resonant infrared absorption into multispectral photoluminescent signals requires coupling localized heat generation to the thermal response of the sensing pixel. Here, we report a monolithic mid‐infrared (MIR) thermal sensor where metal‐insulator‐metal (MIM) metasurface absorbers are directly patterned onto suspended pixel membranes by thin‐film deposition and femtosecond‐laser writing, paired with a luminescent readout layer. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1016-j-matdes-2026-117673-bb5ab4",
       "date": "2026-12-01",
       "title": "Controlling nematic fields through shape optimization",
@@ -153,8 +408,123 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jallcom-2026-192975-57be98",
+      "date": "2026-12-01",
+      "title": "Femtosecond laser-assisted Ce-doping—Ce-Fe/NiOOH@FNFFLDM for excellent OER performance",
+      "authors": "Yinglian Wang, Hui Yang, Tongyu Zhang, Pengfei Zhou, Fang Zhou",
+      "institutions": [],
+      "journal": "Journal of Alloys and Compounds",
+      "doi": "10.1016/j.jallcom.2026.192975",
+      "url": "https://doi.org/10.1016/j.jallcom.2026.192975",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-sna-2026-118915-4ec51a",
+      "date": "2026-12-01",
+      "title": "Highly stable Fabry-Perot interferometer high-temperature sensor based on femtosecond laser-assisted wet etching process",
+      "authors": "Shan Gao, Yan Liu, Jing Yang, Guiting Wu, Yao Zhu, Ping Li, Zheng Zhu, Jinhui Shi, Chunying Guan",
+      "institutions": [],
+      "journal": "Sensors and Actuators A: Physical",
+      "doi": "10.1016/j.sna.2026.118915",
+      "url": "https://doi.org/10.1016/j.sna.2026.118915",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Sensing"
+      ],
+      "glyph": "etch",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-apsusc-2026-169161-c1290f",
+      "date": "2026-12-01",
+      "title": "Resist-free fabrication of femtosecond-LIPSS of Ti and SUS with CYTOP patterning and crystalline Ag NPs for SERS",
+      "authors": "Kazunari Ozasa, Shota Kawabata, Shi Bai, Kotaro Obata, Hiroyuki Kawano, Atsushi Miyawaki, Naomi Sakono, Masafumi Sakono, Koji Sugioka",
+      "institutions": [],
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2026.169161",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.169161",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Thin Films & 2D Materials",
+        "Sensing"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-isci-2026-118423-3a8d83",
+      "date": "2026-12-01",
+      "title": "Comparative evaluation of CO2 sensors based on liquid-phase exfoliation, flash graphene, and laser-induced graphene",
+      "authors": "Fernando Pantoja-Suárez, Myriam González Palacios, Cristian Santacruz, Leonardo Basile, Eliana Acurio, Kevin Paucar-Mora, Javier G. Valverde-Bastidas",
+      "institutions": [],
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118423",
+      "url": "https://doi.org/10.1016/j.isci.2026.118423",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ijleo-2026-173008-a50ec6",
+      "date": "2026-12-01",
+      "title": "Surfactant-Free CuxO Nanoparticles via Magnetic PLAL: Structural Phase Inversion and Heterojunction UV Photoresponse",
+      "authors": "Ammar M. Ahmed, M. Jawad Taha",
+      "institutions": [],
+      "journal": "Optik",
+      "doi": "10.1016/j.ijleo.2026.173008",
+      "url": "https://doi.org/10.1016/j.ijleo.2026.173008",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids"
+      ],
+      "glyph": "nano",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
