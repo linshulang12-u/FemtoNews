@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-09"
   ],
   "articles": [
     {
@@ -75,6 +75,53 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-chaos-2026-119619-2fba44",
+      "date": "2027-02-01",
+      "title": "Continuous-wave-induced high-order resonant spectral sidebands in a soliton fiber laser mode-locked by a femtosecond-laser-written straight-waveguide saturable absorber",
+      "authors": "Beigang Feng, Yuguang Jiang, Xuewen Shu",
+      "institutions": [],
+      "journal": "Chaos, Solitons &amp; Fractals",
+      "doi": "10.1016/j.chaos.2026.119619",
+      "url": "https://doi.org/10.1016/j.chaos.2026.119619",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Ultrafast Sources & Systems"
+      ],
+      "glyph": "waveguide",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-carbon-2026-122409-6ec593",
+      "date": "2027-02-01",
+      "title": "Fluorinated polyimide-derived laser-induced graphene with hierarchical nanoporosity for electrochemical protein sensing",
+      "authors": "Hyojin Kim, Seung Min Lee, Remi Veneziano, Jong-Chan Lee, Byoung Gak Kim, Pilgyu Kang",
+      "institutions": [],
+      "journal": "Carbon",
+      "doi": "10.1016/j.carbon.2026.122409",
+      "url": "https://doi.org/10.1016/j.carbon.2026.122409",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-surfcoat-2026-134231-6f2255",
       "date": "2027-01-01",
       "title": "Femtosecond laser regulation of multiscale groove evolution in K424 superalloy for self-cleaning carbon deposits",
@@ -95,6 +142,111 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsaom-6c00581-e2ef2d",
+      "date": "2026-12-08",
+      "title": "Laser-Written Crystalline Silicon Nanoparticles for Structural Color",
+      "authors": "Yuewei Cui, Yanwen Yuan, Guodong Lv, Dongfeng Qi, Yuhan Liu, Hongyu Zheng, Tengfei Sun, Yee Cheong Lam",
+      "institutions": [
+        "Shandong University of Technology",
+        "Zibo Polytechnic University"
+      ],
+      "journal": "ACS Applied Optical Materials",
+      "doi": "10.1021/acsaom.6c00581",
+      "url": "https://doi.org/10.1021/acsaom.6c00581",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Optical Data Storage",
+        "Surface Structuring & LIPSS",
+        "Modeling & Simulation",
+        "Silicon & Semiconductors",
+        "Imaging & Displays"
+      ],
+      "glyph": "storage",
+      "summary": "Silicon-based structural colors have attracted considerable attention for optical anticounterfeiting and information encoding owing to their low optical losses, high stability, and excellent compatibility with semiconductor processing technologies. This work presents a nanosecond laser processing approach based on dewetting and crystallization of amorphous silicon films to fabricate crystalline Si nanoparticles for structural color generation. Si nanoparticles with tunable sizes ranging from 52 to 350 nm were obtained, accompanied by a maximum relative crystallinity of approximately 0.97. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s10934-026-01981-4-6445af",
+      "date": "2026-12-08",
+      "title": "Bulk and spray-coated poly(furfuryl alcohol)-cellulose biocomposite as a precursor for laser-induced graphene",
+      "authors": "Davide Beneventi, Antonio Lezzoche, Khaoula Bouzidi, Giulia Mossotti, Valentina Bertana, Luciano Scaltrito",
+      "institutions": [],
+      "journal": "Journal of Porous Materials",
+      "doi": "10.1007/s10934-026-01981-4",
+      "url": "https://doi.org/10.1007/s10934-026-01981-4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-623453-08ed20",
+      "date": "2026-12-08",
+      "title": "312 W, 15.6 mJ picosecond laser system based on low-doped Yb:YAG rod amplifiers",
+      "authors": "Yilun Zhou, Yuhong Shen, Zhihong Hu, Yuan Sen, Junyi Zhang, Yichao Peng, Yang Liu, Guan Jianglin, Hao Wu, xiaochun gong, Bin Liu, Hengfeng Yan, Chong Liu",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.623453",
+      "url": "https://doi.org/10.1364/oe.623453",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Sources & Systems",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "source",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s10854-026-19128-1-6bafc4",
+      "date": "2026-12-08",
+      "title": "A flexible MoS2-PVA-rGO modified laser-induced graphene memristor for non-volatile memory and chemical sensing",
+      "authors": "Batta Giri, R. Sai Prasad Goud, Sanket Goel, Satish Kumar Dubey",
+      "institutions": [],
+      "journal": "Journal of Materials Science: Materials in Electronics",
+      "doi": "10.1007/s10854-026-19128-1",
+      "url": "https://doi.org/10.1007/s10854-026-19128-1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-materials-science-materials-in-electronics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Materials Science: Materials in Electronics"
+      },
       "source": "crossref"
     },
     {
@@ -200,6 +352,85 @@
       "source": "crossref"
     },
     {
+      "id": "10-64898-2026-12-07-771036-54d068",
+      "date": "2026-12-07",
+      "title": "Expanding Resin Compatibility for Upright Two-Photon Lithography Systems via Lens-Protective Printing Modes",
+      "authors": "Perales OT, Schmidt M, Tavasolyzadeh Z, Dave G, Aghassi-Hagmann J, Selhuber-Unkel C, Lemmer U, Rosemann NW, Binder S",
+      "institutions": [],
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.12.07.771036",
+      "url": "https://doi.org/10.64898/2026.12.07.771036",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Two-Photon Polymerization",
+        "Glass & Silica"
+      ],
+      "glyph": "tpp",
+      "summary": "Two-photon polymerization direct laser writing (2PP-DLW) is a high-resolution additive manufacturing technique applied to a broad spectrum of research and engineering fields. In 2PP-DLW a pulsed laser is focused into a photosensitive material to fabricate microscale structures. For high resolution applications, a high numerical aperture microscope objective is immersed in an index-matched resin in the so-called Dip-in Laser Lithography (DiLL) mode. When contact with the resin is not possible, a standard oil-immersion mode is used where the resin and immersion oil are separated using a thin glass slide. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1038-s41467-026-79657-5-7daf7b",
+      "date": "2026-12-07",
+      "title": "Gear-based 3D-printed micromachines actuated by optical tweezers enabling multi-directional rotations",
+      "authors": "Alaa M. Ali, Gwenn Ulliac, Edison Gerena, Abdenbi Mohand-Ousaid, Sinan D. Haliyo, Aude Bolopion, Muamer Kadic",
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Franche-Comté Électronique Mécanique Thermique et Optique - Sciences et Technologies",
+        "Université Marie et Louis Pasteur"
+      ],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79657-5",
+      "url": "https://doi.org/10.1038/s41467-026-79657-5",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Precision Micromachining & Trimming",
+        "Polymers & Resins",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "tpp",
+      "summary": "The miniaturization of mechanical mechanisms is crucial for the development of high-performance micromachines. However, downscaling conventional gears remains constrained by challenges in mechanical/electrical powering and traditional micromachining techniques. Here, we present an optomechanical, gear-based micromachine fabricated by two-photon polymerization 3D printing and actuated using optical tweezers. The device integrates a microgear-train transmission system with an optically actuated gear, enabling motion transmission to coupled gears. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-gels12121118-08e8d5",
+      "date": "2026-12-07",
+      "title": "3D Micro/Nano-Printing of Magnetic Soft Micro/Nanorobots",
+      "authors": "Zhongbao Wang, Jiahui Wang, Chengye Zhuo, Shiwei Jiang",
+      "institutions": [
+        "Ningbo University"
+      ],
+      "journal": "Gels",
+      "doi": "10.3390/gels12121118",
+      "url": "https://doi.org/10.3390/gels12121118",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Two-Photon Polymerization",
+        "AI & Process Optimization",
+        "Polymers & Resins"
+      ],
+      "glyph": "tpp",
+      "summary": "Magnetic soft micro/nanorobots are untethered soft machines made of hydrogel or composite materials and magnetically actuated under remote control. This review frames the field based on fabrication routes rather than end-use applications, grouping existing methods into three categories: photopolymerization (two-photon polymerization, stereolithography, digital light processing, continuous and volumetric techniques), extrusion direct writing (direct ink writing, embedded printing, melt electrowriting), and emerging hybrid manufacturing strategies. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-3390-rs18234220-efb119",
       "date": "2026-12-06",
       "title": "Can Hypertemporal SST-Derived Heterogeneity Metrics Characterise Continental Shelf Sea Surface Waters? An Evaluation Using the Ocean-Surface Heterogeneity MApping (OHMA) Algorithm",
@@ -277,6 +508,32 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-bios-2026-119489-745e23",
+      "date": "2026-12-05",
+      "title": "Microneedles-coupled programmable laser-printed electrochemical sensing chip for pretreatment-free onsite detection of multiple systemic pesticides",
+      "authors": "Zhao J, Li Y, Bing Y, Ge L, Li F, Liu X",
+      "institutions": [
+        "Qingdao Agricultural University"
+      ],
+      "journal": "Biosensors & bioelectronics",
+      "doi": "10.1016/j.bios.2026.119489",
+      "url": "https://doi.org/10.1016/j.bios.2026.119489",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "Precise monitoring of multi-pesticides is crucial for mitigating food safety risks. However, the simultaneous, onsite detection of multi-pesticides in complex matrices remains challenging, particularly for systemic pesticides, due to the necessity of tedious pretreatment procedures. Herein, we report a programmable laser-printed electrochemical sensing chip that integrates hydrogel microneedles (MNs)-assisted delivery with a DNA-encoded electrode array for pretreatment-free, simultaneous, and onsite detection of multi-pesticides. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     },
     {
       "id": "10-3390-sym18122053-f47eec",
@@ -523,8 +780,121 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134039-172215",
+      "date": "2026-12-01",
+      "title": "Drift-free differential path-length stabilisation via linear spectral-interference phase locking",
+      "authors": "Jack Morse, Pedro B. Oliveira, M. Galimberti",
+      "institutions": [
+        "Imperial College London",
+        "Rutherford Appleton Laboratory",
+        "European Gravitational Observatory"
+      ],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134039",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134039",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "beam",
+      "summary": "We demonstrate a proof-of-principle, drift-free differential path-length stabilisation technique by phase-locking spectral-interference fringes. The approach is fully linear: the timing discriminator is the spectral-interference fringe shift, yielding a high slope-error signal (91.6 ± 0.6 mV/fs) referenced to optical phase and therefore sensitive to sub-cycle timing rather than a fraction of the pulse envelope as in nonlinear methods. As a demonstration, light from a Yb-based mode-locked oscillator is split into reference and transport fibres; both arms are double-passed and recombined to produce a spectral interferogram. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-ceramint-2026-155911-2be083",
+      "date": "2026-12-01",
+      "title": "Bulk-like fracture toughness of sinterless 3D-nanoprinted silica glass",
+      "authors": "Wenjuan Cheng, Jiajie Liang, Edoardo M. Rossi, Jens Bauer, Marco Sebastiani",
+      "institutions": [
+        "Roma Tre University",
+        "Karlsruhe Institute of Technology",
+        "National Interuniversity Consortium of Materials Science and Technology"
+      ],
+      "journal": "Ceramics International",
+      "doi": "10.1016/j.ceramint.2026.155911",
+      "url": "https://doi.org/10.1016/j.ceramint.2026.155911",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Two-Photon Polymerization",
+        "Glass & Silica",
+        "Thermal Management"
+      ],
+      "glyph": "tpp",
+      "summary": "Two-photon polymerization (2PP) prints silica glass with sub-100-nm features at a third of the temperature melt processing requires. Whether that glass is mechanically sound has been unknown: no fracture toughness has been reported for 2PP-printed silica, or for any other additively manufactured silica glass, even though it governs whether printed structures survive handling and thermal cycling. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1063-5-0356638-f42b4d",
+      "date": "2026-12-01",
+      "title": "Photopatternable hydrogel for next-generation biomedical and tissue engineering applications",
+      "authors": "Kavitha Govarthanan, Lakshmi Krishnan, Akanksha Jha, Abinaya Rajendran, Moeto Nagai, Suresh Ranga Rao, Tuhin Subhra Santra",
+      "institutions": [
+        "Indian Institute of Technology Madras",
+        "Toyohashi University of Technology"
+      ],
+      "journal": "Biomicrofluidics",
+      "doi": "10.1063/5.0356638",
+      "url": "https://doi.org/10.1063/5.0356638",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Selective Etching & Microfluidics",
+        "Spatiotemporal & Burst Control",
+        "Polymers & Resins",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "tpp",
+      "summary": "Photosensitive hydrogels have emerged as multifunctional smart biomaterials for biofabrication, enabling spatiotemporal control over cellular organization, matrix remodeling, microchannel formation, and micro-construct formation. This Perspective traces the gradual development of photosensitive hydrogels from early UV-responsive systems to contemporary bio-orthogonal platforms activated by visible and near-infrared light, supporting highly viable cell encapsulation and programmable 3D cellular micro-patterning. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129171-a1b60b",
+      "date": "2026-11-20",
+      "title": "Deposited Ni-NiO composite nanostructures as effective SERS substrates",
+      "authors": "Zhang Y, Zhu X, Sun Y, Song P, Guan L, Mu T, Zhou Z, Zhang J, Pan J",
+      "institutions": [
+        "Beijing Information Science & Technology University",
+        "Second Military Medical University",
+        "Chinese Academy of Sciences"
+      ],
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "doi": "10.1016/j.saa.2026.129171",
+      "url": "https://doi.org/10.1016/j.saa.2026.129171",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "pulse",
+      "summary": "Surface-enhanced Raman scattering (SERS) is a powerful technique for sensitive molecular detection, yet its practical deployment remains constrained by substrate cost and fabrication complexity. Conventional high-performance SERS substrates typically rely on noble metals patterned via lithography or vacuum deposition, whereas low-cost non-noble systems generally require further decoration with Au or Ag nanoparticles or ultrafast-laser structuring to achieve sufficient activity. Here, we develop a facile ultrasonic-assisted spin-coating route to construct a noble-metal-free Ni-NiO composite SERS substrate featuring an average nanoparticle size of 152.05 nm. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
