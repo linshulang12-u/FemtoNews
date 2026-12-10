@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-09"
+    "2026-12-10"
   ],
   "articles": [
     {
@@ -145,6 +145,169 @@
       "source": "crossref"
     },
     {
+      "id": "10-1021-acsami-6c15141-cde1d1",
+      "date": "2026-12-09",
+      "title": "Femtosecond Laser-Induced Periodic Surface Structures on Boron-Doped Diamond: Linking Surface Architecture to Electrochemical Dopamine Sensing",
+      "authors": "Jakóbczyk P, Mastellone M, Valentini V, Bellucci A, Trucchi DM, Bogdanowicz R, Pierpaoli M",
+      "institutions": [
+        "Gdańsk University of Technology",
+        "Institute of Structure of Matter"
+      ],
+      "journal": "ACS applied materials & interfaces",
+      "doi": "10.1021/acsami.6c15141",
+      "url": "https://doi.org/10.1021/acsami.6c15141",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Precision Micromachining & Trimming",
+        "Diamond",
+        "Sensing"
+      ],
+      "glyph": "lipss",
+      "summary": "Boron-doped diamond (BDD) offers exceptional chemical durability and a wide potential window for electrochemical sensing, but its sp3-carbon network limits electron transfer toward certain analytes. Introducing sp2-carbon domains can improve sensing via faster electron transfer and π-π interactions, yet how different sp2/sp3 engineering routes contribute mechanistically remains unresolved. Here, we introduce a single-step femtosecond (fs) laser approach that locally tunes sp2/sp3 hybridization on Boron-doped Carbon Nanowall (BCNW)/BDD and pristine BDD electrodes, benchmarked for dopamine detection. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1088-2515-7647-aecc85-4268aa",
+      "date": "2026-12-09",
+      "title": "Symmetry-guided modal control in elliptical femtosecond-laser-written photonic waveguides",
+      "authors": "Tadas Paulauskas, Ubaid Ur Rehman, Eimantas Dermauskas, Valdemar Stankevič",
+      "institutions": [
+        "Center for Physical Sciences and Technology"
+      ],
+      "journal": "Journal of Physics Photonics",
+      "doi": "10.1088/2515-7647/aecc85",
+      "url": "https://doi.org/10.1088/2515-7647/aecc85",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Quantum Photonics & Color Centers",
+        "Waveguides & Photonic Chips",
+        "Modeling & Simulation",
+        "Glass & Silica",
+        "Quantum Technologies"
+      ],
+      "glyph": "quantum",
+      "summary": "Few-mode photonic circuits can increase functionality without multiplying waveguide paths, but bends and fabrication errors can mix their transverse modes. Using numerical beam-propagation simulations, we investigate a strategy in which waveguide confinement and perturbation parity are engineered together in vertically elliptical femtosecond-laser-written glass waveguides. The intended modal basis comprises the even 1S mode and the vertically odd 2P y mode. No window-converged 2P x state is resolved for a lower-confinement (LC) design, whereas a higher-confinement (HC) design guides 2P x, which must therefore be isolated by symmetry. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-adfm-80141-fea715",
+      "date": "2026-12-09",
+      "title": "Quantifying the Role of Hyaluronic Acid on Collagen Fiber Mechanics via Femtosecond Laser Ablation",
+      "authors": "Hannah Larson, Faith Miller, Natalie Hawley, Olivia Ward, Alysse DeFoe, Jason A. Burdick, Sarah Calve",
+      "institutions": [
+        "University of Colorado Boulder"
+      ],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.80141",
+      "url": "https://doi.org/10.1002/adfm.80141",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Biological Tissue",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "pulse",
+      "summary": "Despite therapeutic use of hyaluronic acid (HA) for tendon injuries and tendinopathies, the role of HA in tendon mechanical behavior remains poorly understood. Here, we describe the development of a method that integrates femtosecond laser ablation, second harmonic generation imaging, and mechanical testing to quantify collagen fiber recoil within intact murine tendons under load. Fiber recoil following ablation is used as a measure of collagen fiber sliding and local viscoelastic behavior. Aging and enzymatic depletion of endogenous HA both significantly reduce tendon HA content and decrease elastic, viscoelastic, and total collagen fiber recoil, indicating diminished fiber sliding. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-614926-cbfbc8",
+      "date": "2026-12-09",
+      "title": "Vectorial polarization and spiral phase for suppressing birefringence-induced double focusing in z-cut LiNbO 3",
+      "authors": "Naoya Matsumoto, Haruyasu Itoh, Koyo Watanabe, Shin-ichiro OKIHARA, Katsuhiro Ishii",
+      "institutions": [
+        "Hamamatsu Photonics (Japan)",
+        "Graduate School for the Creation of New Photonics Industries"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.614926",
+      "url": "https://doi.org/10.1364/oe.614926",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Modeling & Simulation",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "waveguide",
+      "summary": "In z-cut LiNbO3, femtosecond laser direct writing suffers from birefringence-induced double focusing, causing difficulties in controlling the shape and position of the waveguide core. We propose combining vectorial polarization with a spiral phase to suppress this effect. Focusing simulations and laser-writing experiments demonstrate that the proposed method suppresses birefringence-induced double focusing while mitigating peak-intensity loss observed in conventional vectorial-polarization-based approaches. The normalized peak intensity increased from 0.30 to 0.55 for azimuthal polarization and from 0.24 to 0.45 for radial polarization by introducing the spiral phase. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-26434-chemrxiv-15013619-v1-b5934c",
+      "date": "2026-12-09",
+      "title": "Deep-UV Picosecond Laser Ablation for 3D Profiling",
+      "authors": "Anna Karagiannakis, Gabriel D. Parker, Anton V. Ievlev, Mehak Verma, Seyedeh Reyhaneh Shavandi, Xiao-Ying Yu, Luke Hanley",
+      "institutions": [
+        "University of Illinois Chicago",
+        "Oak Ridge National Laboratory",
+        "Nanophase Technologies (United States)"
+      ],
+      "journal": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15013619/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15013619/v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Thin Films & 2D Materials",
+        "Glass & Silica",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "film",
+      "summary": "Mass spectrometry (MS) imaging maps spatially resolved chemistry across biomedically relevant samples, yet it remains largely two-dimensional, confined to the exposed x-y surface of a sample. This study examines whether 213 nm, ~30 ps laser ablation (ps-LA) might be applied to threedimensional (3D) profiling of biologically relevant samples by MS imaging or other methods. Agar films on glass and silicon substrates, used here as a model for biomedical samples, were ablated using 213, 355, and 1064 nm pulsed laser wavelengths, and the resulting craters were characterized by scanning electron microscopy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1007-s13346-026-02274-8-29ff49",
+      "date": "2026-12-09",
+      "title": "Monodisperse LNP in developing laminated microflows - from high throughput production and loading to in vitro testing",
+      "authors": "Ebrahim TaiediNejad, Victor Krajka, Alshaimaa Abdellatif, Andreas H. Dietzel",
+      "institutions": [
+        "Technische Universität Braunschweig"
+      ],
+      "journal": "Drug Delivery and Translational Research",
+      "doi": "10.1007/s13346-026-02274-8",
+      "url": "https://doi.org/10.1007/s13346-026-02274-8",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Selective Etching & Microfluidics",
+        "Polymers & Resins"
+      ],
+      "glyph": "tpp",
+      "summary": "The encapsulation of active ingredients or mRNA in lipid nanoparticles (LNPs) improves bioavailability. Microfluidic mixers provide unique environments for the production of LNPs via antisolvent precipitation. However, the effects of microgeometries and operating conditions on antisolvent precipitation must be understood to obtain uniform LNPs of a controllable size. Furthermore, sufficient quantities must be produced for preclinical and clinical trials. Various versions of a low aspect ratio lamination mixer (LARLM) were fabricated using two-photon polymerization. In the LARLM, the organic phase forms a layer of a few micrometers, surrounded by the aqueous phase. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1021-acsaom-6c00581-e2ef2d",
       "date": "2026-12-08",
       "title": "Laser-Written Crystalline Silicon Nanoparticles for Structural Color",
@@ -248,6 +411,62 @@
         "credit": "Journal cover · Journal of Materials Science: Materials in Electronics"
       },
       "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-33402343-v2-34bf10",
+      "date": "2026-12-08",
+      "title": "Table-top 2.4-µm femtosecond laser MOPA based on Cr:ZnS/ZnSe pumped by 1.6-µm Er:YAG lasers",
+      "authors": "Daniel Gitlin, Rem Danilin, Dmitry V. Martyshkin, David N. Purschke, J. Kendrick, J. D. Katz, David Nelson, Sergey Vasilyev, Vladimir Fedorov, D. H. Froula, Sergey Mirov, J. J. Pigeon",
+      "institutions": [
+        "University of Rochester",
+        "University of Alabama at Birmingham",
+        "Laboratory for Laser Energetics"
+      ],
+      "journal": "",
+      "doi": "10.1364/opticaopen.33402343.v2",
+      "url": "https://doi.org/10.1364/opticaopen.33402343.v2",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Sources & Systems",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "source",
+      "summary": "A master oscillator power amplifier (MOPA) laser system based on Cr2+-doped zinc sulfide (ZnS) and zinc selenide (ZnSe) gain elements produced 1.3 mJ, 160-fs pulses via chirped-pulse amplification (CPA) at a wavelength near 2.4 μm. The system utilized a Cr:ZnS front end (master oscillator and preamplifier) and a multi-pass Cr:ZnSe power amplifier, all pumped at 1.64 μm using efficient in-band pumped Q-switched Er:YAG lasers. The power amplifier produced 4 mJ pulses before compression. Both Cr:ZnSe and Cr:ZnS were tested as gain media for the preamplifier, and it was determined that Cr:ZnS enabled higher gain. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-prj-611398-c1cd16",
+      "date": "2026-12-08",
+      "title": "Physics-driven vectorial inverse design for three-dimensional longitudinal field engineering",
+      "authors": "Guangrui Luan, Xuyun Yang, Xinlei Fan, Jian Lin",
+      "institutions": [
+        "University of Shanghai for Science and Technology",
+        "Shanghai Zhangjiang Laboratory",
+        "Zhangjiang Laboratory"
+      ],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.611398",
+      "url": "https://doi.org/10.1364/prj.611398",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Beam Shaping & SLM",
+        "Polymers & Resins"
+      ],
+      "glyph": "tpp",
+      "summary": "Longitudinally polarized optical fields are essential for super-resolution imaging, optical manipulation, and enhanced light–matter interactions. Here, we present a physics-driven inverse-design method that uses differentiable vectorial Rayleigh–Sommerfeld (VRS) diffraction to design compact single-layer planar diffractive elements for several longitudinally polarized fields. Controlled full-wave simulations separate the effects of continuous phase modulation and vectorial propagation. Continuous phase modulation produces the larger increase in focusing efficiency, whereas vectorial modeling gives an additional benefit that depends on the target geometry. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1021-acsami-6c19066-58c1b2",
@@ -424,6 +643,31 @@
       ],
       "glyph": "tpp",
       "summary": "Magnetic soft micro/nanorobots are untethered soft machines made of hydrogel or composite materials and magnetically actuated under remote control. This review frames the field based on fabrication routes rather than end-use applications, grouping existing methods into three categories: photopolymerization (two-photon polymerization, stereolithography, digital light processing, continuous and volumetric techniques), extrusion direct writing (direct ink writing, embedded printing, melt electrowriting), and emerging hybrid manufacturing strategies. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-12058-fdc74a",
+      "date": "2026-12-07",
+      "title": "Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains",
+      "authors": "Yang Yang, Oliver J. Shindell, David J. Cappelleri",
+      "institutions": [],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.12058",
+      "url": "https://doi.org/10.48550/arxiv.2612.12058",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Ultrafast Welding & Joining",
+        "Polymers & Resins",
+        "Integrated Photonics & Telecom"
+      ],
+      "glyph": "tpp",
+      "summary": "Snake-like magnetic microrobots composed of interconnected magnetic modules offer potential for shape reconfiguration and navigation in confined environments, but their physical realization remains challenging because of microscale fabrication and assembly constraints. This work presents two architectures incorporating cubic permanent micromagnets with alternating orientations into chains fabricated by two-photon polymerization. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -867,6 +1111,83 @@
       "source": "openalex"
     },
     {
+      "id": "10-1016-j-sna-2026-118931-c9d498",
+      "date": "2026-12-01",
+      "title": "Monolithic compliant origami microactuators fabricated by two-photon polymerization",
+      "authors": "Vegar Stubberud, Truls Straumøy, Simen Danielsen, Martin Steinert, Håkon Jarand Dugstad Johnsen",
+      "institutions": [
+        "Norwegian University of Science and Technology"
+      ],
+      "journal": "Sensors and Actuators A Physical",
+      "doi": "10.1016/j.sna.2026.118931",
+      "url": "https://doi.org/10.1016/j.sna.2026.118931",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Selective Etching & Microfluidics",
+        "Polymers & Resins",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "tpp",
+      "summary": "Miniaturized actuators are needed for microrobotics, microfluidics, biomedical tools, and compact systems, but conventional jointed mechanisms become difficult to fabricate, assemble, and actuate at small length scales. This work presents a two-stage two-photon polymerization (2PP) process for fabricating a closed, compliant monolithic Kresling origami actuator in a relatively stiff photopolymer and characterizes its pressure-dependent and cycle-dependent axial response. The actuator is printed as an open hollow Kresling tube, cleaned to remove uncured resin, and closed through a second 2PP printing step. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-ceramint-2026-155959-0404fe",
+      "date": "2026-12-01",
+      "title": "Femtosecond Laser-Fabricated Gold-Coated Alumina Microstructures for Enhanced Optical Readout of hBN Spin Defects",
+      "authors": "Leyao Li, Boyu Zhao, Bing Dong, Fei Ren, Shaojia Huang, Ruoqiu Lei, Jiale Wang, Wei Zhao, Jiaqi Ye, Zongwei Xu",
+      "institutions": [],
+      "journal": "Ceramics International",
+      "doi": "10.1016/j.ceramint.2026.155959",
+      "url": "https://doi.org/10.1016/j.ceramint.2026.155959",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantum Photonics & Color Centers",
+        "Thin Films & 2D Materials",
+        "Metals & Alloys"
+      ],
+      "glyph": "quantum",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-rineng-2026-114693-eb0fd2",
+      "date": "2026-12-01",
+      "title": "193 nm deep-UV laser micro-machining of cyclo-olefin copolymers: Process parametrization and photochemical surface engineering for binder-free metallization and microfluidic sensing",
+      "authors": "Adrián P. Menduiña, Ángel F. Doval, Javier M. González Costas, Stefan Stefanov, Gonzalo Veiga, Elena Martín, Francisco Poza, Francisco Gontad, Krishna Kant, Ralph Delmdahl, Felismina T.C. Moreira, Alejandro Rodríguez-Pena, Stefano Chiussi",
+      "institutions": [],
+      "journal": "Results in Engineering",
+      "doi": "10.1016/j.rineng.2026.114693",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114693",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Precision Micromachining & Trimming",
+        "Polymers & Resins",
+        "Sensing"
+      ],
+      "glyph": "etch",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-saa-2026-129171-a1b60b",
       "date": "2026-11-20",
       "title": "Deposited Ni-NiO composite nanostructures as effective SERS substrates",
@@ -896,5 +1217,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
