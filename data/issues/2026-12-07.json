@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-10"
+    "2026-12-11"
   ],
   "articles": [
     {
@@ -122,6 +122,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-diamond-2026-114504-7a2e40",
+      "date": "2027-02-01",
+      "title": "Terahertz dielectric response of femtosecond laser-induced single crystal diamond surface and inner amorphous carbon phase complex",
+      "authors": "Sijia Hao, Jinxin Zou, Feitong Ren, Liping Zheng, Liangxian Chen, Junjun Wei, Jinlong Liu, Chengming Li",
+      "institutions": [],
+      "journal": "Diamond and Related Materials",
+      "doi": "10.1016/j.diamond.2026.114504",
+      "url": "https://doi.org/10.1016/j.diamond.2026.114504",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Sapphire & Crystals"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-surfcoat-2026-134231-6f2255",
       "date": "2027-01-01",
       "title": "Femtosecond laser regulation of multiscale groove evolution in K424 superalloy for self-cleaning carbon deposits",
@@ -143,6 +165,310 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jmapro-2026-12-008-2eabaa",
+      "date": "2027-01-01",
+      "title": "Efficient preparation of atomically smooth 4H-SiC surfaces by flat-top-beam femtosecond laser ablation-assisted CMP",
+      "authors": "Qingfa Peng, Da Hu, Lan Jiang, Jie Hu, Wei Liu, Yijie Qiao, Jiaxin Sun",
+      "institutions": [],
+      "journal": "Journal of Manufacturing Processes",
+      "doi": "10.1016/j.jmapro.2026.12.008",
+      "url": "https://doi.org/10.1016/j.jmapro.2026.12.008",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Beam Shaping & SLM",
+        "SiC & Wide-Bandgap"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72289-0e0c75",
+      "date": "2026-12-11",
+      "title": "Distortion‐Calibrated 50‐fs Ultrafast Imaging of Plasma Formation via Frequency Upconversion",
+      "authors": "Džiugas Kimbaras, Paweł Wnuk, Rytis Butkus, Matthias F. Kling",
+      "institutions": [
+        "Department of Physics Ludwig Maximilian University of Munich Garching Germany",
+        "Max Planck Institute of Quantum Optics Garching Germany",
+        "Center For Molecular Fingerprinting Budapest Hungary"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72289",
+      "url": "https://doi.org/10.1002/lpor.72289",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Diagnostics & Pump-Probe"
+      ],
+      "glyph": "probe",
+      "summary": "We present a wide‐field ultrafast imaging technique based on non‐collinear sum‐frequency generation, achieving 50 fs temporal resolution. The approach enables near‐background‐free visualization of repetitive light‐matter interaction dynamics. We characterize spatio‐temporal distortions introduced by the imaging system and apply the technique to femtosecond laser‐induced plasma formation in air, revealing complex early‐stage dynamics under tight‐focusing conditions.",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-620602-ce29ae",
+      "date": "2026-12-10",
+      "title": "Atmospheric flame thermometry using the femtosecond laser-induced grating scattering technique",
+      "authors": "Linhui Chen, Zhentian Hao, Mingyang Zhuzou, Meng Liu, Bitao Hu, Zuoye Liu, Pengji Ding",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.620602",
+      "url": "https://doi.org/10.1364/oe.620602",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117365-2ae13f",
+      "date": "2026-12-10",
+      "title": "Coherent beam combination of high-power femtosecond laser pulses by phase error control based on fractional interference fringe counting technique",
+      "authors": "Cecilia Oanca, Ana Dincă, Razvan G. Ungureanu, Alexandru Mihalcea, Gabriel V. Cojocaru, Mihai Şerbănescu, Georgiana Giubega, Cristian Mihăilescu, R. Dabu, Sandel Simion",
+      "institutions": [
+        "University of Bucharest",
+        "National Institute for Laser Plasma and Radiation Physics",
+        "Universitatea Națională de Știință și Tehnologie Politehnica București"
+      ],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117365",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117365",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Ultrafast Sources & Systems",
+        "Sapphire & Crystals",
+        "Sensing"
+      ],
+      "glyph": "source",
+      "summary": "We report on the tiled-aperture coherent beam combination of two TW-class femtosecond laser pulses. Two 50/50 split chirped laser pulses generated by the Front-End of a 20-TW, 10 Hz, Ti:sapphire femtosecond laser system were amplified in two parallel Ti:sapphire amplifiers and temporally compressed in a common compressor. Their coherent beam combination in the far-field of a 1.5 m focal length lens was performed under two operating regimes: non-amplified and amplified split laser pulses. A reference cw 808 nm laser diode is introduced to detect the phase errors between the two combined beams. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1088-1361-651x-aecd05-6b2fc1",
+      "date": "2026-12-10",
+      "title": "A refined two-temperature molecular dynamics model for ultrafast laser ablation of copper",
+      "authors": "Saad Been Mosharof, Risma Rizqiana Haq, Mishfaqur Rahman, Syed Tawsif Islam, Shahereen Chowdhury, K. Arafat Rahman",
+      "institutions": [
+        "Bangladesh University of Engineering and Technology",
+        "Texas A&M University System",
+        "Pennsylvania State University"
+      ],
+      "journal": "Modelling and Simulation in Materials Science and Engineering",
+      "doi": "10.1088/1361-651x/aecd05",
+      "url": "https://doi.org/10.1088/1361-651x/aecd05",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys"
+      ],
+      "glyph": "burst",
+      "summary": "Accurate prediction of ultrafast laser ablation of metals remains challenging because of coupled uncertainties in optical energy deposition and electron–lattice energy transfer. In this study, a refined Two-Temperature Model-Molecular Dynamics (TTM-MD) framework is used to examine these effects for copper by integrating a wave-based electromagnetic (EM) formulation for laser absorption, hydrodynamic material transport, and systematically evaluating the influence of electron-phonon coupling. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117341-46ce45",
+      "date": "2026-12-10",
+      "title": "Chemical liquid-assisted picosecond laser drilling of GH4169 superalloy: Effects of liquid flow mode on micro-hole quality",
+      "authors": "Kaibo Xia, Zheyuan Yue, Zhongqi Wang, Dehu Qi, Qing Yun Lin",
+      "institutions": [],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117341",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117341",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Metals & Alloys",
+        "Aerospace & Nuclear"
+      ],
+      "glyph": "drill",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1021-acs-jpclett-6c03644-8f7cc0",
+      "date": "2026-12-10",
+      "title": "High-Precision Determination of the Intermolecular Vibrational Frequency in the Argon Dimer by Wave Packet Imaging Spectroscopy",
+      "authors": "Tomomi Murai, Urara Sato, Nanaho Yoshizawa, Kenta Mizuse, Yasuhiro Ohshima",
+      "institutions": [
+        "Institute of Science Tokyo",
+        "Kitasato University"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "doi": "10.1021/acs.jpclett.6c03644",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03644",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Diagnostics & Pump-Probe"
+      ],
+      "glyph": "probe",
+      "summary": "The argon dimer (Ar2) is one of the simplest systems bound by dispersion interactions, and its vibrational energy-level structure is essential for reconstructing the two-body interaction potential. However, direct spectroscopic access to its rovibrational structure remains challenging. Here, we employ a time-domain approach to address the formidable task. Intense ultrashort laser pulses were used to induce wave packets in Ar2 through impulsive stimulated Raman excitation, and the subsequent wave packet dynamics was probed by time-resolved Coulomb explosion imaging. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1116-6-0006019-e1c7d7",
+      "date": "2026-12-10",
+      "title": "Simulation and cold-test validation of a sub-THz traveling-wave tube with a metamaterial-inspired slow-wave structure fabricated by laser micromachining",
+      "authors": "Igor A. Navrotskiy, Dmitry A. Bessonov, Ростунцова Алёна Александровна, Roman A. Torgashov, Dmitry A. Nozhkin, Valeriy V. Emelianov, Sergey Yu. Molchanov, Alexey A. Serdobintsev, Viktor V. Galushka, Рыскин Никита Михайлович",
+      "institutions": [
+        "Russian Academy of Sciences",
+        "Kotelnikov Institute of Radioengineering and Electronics of the Russian Academy of Sciences",
+        "Saratov State University"
+      ],
+      "journal": "Journal of Vacuum Science & Technology B Nanotechnology and Microelectronics Materials Processing Measurement and Phenomena",
+      "doi": "10.1116/6.0006019",
+      "url": "https://doi.org/10.1116/6.0006019",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Micro-Optics & Metasurfaces",
+        "Spatiotemporal & Burst Control",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "waveguide",
+      "summary": "This article presents the results of fabrication and cold-test electromagnetic validation of the metamaterial-inspired slow-wave structure (SWS) for a W-band traveling-wave tube (TWT) amplifier. The SWS adopts a metasurface plate with 75 dumbbell-shaped slot resonators placed inside a shell waveguide. The SWS circuit is fabricated from thin molybdenum plates by laser micromachining with nanosecond-pulse duration. After laser cutting, the plates are copper-plated, assembled, and brazed. Cold-test measurements of the S-parameters demonstrate transmission loss of −6 dB or 0.08 dB/period in the 98–105 GHz frequency range. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-nap2-70399-5c0d93",
+      "date": "2026-12-10",
+      "title": "End‐to‐End Beam Shaping via Physics‐Embedded Deep Learning for Femtosecond Laser Direct Patterning",
+      "authors": "Xupeng Yuan, Junyong Zhang, Yan Xue, Cong Chen, Ke Liu, Xin Zheng, Xiao Liang, Yanli Zhang, Xiuping Zhang, Yang Liao, Yuxin Leng",
+      "institutions": [
+        "CAS Center for Excellence in Ultra‐intense Laser Science Shanghai China"
+      ],
+      "journal": "Nanophotonics",
+      "doi": "10.1002/nap2.70399",
+      "url": "https://doi.org/10.1002/nap2.70399",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "beam",
+      "summary": "High‐precision phase design for laser beam shaping is critical for improving the processing efficiency and fabrication quality of femtosecond laser direct patterning. Existing approaches mostly learn the intensity‐to‐phase mapping purely from data, or employ the physical model only as an output‐level loss; both suffer from insufficient physical consistency and depend on large‐scale labeled datasets. To address these bottlenecks, this work proposes a strongly coupled physics‐embedded deep learning framework with feature‐level embedding for high‐accuracy phase prediction. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adma-76090-59f1f4",
+      "date": "2026-12-10",
+      "title": "Laser‐Nanoprinted Broadband Flat Optics in Liquid‐Metal‐Derived 2D Tin Oxide",
+      "authors": "Xiangyang Guo, Guiyuan Cao, Huihui Zhang, Shengyao Yang, Jiahui Li, Junlin Lu, Yiwen Mai, Chenglong Xu, Zhilong Zhou, Ali Zavabeti, Han Lin, Baohua Jia",
+      "institutions": [
+        "Micro Nano Research Facility (MNRF) RMIT University Melbourne Victoria Australia",
+        "School of Engineering"
+      ],
+      "journal": "Advanced Materials",
+      "doi": "10.1002/adma.76090",
+      "url": "https://doi.org/10.1002/adma.76090",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Thin Films & 2D Materials",
+        "Metals & Alloys"
+      ],
+      "glyph": "tpp",
+      "summary": "Two‐dimensional (2D) metal oxides grown at liquid‐metal (LM) interfaces offer a scalable route to ultrathin, transparent, and chemically tunable materials for next‐generation optoelectronics. Yet their translation into functional flat optics remains constrained by a central challenge: a continuous few‐nanometer film cannot shape light unless its optical phase and amplitude are spatially programmed. Conventional routes rely on multi‐step nanolithography to define subwavelength structures, but these processes are costly, slow, and often incompatible with fragile LM‐derived oxides. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s10878-026-01520-6-5dee15",
+      "date": "2026-12-10",
+      "title": "Online parallel-batch scheduling with deterioration effect for minimizing makespan or maximum batch-processing load in the semiconductor diffusion process",
+      "authors": "Jiahe Wang, Xiaoyu Shao, Zhenning Zhang, Ran Ma, Yuzhong Zhang",
+      "institutions": [],
+      "journal": "Journal of Combinatorial Optimization",
+      "doi": "10.1007/s10878-026-01520-6",
+      "url": "https://doi.org/10.1007/s10878-026-01520-6",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-17102-712569",
+      "date": "2026-12-10",
+      "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+      "authors": "George D. Tsibidis",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.17102",
+      "url": "https://arxiv.org/abs/2612.17102",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "lipss",
+      "summary": "Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths λ_L e [248, 1030] nm and interpulse delays Δτ e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion relations. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1021-acsami-6c15141-cde1d1",
@@ -1188,6 +1514,51 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-jaecs-2026-100591-2a5ca2",
+      "date": "2026-12-01",
+      "title": "Simultaneous Imaging of OH and H Using Femtosecond Laser-Induced Fluorescence in Hexamethyldisiloxane-Doped Jets Inside Laminar Flames",
+      "authors": "Michael Stuhr, Matthew Hay, John Hyunwoo Kim, Margaret S. Wooldridge, Waruna D. Kulatilaka, Robert S. Tranter",
+      "institutions": [],
+      "journal": "Applications in Energy and Combustion Science",
+      "doi": "10.1016/j.jaecs.2026.100591",
+      "url": "https://doi.org/10.1016/j.jaecs.2026.100591",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-talanta-2026-131104-dd5ab9",
+      "date": "2026-12-01",
+      "title": "T-shaped laser-induced graphene electrochemical lateral flow immunodevice for extracellular vesicles",
+      "authors": "Clara Saweres-Argüelles, Ida Valeria Di Cristoforo, Annalisa Scroccarello, Flavio Della Pelle, Alberto Sánchez-Calvo, Davide Paolini, Dario Compagnone, María Carmen Blanco-López",
+      "institutions": [],
+      "journal": "Talanta",
+      "doi": "10.1016/j.talanta.2026.131104",
+      "url": "https://doi.org/10.1016/j.talanta.2026.131104",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-saa-2026-129171-a1b60b",
       "date": "2026-11-20",
       "title": "Deposited Ni-NiO composite nanostructures as effective SERS substrates",
@@ -1214,8 +1585,38 @@
       "feature": false,
       "fig": null,
       "source": "europepmc"
+    },
+    {
+      "id": "10-1038-s44172-026-00763-9-abcabe",
+      "date": "2026-08-31",
+      "title": "Femtosecond laser tagging velocimetry in hypersonic arc-jet airflow",
+      "authors": "Gieder A, Dogariu LE, Chander N, Velky A, Maddalena L, Palmquist D, Dogariu A",
+      "institutions": [
+        "Aerodynamics Research Center",
+        "SpeckoDyne Corporation",
+        "Texas A&M University"
+      ],
+      "journal": "Communications engineering",
+      "doi": "10.1038/s44172-026-00763-9",
+      "url": "https://doi.org/10.1038/s44172-026-00763-9",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Modeling & Simulation"
+      ],
+      "glyph": "model",
+      "summary": "Hypersonic flight and atmospheric re-entry simulations conducted in high-enthalpy ground test facilities aim to recreate the natural conditions of high altitude and thermally demanding flights. The current instrumentation used for measuring flow dynamics parameters and validating computational models lacks the capability for direct, nonintrusive measurements, largely due to its limited applicability in such hostile environments. Here we demonstrate direct and nonintrusive velocimetry measurements in the undisturbed hypersonic air flow and in the air flow near an object's surface within an arc-heated test facility using Femtosecond Laser Electronic Excitation Tagging (FLEET). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1038-s44172-026-00763-9-abcabe.jpg",
+        "kind": "figure",
+        "credit": "CC BY-NC-ND · via nature.com"
+      },
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
