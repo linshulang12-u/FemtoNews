@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-12"
+    "2026-12-13"
   ],
   "articles": [
     {
@@ -188,6 +188,33 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-nxmate-2026-104261-454bf7",
+      "date": "2026-12-12",
+      "title": "Dual-laser synthesis of PVP-BSA-stabilized Au–Ag nanoalloys with composition-dependent antibacterial activity",
+      "authors": "Siti Masyithah, Affi Nur Hidayah, Muhandis Shiddiq, Yessie Widya Sari",
+      "institutions": [
+        "IPB University",
+        "National Research and Innovation Agency"
+      ],
+      "journal": "Next Materials",
+      "doi": "10.1016/j.nxmate.2026.104261",
+      "url": "https://doi.org/10.1016/j.nxmate.2026.104261",
+      "oa": true,
+      "license": "CC BY-NC",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids",
+        "Sapphire & Crystals",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "nano",
+      "summary": "Gold–silver (Au–Ag) nanoalloys are attractive antibacterial materials because composition and surface chemistry tune their optical, colloidal and biological properties. PVP-BSA-stabilized Au–Ag nanoalloys were prepared by a sequential laser route: AuNPs and AgNPs were synthesized separately by Nd:YAG pulsed laser ablation in liquid in PVP, mixed at controlled Au:Ag ratios, alloyed with a femtosecond laser to give Au 0.25 Ag 0.75 , Au 0.50 Ag 0.50 and Au 0.75 Ag 0.25 , and then stabilized with BSA. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1002-lpor-72289-0e0c75",
@@ -1721,5 +1748,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
