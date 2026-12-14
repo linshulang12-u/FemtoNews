@@ -1,0 +1,220 @@
+{
+  "id": "2026-12-14",
+  "number": 7,
+  "date": "2026-12-14",
+  "window": [
+    "2026-12-14",
+    "2026-12-14"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117449-6b8048",
+      "date": "2027-05-01",
+      "title": "Ultrafast ablation and interfacial dislocation evolution in γ/γ′ dual-phase Ni-based single-crystal superalloys under femtosecond laser irradiation",
+      "authors": "Wenshuo Hao, Duyao Zhang, Zihui Dong, Yaowen Hu, Ran Cui, Hao Chen, Hongbiao Dong",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117449",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117449",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Sapphire & Crystals",
+        "Aerospace & Nuclear"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s44174-026-00820-z-4a5454",
+      "date": "2026-12-13",
+      "title": "Surfactant-Free PLAL Synthesis of Se@Au Core–Shell Nanoparticles: Structural Characterization and Broad-Spectrum Antimicrobial Efficacy",
+      "authors": "Aliyaa A. Urabe, Zainab D. Abd Ali, Shaymaa Ahmed Kadhim, Nazar Khalaf Mahan, Uday Muhsin Nayef, Mohammed Waleed Muayad",
+      "institutions": [
+        "Ministry of Education",
+        "Scientific Research Commission",
+        "Mustansiriyah University"
+      ],
+      "journal": "Biomedical Materials & Devices",
+      "doi": "10.1007/s44174-026-00820-z",
+      "url": "https://doi.org/10.1007/s44174-026-00820-z",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids"
+      ],
+      "glyph": "nano",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1038-s41467-026-80140-4-d2ba39",
+      "date": "2026-12-12",
+      "title": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
+      "authors": "Ting Ma, Haiming Qiu, Xianjin Liu, Qiwen Bao, Derui Zeng, Shuji Mo, Yongkang Dong, Xuejin Li, Jun‐Jun Xiao, Jiajun Tian",
+      "institutions": [
+        "Harbin Institute of Technology",
+        "Chinese University of Hong Kong, Shenzhen"
+      ],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-80140-4",
+      "url": "https://doi.org/10.1038/s41467-026-80140-4",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Fiber Gratings & Devices",
+        "Modeling & Simulation",
+        "Polymers & Resins",
+        "Integrated Photonics & Telecom"
+      ],
+      "glyph": "tpp",
+      "summary": "Reconstructive spectrometers combine complex optical encoding with computational inference, yet their physical limits remain unclear. We establish a fundamental relationship between spectral reconstruction accuracy and Fisher information (FI), revealing inherent super-resolution capability under high signal-to-noise conditions. Guided by this principle, we develop a metafiber spectrometer with four layers of volumetric freeform disordered metasurfaces fabricated by two-photon polymerization directly on a fiber end-face. Cascaded diffraction from randomized meta-atoms enhances spatial-field disorder and spectral distinguishability. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1038-s41528-026-00681-y-f832a8",
+      "date": "2026-12-12",
+      "title": "A high-precision bulk-metal ECoG electrode array enabled by laser patterning and selective release for long-term bidirectional neural interfaces",
+      "authors": "Xinghan Zhang, Yang Wang, Ying Chen, 汤戎昱, Xing Xu, Yijun Wang, Weihua Pei",
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Institute of Semiconductors",
+        "University of Chinese Academy of Sciences"
+      ],
+      "journal": "npj Flexible Electronics",
+      "doi": "10.1038/s41528-026-00681-y",
+      "url": "https://doi.org/10.1038/s41528-026-00681-y",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Precision Micromachining & Trimming",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "Electrocorticography (ECoG) electrode arrays enable high-quality recording and modulation of cortical neural signals with relatively low invasiveness, offering broad potential in neuroscience research, disease diagnosis and treatment, and brain–computer interfaces. Laser micromachining of metal foils provides an approach to fabricating these electrodes, but non-electrode metal regions typically require manual peeling after patterning, making the fabrication of fine electrode structures more challenging. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-micrna-2026-209069-ffab8d",
+      "date": "2026-12-01",
+      "title": "Multiscale Simulation of Ultrafast Thermoelastic Dynamics in Femtosecond Laser Machining of Inconel 718 Alloy",
+      "authors": "Donghan Yang, Zhiqiang He, Ling Li, Mengya Zhang, Jibang Liao, Yi Liu",
+      "institutions": [
+        "University of Shanghai for Science and Technology",
+        "Shanghai Zhongqiao Vocational and Technical University",
+        "Shanghai Jiao Tong University"
+      ],
+      "journal": "Micro and Nanostructures",
+      "doi": "10.1016/j.micrna.2026.209069",
+      "url": "https://doi.org/10.1016/j.micrna.2026.209069",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Modeling & Simulation",
+        "Metals & Alloys"
+      ],
+      "glyph": "model",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-rineng-2026-114741-81a115",
+      "date": "2026-12-01",
+      "title": "Sustainable polyaniline/NiFe2O4-reinforced laser-carbonized polyimide with excellent synergistic effects for flexible planar micro-supercapacitor electrodes",
+      "authors": "Katayoon Gholami laelabadi, Iraj Manouchehri, Abdollah Salimi",
+      "institutions": [
+        "University of Kurdistan"
+      ],
+      "journal": "Results in Engineering",
+      "doi": "10.1016/j.rineng.2026.114741",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114741",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Polymers & Resins",
+        "Integrated Photonics & Telecom"
+      ],
+      "glyph": "carbon",
+      "summary": "The development of flexible and compact micro-energy storage devices requires electrode architectures that simultaneously provide high energy density, rapid charge transport, mechanical flexibility, and long-term stability. Herein, a flexible interdigitated micro-supercapacitor (MSC) is developed with high-stability ternary laser-induced graphene (LIG)-based nanocomposites. The LIG micro-electrodes have directly fabricated on commercial polyimide films using an in-situ direct laser writing technique, followed via a simple drop-casting process to incorporate the polyaniline/NiFe 2 O 4 (PNF) nanocomposites. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-ceramint-2026-156010-bcb114",
+      "date": "2026-12-01",
+      "title": "Ultrashort Pulse Laser Direct Welding of Dissimilar Materials of Kovar Alloy and Quartz Glass: Interfacial Microstructure and Formation Mechanism",
+      "authors": "Shuye Zheng, Yu Huang, Yiyang Hu, Youting Gan, Fei Yan, Chunming Wang",
+      "institutions": [],
+      "journal": "Ceramics International",
+      "doi": "10.1016/j.ceramint.2026.156010",
+      "url": "https://doi.org/10.1016/j.ceramint.2026.156010",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Glass & Silica"
+      ],
+      "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-14489-glc-2026-11-pp-003-008-8663e3",
+      "date": "2026-11-01",
+      "title": "LASER WELDING OF GLASS-CERAMICS WITH NEAR-ZERO CTE",
+      "authors": "S. S. Fedotov, A. S. Lipatiev, T. O. Lipateva, R. R. Saifutyarov, V. I. Savinkov, K. E. Tregubov, K. V. Shirshova, N. R. Zapotylko, V. N. Sigaev",
+      "institutions": [],
+      "journal": "Steklo i Keramika",
+      "doi": "10.14489/glc.2026.11.pp.003-008",
+      "url": "https://doi.org/10.14489/glc.2026.11.pp.003-008",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Glass & Silica"
+      ],
+      "glyph": "weld",
+      "summary": "The process of femtosecond laser welding of lithium aluminosilicate glass ceramics was studied. The influence of laser pulse energy (1…10 µJ), scanning speed, and focusing depth on the geometrical characteristics and structural changes in the material was investigated. Using optical and scanning electron microscopy as well as Raman spectroscopy, it was shown that exposure to pulses with an energy of 2 µJ and above induces local amorphization of the glass ceramic structure. It was found that an increase in energy leads to an increase in the weld height from 130 to 240 µm, while variations in scanning speed within the studied range do not have a significant effect. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-14"
+}
