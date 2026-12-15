@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-14"
+    "2026-12-16"
   ],
   "articles": [
     {
@@ -24,6 +24,237 @@
       ],
       "glyph": "pulse",
       "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-2351-7-0002211-fd05ff",
+      "date": "2026-12-15",
+      "title": "Femtosecond bi-burst glass processing with a ring-adjustable diffractive Bessel module",
+      "authors": "Guillaume Lafoy, Antoine Rivard, Christophe Arnaud",
+      "institutions": [],
+      "journal": "Journal of Laser Applications",
+      "doi": "10.2351/7.0002211",
+      "url": "https://doi.org/10.2351/7.0002211",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Beam Shaping & SLM",
+        "Glass & Silica"
+      ],
+      "glyph": "dicing",
+      "summary": "Femtosecond bi-burst irradiation and a ring-adjustable diffractive Bessel objective are combined here, to our knowledge for the first time, for volumetric scribing and cleaving of glass. The all-fused-silica module, whose zone length is specified from 80 μm to 1.5 mm in air with a nominal 2 μm core, was operated with an ytterbium femtosecond laser (1030 nm, 500 fs). Direct in-air axial profiling at ring graduations 20, 35, and 50 yielded FWHM lengths of 447, 727, and 1019 μm, confirming axial tunability over the measured range at a fixed 6.3 mm input beam diameter. On 1 mm soda-lime glass, 473 trials mapped the single-pulse, MHz-burst, GHz-burst, and bi-burst regimes. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41467-026-81153-9-ae0bbd",
+      "date": "2026-12-15",
+      "title": "Engineering phase transitions with photoredox-driven nonequilibrium interactions for direct laser writing of biomolecular materials",
+      "authors": "Xiaofeng Li, Jialin Lai, Yaxin Huang, Dongdong Jin, Qiujiang Liang, Mingliang Li, Qingxin Guo, Yingnan Cao, Wei Wang, Lu Shi, Jinhong Guo, Binglin Zeng, Xing Ma, Jinyao Tang",
+      "institutions": [],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-81153-9",
+      "url": "https://doi.org/10.1038/s41467-026-81153-9",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0362001-3614ad",
+      "date": "2026-12-15",
+      "title": "Multi-pulse optical vortex laser ablation in liquid: Potential contribution of plasmonic effects to asymmetric microstructure growth",
+      "authors": "Haruki Kawaguchi, Ryo Yasuhara, Reina Miyagawa, Koji Sugioka, Yoshiaki Nishijima, Hiroaki Furuse, Masato Ota, Hiyori Uehara",
+      "institutions": [
+        "National Institute for Fusion Science",
+        "The Graduate University for Advanced Studies",
+        "Nagoya Institute of Technology 3"
+      ],
+      "journal": "APL Photonics",
+      "doi": "10.1063/5.0362001",
+      "url": "https://doi.org/10.1063/5.0362001",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Nanoparticles & Ablation in Liquids",
+        "Beam Shaping & SLM",
+        "Metals & Alloys"
+      ],
+      "glyph": "etch",
+      "summary": "Multi-pulse femtosecond optical vortex laser ablation in liquids was demonstrated as a new laser microfabrication approach. Despite the incident optical vortex beam’s symmetric, ring-shaped intensity profile, asymmetric, three-dimensional, bow-tie-like microstructures formed on a tungsten surface. The structural asymmetry developed in the direction of linear polarization and became increasingly pronounced with multi-pulse accumulation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-accountsmr-6c00335-77ec6e",
+      "date": "2026-12-15",
+      "title": "Inkjet-Enabled Photonics: From Materials to Architectures and Light Manipulation",
+      "authors": "Kaixuan Li, Huizeng Li, Yanlin Song",
+      "institutions": [
+        "National University of Singapore",
+        "Institute of Chemistry",
+        "University of Chinese Academy of Sciences"
+      ],
+      "journal": "Accounts of Materials Research",
+      "doi": "10.1021/accountsmr.6c00335",
+      "url": "https://doi.org/10.1021/accountsmr.6c00335",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Two-Photon Polymerization",
+        "AI & Process Optimization",
+        "Polymers & Resins",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "tpp",
+      "summary": "Conspectus Precise control and utilization of light are central to modern photonics and optoelectronics, underpinning a broad range of technologies spanning light generation, propagation, modulation, and perception. As optical systems become increasingly sophisticated, their performance relies not only on the intrinsic properties of optical materials but also on the rational engineering of photonic architectures that govern light–matter interactions across multiple length scales. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-621140-d5f1a9",
+      "date": "2026-12-14",
+      "title": "Enhancing laser-induced damage resistance of 355 nm HfO₂/SiO₂ multilayer coatings by femtosecond laser conditioning",
+      "authors": "Kaixin Yuan, Yan Cheng, Shichen Wang, Han Wu, zheng tingting, Chenying Yang, Xuefeng Yi, Yueguang Zhang, Weidong Shen",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.621140",
+      "url": "https://doi.org/10.1364/ao.621140",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ceramics & Coatings"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-ao-613247-fcf96b",
+      "date": "2026-12-14",
+      "title": "Single-shot imaging of laser-induced forward transfer in the nanosecond-to-microsecond regime",
+      "authors": "Ryota Tamemoto, Shoei Koide, Keisaku Yamane, Yasunori Toda, Ryuji Morita",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.613247",
+      "url": "https://doi.org/10.1364/ao.613247",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adma-76074-d21711",
+      "date": "2026-12-14",
+      "title": "Laser‐Induced Metal Plasma Synthesis of High‐Entropy Nanoparticle‐Assembled Film for High‐Performance Al‐NO 3 − Flow Battery",
+      "authors": "Man Huang, Riming Hu, Yuke Chen, Wanqiang Yu, Xiaojia Wang, Chenzhe Li, Hua Tan, Dehui Sun, Fan Lv, Fengrui Liu, Yuhai Zhang, Hong Liu, Shaojun Guo, Weijia Zhou",
+      "institutions": [
+        "Department of Chemistry Tsinghua University Beijing P.R. China",
+        "State Key Laboratory of Crystal Materials Shandong University Jinan P.R. China",
+        "School of Materials Science and Engineering Peking University Beijing P.R. China"
+      ],
+      "journal": "Advanced Materials",
+      "doi": "10.1002/adma.76074",
+      "url": "https://doi.org/10.1002/adma.76074",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Thin Films & 2D Materials",
+        "Metals & Alloys",
+        "Energy & Batteries"
+      ],
+      "glyph": "film",
+      "summary": "High‐entropy alloys (HEAs) are promising electrocatalysts, yet their controllable synthesis is constrained by thermodynamic equilibrium. Here, we develop a universal pulsed‐laser confined bombardment (PLCB) strategy that enables the rapid fabrication of nanoparticle‐assembled, self‐supported HEA films with high compositional flexibility (up to 11 elements), and featuring remarkable efficiency (one metal tablet yields >40 self‐supported film) and outstanding scalability, supporting microscale patterns and fabrication of large‐area film electrodes up to 200 mm in diameter. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-jproteome-6c00684-95a33f",
+      "date": "2026-12-14",
+      "title": "Spectronaut-nf: A Nextflow Pipeline for Parallel Processing of DIA Data with Spectronaut",
+      "authors": "Chinmaya Narayana Kotimoole, Mohammad Arefian, Emma C. McKay, Sandeep Kasaragod, Grzegorz Skoraczyński, Ben C. Collins",
+      "institutions": [
+        "Queen’s University of Belfast",
+        "University of Glasgow",
+        "MRC-University of Glasgow Centre for Virus Research"
+      ],
+      "journal": "Journal of Proteome Research",
+      "doi": "10.1021/acs.jproteome.6c00684",
+      "url": "https://doi.org/10.1021/acs.jproteome.6c00684",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "beam",
+      "summary": "Contemporary proteomics methods can now generate large-scale data-independent acquisition (DIA) data sets of thousands of files that demand substantial computational resources for efficient analysis. Spectronaut is a widely used platform for DIA data processing; however, large-scale searches are often constrained by computational performance and long execution times when they are run on single workstations. Here, we present Spectronaut-nf, a Nextflow-based pipeline that enables the scalable and parallelized execution of Spectronaut analyses across high-performance computing (HPC) environments. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1136-jsrd-2026-000037-ce0869",
+      "date": "2026-12-14",
+      "title": "Rethinking the pathophysiology of gastrointestinal involvement in systemic sclerosis: from sequential dogma to an integrated, multihit model of parallel processes",
+      "authors": "Luisa Bertin, Federico Villegas García, Luis G Alcala-Gonzalez, Zsuzsanna Hortobagyi McMahan",
+      "institutions": [
+        "University of Padua",
+        "Vall d’Hebron University Hospital (HUVH)",
+        "Specialty Hospital at La Raza Medical Center"
+      ],
+      "journal": "Journal of Scleroderma and Related Disorders",
+      "doi": "10.1136/jsrd-2026-000037",
+      "url": "https://doi.org/10.1136/jsrd-2026-000037",
+      "oa": true,
+      "license": "CC BY-NC 4.0",
+      "categories": [
+        "Biological Tissue"
+      ],
+      "glyph": "pulse",
+      "summary": "The gastrointestinal (GI) tract is the most frequently affected internal organ system in systemic sclerosis (SSc), contributing substantially to morbidity and mortality, yet no disease-modifying therapy exists. For three decades, GI pathogenesis has been framed as a largely sequential process in which neural dysfunction, possibly secondary to microvascular injury, is followed by smooth muscle atrophy and ultimately irreversible fibrosis. This paradigm remains incompletely validated and does not account for the heterogeneity of GI involvement seen in clinical and pathological studies. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -51,6 +282,60 @@
       "glyph": "nano",
       "summary": "",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-vision10050111-968c18",
+      "date": "2026-12-13",
+      "title": "Clinical Outcomes During the Introduction and Optimization of Keratorefractive Lenticule Extraction on a New Femtosecond-Laser Platform: A Consecutive Single-Surgeon Series",
+      "authors": "Kishore Raj Pradhan, Samuel Arba‐Mosquera",
+      "institutions": [
+        "SCHWIND eye-tech-solutions (Germany)"
+      ],
+      "journal": "Vision",
+      "doi": "10.3390/vision10050111",
+      "url": "https://doi.org/10.3390/vision10050111",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "Purpose: To describe the evolution of visual and refractive outcomes and treatment characteristics during the introduction and clinical optimization of the SCHWIND ATOS/SmartSight platform by a surgeon with previous KLEx experience. Methods: This retrospective, single-surgeon study included 2134 consecutively treated eyes of 1100 patients. The principal phase-based analysis used postoperative examinations in a fixed 3-month window (3 to less than 6 months), with patient-clustered generalized estimating equations (GEE). A complementary analysis used the longest available examination beyond 3 months for each eye. Results: The principal 3-month analysis included 1408 eyes from 758 patients. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-advs-79287-22de31",
+      "date": "2026-12-13",
+      "title": "Octave Bandwidth 3D‐Printed Couplers for Low‐Loss Thin‐Film Lithium Tantalate Circuits",
+      "authors": "Erik Jung, Xinyu Ma, Jan Brandes, Caghan Ünlüer, Shabnam Taheriniya, Seongmin Jo, Philipp Schmidt, Eric Biedert, Liam McRae, Julian Rasmus Bankwitz, Frank Brückerhoff‐Plückelmann, Wolfram H. P. Pernice",
+      "institutions": [
+        "Heidelberg University",
+        "University of Münster",
+        "CeNTech"
+      ],
+      "journal": "Advanced Science",
+      "doi": "10.1002/advs.79287",
+      "url": "https://doi.org/10.1002/advs.79287",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Optical Computing",
+        "Polymers & Resins",
+        "Integrated Photonics & Telecom"
+      ],
+      "glyph": "computing",
+      "summary": "Low-loss, broadband photonic integrated circuits (PICs) are critical enablers for optical communications, photonic computing, and quantum applications. Lithium tantalate on insulator (LTOI) is an emerging photonic platform offering a wide transparency window and a strong Pockels effect, enabling efficient electro-optic modulation and high data rates. Here, we present the first implementation on LTOI of efficient out-of-plane polymer coupling interfaces fabricated via 3D direct laser writing for both fully etched strip and partially etched rib waveguides, achieving ultra-low coupling losses of 0.9 dB (strip) and 1.25 dB (rib) per interface. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -109,6 +394,65 @@
       "glyph": "lipss",
       "summary": "Electrocorticography (ECoG) electrode arrays enable high-quality recording and modulation of cortical neural signals with relatively low invasiveness, offering broad potential in neuroscience research, disease diagnosis and treatment, and brain–computer interfaces. Laser micromachining of metal foils provides an approach to fabricating these electrodes, but non-electrode metal regions typically require manual peeling after patterning, making the fabrication of fine electrode structures more challenging. …",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-ijms272411310-59421b",
+      "date": "2026-12-12",
+      "title": "Laser-Induced Optical Breakdown for Melasma and Photoaging: Mechanisms, Clinical Evidence, and Optical Coherence Tomography Monitoring—A Narrative Review",
+      "authors": "Kimber Allison Ko Ong, Yen Jen Wang, Tzong‐Yuan Juang, Chang Cheng Chang",
+      "institutions": [
+        "China Medical University",
+        "China Medical University Hospital",
+        "Mackay Memorial Hospital"
+      ],
+      "journal": "International Journal of Molecular Sciences",
+      "doi": "10.3390/ijms272411310",
+      "url": "https://doi.org/10.3390/ijms272411310",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Micro-Optics & Metasurfaces",
+        "AI & Process Optimization",
+        "Biological Tissue",
+        "Biomedical & Life Science",
+        "Reviews"
+      ],
+      "glyph": "microoptics",
+      "summary": "Background: Fractional picosecond lasers can generate laser-induced optical breakdown (LIOB), a spatially confined photomechanical microinjury proposed to add regenerative effects to pigment fragmentation in melasma and photoaging. Methods: We conducted a structured narrative review of PubMed/MEDLINE, Scopus, ScienceDirect, and Google Scholar (January 2015 to 15 March 2026), supplemented by reference-list screening and targeted searches during peer review. Evidence was synthesized qualitatively and classified by study design; no formal risk-of-bias assessment or meta-analysis was performed. Results: Forty-seven sources were synthesized. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-met16121385-a8e01d",
+      "date": "2026-12-12",
+      "title": "Preparation and Formation Mechanism of Imprinted Structural Colors on Silver Surfaces",
+      "authors": "Yi Wang, Peng Zhang, Xiao-Yu Jin, Yi Pan, Xin-Huan Niu",
+      "institutions": [
+        "Beijing University of Technology",
+        "Cangzhou Normal University"
+      ],
+      "journal": "Metals",
+      "doi": "10.3390/met16121385",
+      "url": "https://doi.org/10.3390/met16121385",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Modeling & Simulation",
+        "Metals & Alloys",
+        "Imaging & Displays"
+      ],
+      "glyph": "lipss",
+      "summary": "To address the severe pollution, poor durability, and low efficiency of traditional silver coin coloring, a novel “picosecond laser patterning and cold-pressing transfer” process is proposed for structural color fabrication. First, optimized laser parameters (power of 0.06 W, speed of 175 mm/s, hatch spacing of 10 μm) were utilized to induce visually highly regular laser-induced periodic surface structures (LIPSS) with a representative depth of 248 nm on die steel templates. At an optimal cold-pressing load of 600 kN, the silver substrate undergoes sufficient plastic flow (92.6% filling rate) to replicate these microstructures. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -192,6 +536,54 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-jece-2026-126294-ff2f94",
+      "date": "2026-12-01",
+      "title": "Laser-Induced Graphene-MoS2 Hybrid Interface for Selective Electrochemical Sensing of Imidacloprid",
+      "authors": "Sriraksha Rao, Sowmya R Holla, M. Selvakumar, Subbalaxmi Selvaraj",
+      "institutions": [],
+      "journal": "Journal of Environmental Chemical Engineering",
+      "doi": "10.1016/j.jece.2026.126294",
+      "url": "https://doi.org/10.1016/j.jece.2026.126294",
+      "oa": true,
+      "license": "CC BY-NC 4.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-addma-2026-105468-90cc8e",
+      "date": "2026-12-01",
+      "title": "Numerical study of light self-focusing-induced striations in tomographic volumetric additive manufacturing",
+      "authors": "M. Aarab, B.H.W. Moonen, M.G.D. Geers, J.J.C. Remmers",
+      "institutions": [],
+      "journal": "Additive Manufacturing",
+      "doi": "10.1016/j.addma.2026.105468",
+      "url": "https://doi.org/10.1016/j.addma.2026.105468",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Modeling & Simulation"
+      ],
+      "glyph": "tpp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-14489-glc-2026-11-pp-003-008-8663e3",
       "date": "2026-11-01",
       "title": "LASER WELDING OF GLASS-CERAMICS WITH NEAR-ZERO CTE",
@@ -216,5 +608,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }
