@@ -31,6 +31,37 @@
       "source": "crossref"
     },
     {
+      "id": "10-1007-978-1-0716-5579-5-11-186662",
+      "date": "2027-01-01",
+      "title": "Photopolymerized Three-Dimensional Fiber Arrays Mimicking the Extracellular Matrix for the Study of Immune Cell Migration",
+      "authors": "Calvente I, Nematollahi E, Ucla P, Semetey V, Moreau HD, Coscoy S",
+      "institutions": [
+        "Institut Curie",
+        "PSL University"
+      ],
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "doi": "10.1007/978-1-0716-5579-5_11",
+      "url": "https://doi.org/10.1007/978-1-0716-5579-5_11",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Polymers & Resins",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "tpp",
+      "summary": "Microfabricated systems offer a powerful means to dissect how local physical cues regulate cell migration and mechanics by providing precise control over geometry, stiffness, and dimensionality. Such control is especially valuable for studying immune cell behavior, as these dynamic cells constantly integrate physical and chemical information. Two-photon polymerization (TPP) has emerged as a versatile tool for fabricating 3D microscaffolds that replicate essential extracellular matrix (ECM) features with submicron precision, high geometric control, and tunable mechanical properties. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/methods-in-molecular-biology-clifton-n-j.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Methods in molecular biology (Clifton, N.J.)"
+      },
+      "source": "europepmc"
+    },
+    {
       "id": "10-2351-7-0002211-fd05ff",
       "date": "2026-12-15",
       "title": "Femtosecond bi-burst glass processing with a ring-adjustable diffractive Bessel module",
@@ -130,6 +161,84 @@
       ],
       "glyph": "tpp",
       "summary": "Conspectus Precise control and utilization of light are central to modern photonics and optoelectronics, underpinning a broad range of technologies spanning light generation, propagation, modulation, and perception. As optical systems become increasingly sophisticated, their performance relies not only on the intrinsic properties of optical materials but also on the rational engineering of photonic architectures that govern light–matter interactions across multiple length scales. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0357579-44687e",
+      "date": "2026-12-15",
+      "title": "Ionization-controlled heavy-atom migration in diiodoacetylene",
+      "authors": "Manisha Samal, Pragya Bhatt, Vinitha Nimma, Saikat Sadhukhan, C. P. Safvan, Rajesh Kumar Kushawaha, Sankar De",
+      "institutions": [
+        "Saha Institute of Nuclear Physics",
+        "Homi Bhabha National Institute",
+        "Inter-University Accelerator Centre"
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "doi": "10.1063/5.0357579",
+      "url": "https://doi.org/10.1063/5.0357579",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "We investigated the dissociative ionization dynamics of diiodoacetylene (C2I2) under a wide range of ionization conditions using intense femtosecond laser fields (1013–1015 W/cm2) and ion–beam impact (30–500 keV). We report the formation of the I2+ molecular ion from an initially linear I–C ≡C–I framework, providing direct evidence of large-bending structural rearrangement involving heavy-atom migration prior to fragmentation. The yield of the I2+ channel exhibits a strong dependence on the ionization regime. It is enhanced at lower laser intensities and low charge state projectiles. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-diamond-2026-114512-77d7f9",
+      "date": "2026-12-15",
+      "title": "Picosecond laser linear ablation behavior and removal mechanism of bronze-bonded diamond grinding wheel",
+      "authors": "Yan Bao, Qi Guo, Zhigang Dong, Zhaoji Li, Renke Kang, Feng Yang",
+      "institutions": [
+        "Dalian University of Technology"
+      ],
+      "journal": "Diamond and Related Materials",
+      "doi": "10.1016/j.diamond.2026.114512",
+      "url": "https://doi.org/10.1016/j.diamond.2026.114512",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Diamond"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1142-s0217979226400369-fde749",
+      "date": "2026-12-15",
+      "title": "Pulse-number-controlled TiO 2 nanoparticles via laser ablation in liquid: Boosting ceftriaxone’s antibacterial and anti-biofilm efficacy",
+      "authors": "Rana I. Khaleel, Nisreen K. Fahad, Baida M. Ahmed, Firas S Mohammed, Taha M. Rashid",
+      "institutions": [
+        "College of Science",
+        "Mustansiriyah University",
+        "Phi Nanoscience Center"
+      ],
+      "journal": "International Journal of Modern Physics B",
+      "doi": "10.1142/s0217979226400369",
+      "url": "https://doi.org/10.1142/s0217979226400369",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids",
+        "Metals & Alloys",
+        "Biomedical & Life Science"
+      ],
+      "glyph": "nano",
+      "summary": "Antimicrobial resistance is an urgent global health concern that is increasingly eroding the clinical efficacy of traditional antibiotics and stimulating the quest for innovative antibacterial treatments. In this study, we present the production and characterisation of titanium dioxide nanoparticles (TiO 2 NPs) by pulsed laser ablation in liquid (PLAL) with two different numbers of laser pulses (1000 and 1500 pulses), followed by their functionalization with the antibiotic ceftriaxone. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -260,6 +369,63 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-23220-02de18",
+      "date": "2026-12-14",
+      "title": "Water-Mediated Processing Enables Robust Parahydrophobic Laser-Induced Graphene",
+      "authors": "Alaa M. Abdou, Hassan A. Mahmoud, Moaz Kattoah, Nimer Wehbe, Valentina Elena Musteata, Yaping Zhang, Majed A. Alrefae, S. T. Thoroddsen, Gilles Lubineau",
+      "institutions": [
+        "King Abdullah University of Science and Technology"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.23220",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Laser-Induced Graphene & Carbon",
+        "Polymers & Resins"
+      ],
+      "glyph": "carbon",
+      "summary": "Laser-induced graphene (LIG) is conventionally fabricated in air, where laser-processing parameters simultaneously govern electrical properties and surface wettability, limiting their independent optimization. LIG formation in liquid environments remains underexplored. Here, water-mediated laser carbonization of polyimide is employed to produce underwater laser-induced graphene (UW-LIG), a conductive, oxygen-deficient graphenic surface exhibiting robust parahydrophobicity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-nap2-70403-f5454d",
+      "date": "2026-12-14",
+      "title": "Centimeter‐Scale Monolithic Metasurface for Edge Imaging",
+      "authors": "Kunyu FU, Tianpu Zhao, Yifan Qin, Xin Zhang, 吴东瑾 WU Dongjin, Junfei Yang, Lei Wang, Junxiao Zhou, Shining Zhu, Tao Li",
+      "institutions": [
+        "National Laboratory of Solid State Microstructures",
+        "Nanjing University",
+        "Jilin University"
+      ],
+      "journal": "Nanophotonics",
+      "doi": "10.1002/nap2.70403",
+      "url": "https://doi.org/10.1002/nap2.70403",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Optical Computing",
+        "Micro-Optics & Metasurfaces"
+      ],
+      "glyph": "computing",
+      "summary": "Optical differentiation provides a direct optical route to edge enhancement and analog image processing. Here, a multifunctional imaging platform combining a laser-written Pancharatnam-Berry (PB) metasurface with a conventional refractive lens is experimentally demonstrated. The refractive lens provides the primary imaging power, while the metasurface introduces opposite spin-dependent optical power contributions, producing two axially separated image planes. With crossed linear polarizers and a detector positioned between the two image planes, interference between the two spin channels suppresses slowly varying image regions and enhances two-dimensional boundaries. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nanophotonics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nanophotonics"
+      },
+      "source": "openalex"
     },
     {
       "id": "10-1007-s44174-026-00820-z-4a5454",
@@ -459,6 +625,30 @@
       "source": "openalex"
     },
     {
+      "id": "10-3390-jcm15249773-6f081a",
+      "date": "2026-12-12",
+      "title": "Femtosecond Laser Microsurgery of the zona pellucida in Human Embryos: Technical Feasibility and Exposure-Response Characterization",
+      "authors": "Dmitry S. Sitnikov, Sergei Sergeev, Pavel S. Komarov, Evgenia V. Struleva, Sergey I. Ashitkov",
+      "institutions": [
+        "Joint Institute for High Temperatures"
+      ],
+      "journal": "Journal of Clinical Medicine",
+      "doi": "10.3390/jcm15249773",
+      "url": "https://doi.org/10.3390/jcm15249773",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "Objectives: Species-specific differences in the zona pellucida (ZP) limit the transfer of mouse data on femtosecond laser ZP microsurgery to human embryos. We assessed the technical feasibility of femtosecond laser microsurgery of the human ZP and the dependence of incision width on exposure parameters. Methods: Thirty donated vitrified human blastocysts were studied in six series of five. Incisions were made with a femtosecond laser (514 nm, 280 fs, 2.5 kHz) at scanning velocities of 0.5–50 μm/s and intensities of 0.3–4.3 TW/cm2. Incision width was measured from 50 cross-sections per incision and averaged across embryos in a series. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1016-j-micrna-2026-209069-ffab8d",
       "date": "2026-12-01",
       "title": "Multiscale Simulation of Ultrafast Thermoelastic Dynamics in Femtosecond Laser Machining of Inconel 718 Alloy",
@@ -576,6 +766,80 @@
         "Modeling & Simulation"
       ],
       "glyph": "tpp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-actbio-2026-12-037-f19eb9",
+      "date": "2026-12-01",
+      "title": "Investigation of profibrotic factors in the microenvironment of idiopathic pulmonary fibrosis using multiphoton fabricated orthogonal image-based models of the extracellular matrix",
+      "authors": "Akbar Hasanzadeh, Parker Esswein, Angie Oler, Jing Zhang, Chistian Franck, Nathan Sandbo, Paul J. Campagnola",
+      "institutions": [],
+      "journal": "Acta Biomaterialia",
+      "doi": "10.1016/j.actbio.2026.12.037",
+      "url": "https://doi.org/10.1016/j.actbio.2026.12.037",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization"
+      ],
+      "glyph": "tpp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-surfaces9040098-11ef08",
+      "date": "2026-11-27",
+      "title": "Picosecond Dynamics of Transient Laser-Induced Periodic Structures on the Surface of Stainless Steel",
+      "authors": "Alexey I. Korytin, Sergey B. Bodrov, Ivan V. Oladyshkin, Daniil Kulshin, Yury Sergeev, A. V. Romashkin, Alexander Vodopyanov, Andrey N. Stepanov",
+      "institutions": [
+        "Russian Academy of Sciences",
+        "Institute of Applied Physics",
+        "N. I. Lobachevsky State University of Nizhny Novgorod"
+      ],
+      "journal": "Surfaces",
+      "doi": "10.3390/surfaces9040098",
+      "url": "https://doi.org/10.3390/surfaces9040098",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "Laser-induced periodic surface structures (LIPSS) have attracted considerable interest across various materials; however, the mechanisms of their formation remain incompletely understood and are still under debate. A key stage of LIPSS dynamics is the initial femtosecond/picosecond window, addressed so far in only a few studies, predominantly on semiconductors and dielectrics. Here, this early stage was investigated on a stainless steel surface under normal-incidence femtosecond irradiation using pump–probe diffraction/scattering with second-harmonic probe pulses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-17675-2305-6894-2026-15-4-30-53153e",
+      "date": "2026-11-26",
+      "title": "Improving the corrosion resistance of galvanized steel via laser nanostructuring and modification with phosphonic acid and silane",
+      "authors": "G.V. Redkina, A.S. Rozhkov",
+      "institutions": [
+        "Frumkin Institute of Physical Chemistry and Electrochemistry"
+      ],
+      "journal": "International Journal of Corrosion and Scale Inhibition",
+      "doi": "10.17675/2305-6894-2026-15-4-30",
+      "url": "https://doi.org/10.17675/2305-6894-2026-15-4-30",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Metals & Alloys"
+      ],
+      "glyph": "pulse",
       "summary": "",
       "why": "",
       "pick": false,
