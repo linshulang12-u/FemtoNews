@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-16"
+    "2026-12-17"
   ],
   "articles": [
     {
@@ -23,6 +23,51 @@
         "Aerospace & Nuclear"
       ],
       "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117472-8f950a",
+      "date": "2027-05-01",
+      "title": "Low temperature sensitivity of femtosecond-laser induced amorphization of silicon",
+      "authors": "Andong Wang, Gonzalo Gomez-Munoz, Mario Garcia-Lechuga, Pol Sopeña, Emmanuel André, Jose Gonzalo, Sicheng Zhu, Jan Siegel, David Grojo",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117472",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117472",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Silicon & Semiconductors"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-apsadv-2026-101135-4c6bb1",
+      "date": "2027-02-01",
+      "title": "Femtosecond laser nanostructuring for the activation of gold screen-printed electrodes",
+      "authors": "Noemi Colozza, Giuseppe Ammirati, Letizia Bianchi, Daniele Catone, Alessandra Paladini, Francesco Toschi, Stefano Turchini, Mattea Carmen Castrovilli, Giorgio Scordo, Patrick O’Keeffe",
+      "institutions": [],
+      "journal": "Applied Surface Science Advances",
+      "doi": "10.1016/j.apsadv.2026.101135",
+      "url": "https://doi.org/10.1016/j.apsadv.2026.101135",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Precision Micromachining & Trimming",
+        "Metals & Alloys"
+      ],
+      "glyph": "drill",
       "summary": "",
       "why": "",
       "pick": false,
@@ -60,6 +105,58 @@
         "credit": "Journal cover · Methods in molecular biology (Clifton, N.J.)"
       },
       "source": "europepmc"
+    },
+    {
+      "id": "10-1088-2631-7990-aec8d3-504d72",
+      "date": "2026-12-16",
+      "title": "Deep sub-diffraction gigapixel parallel laser direct writing enabled by compensated angle-leveraged microsphere lithography",
+      "authors": "Zelin Chen, Kaiwen Ding, Zhiwen Gao, Kewen Pan, Xianjun Huang, Jiang Yu, Xiwen Lu, Honghua Fang, Sumei Wang, Dongfeng Qi, Yinzhou Yan, Wei Guo, Lin Li",
+      "institutions": [
+        "Beijing University of Technology",
+        "Chinese Academy of Sciences",
+        "National University of Defense Technology"
+      ],
+      "journal": "International Journal of Extreme Manufacturing",
+      "doi": "10.1088/2631-7990/aec8d3",
+      "url": "https://doi.org/10.1088/2631-7990/aec8d3",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Micro-Optics & Metasurfaces",
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "microoptics",
+      "summary": "The trade-off in resolution, throughput and fabrication efficiency blocks traditional laser nanomanufacturing strategies, e.g., direct writing, interference lithography, and laser-induced self-assembly, for scalable metasurface fabrication. Microsphere arrays have emerged as a powerful route for highly efficient parallel nanopatterning by generating billions of sub-diffraction focused spots in response to the incident optical wavefront. Leveraging the incident angle provides a straightforward strategy to steer these focused spots across the substrate, enabling programmable maskless parallel writing of designed periodic nanostructures. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-618298-68acba",
+      "date": "2026-12-16",
+      "title": "Generation of 12 dB squeezed light from a waveguide optical parametric amplifier using a machine-learning-controlled spatial light modulator",
+      "authors": "Gyeongmin Ha, Kazuki Hirota, Takahiro Kashiwazaki, Takumi Suzuki, Akito Kawasaki, warit Asavanant, Mamoru Endo, Akira Furusawa",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618298",
+      "url": "https://doi.org/10.1364/oe.618298",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Quantum Photonics & Color Centers",
+        "Waveguides & Photonic Chips",
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "quantum",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-2351-7-0002211-fd05ff",
@@ -796,6 +893,75 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-apsusc-2026-169284-82d89c",
+      "date": "2026-12-01",
+      "title": "Temporally shaped femtosecond pulses for efficient LIPSS formation on aluminium and aluminium alloys",
+      "authors": "Florian Fiedler, Mahsoum Shafkat, Bastian Zielinski, Cristian Sarpe, Camilo Florian",
+      "institutions": [],
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2026.169284",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.169284",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-surfin-2026-111651-240e25",
+      "date": "2026-12-01",
+      "title": "Tailoring laser fluence to enhance piezoresistive sensitivity in laser-induced graphene-based flexible sensors",
+      "authors": "Arun V, Varikkassery Jagadheeshchandran Adarsh, Krishnapriya U K, C N Shyam Kumar",
+      "institutions": [],
+      "journal": "Surfaces and Interfaces",
+      "doi": "10.1016/j.surfin.2026.111651",
+      "url": "https://doi.org/10.1016/j.surfin.2026.111651",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jcis-2026-142221-52bc8b",
+      "date": "2026-12-01",
+      "title": "Oleic acid-mediated selective etching of Cu3N from binary nanoparticle superlattices",
+      "authors": "Ning Ding, Yutong Gao, Xinran Xu, Yaxin Lin, Ting Wang, Tongtao Li, Angang Dong",
+      "institutions": [],
+      "journal": "Journal of Colloid and Interface Science",
+      "doi": "10.1016/j.jcis.2026.142221",
+      "url": "https://doi.org/10.1016/j.jcis.2026.142221",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Selective Etching & Microfluidics"
+      ],
+      "glyph": "etch",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-3390-surfaces9040098-11ef08",
       "date": "2026-11-27",
       "title": "Picosecond Dynamics of Transient Laser-Induced Periodic Structures on the Surface of Stainless Steel",
@@ -872,5 +1038,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
