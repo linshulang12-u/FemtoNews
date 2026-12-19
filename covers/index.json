@@ -158,5 +158,10 @@
     "src": "covers/nanophotonics.jpg",
     "kind": "cover",
     "credit": "Journal cover · Nanophotonics"
+  },
+  "nanoscale advances": {
+    "src": "covers/nanoscale-advances.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nanoscale Advances"
   }
 }

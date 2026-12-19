@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-18"
+    "2026-12-19"
   ],
   "articles": [
     {
@@ -98,6 +98,29 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-mssp-2026-111547-a7e0ec",
+      "date": "2027-04-01",
+      "title": "The process and mechanism of femtosecond laser processing of silicon carbide",
+      "authors": "Junzhe Wang, Jiecai Feng, Hongfei Liu, Yanning Sun, Xiaohao Dong, Zengyan Zhang, Yilian Zhang, Yingzhong Tian",
+      "institutions": [],
+      "journal": "Materials Science in Semiconductor Processing",
+      "doi": "10.1016/j.mssp.2026.111547",
+      "url": "https://doi.org/10.1016/j.mssp.2026.111547",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "SiC & Wide-Bandgap"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-apsadv-2026-101135-4c6bb1",
       "date": "2027-02-01",
       "title": "Femtosecond laser nanostructuring for the activation of gold screen-printed electrodes",
@@ -144,6 +167,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-applthermaleng-2026-134478-c63c79",
+      "date": "2027-02-01",
+      "title": "Dual-fractional quantum photo-thermoelastic waves in microtemperature semiconductors under picosecond laser excitation with variable thermal conductivity",
+      "authors": "Hesham A. Abdelghafar, Fulin Shang, Alwaleed Kamel, Lotfi Jlali, Ibrahim S. Elshazly, Khaled Lotfy",
+      "institutions": [],
+      "journal": "Applied Thermal Engineering",
+      "doi": "10.1016/j.applthermaleng.2026.134478",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134478",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1007-978-1-0716-5579-5-11-186662",
       "date": "2027-01-01",
       "title": "Photopolymerized Three-Dimensional Fiber Arrays Mimicking the Extracellular Matrix for the Study of Immune Cell Migration",
@@ -173,6 +218,249 @@
         "credit": "Journal cover · Methods in molecular biology (Clifton, N.J.)"
       },
       "source": "europepmc"
+    },
+    {
+      "id": "10-1039-d6na00965d-89cc3a",
+      "date": "2027-01-01",
+      "title": "Directly electrodeposited spiky gold nanostructures on laser-induced graphene for sensitive C-peptide immunosensing",
+      "authors": "Sri Ramulu Torati, Gymama Slaughter",
+      "institutions": [
+        "Center for Bioelectronics",
+        "Old Dominion University"
+      ],
+      "journal": "Nanoscale Advances",
+      "doi": "10.1039/d6na00965d",
+      "url": "https://doi.org/10.1039/d6na00965d",
+      "oa": true,
+      "license": "CC BY-NC 3.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "Spiky gold nanostructures electrodeposited onto laser-induced graphene enabled label-free electrochemical detection of C-peptide, providing high sensitivity, selectivity, and reliable performance.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nanoscale-advances.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nanoscale Advances"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1039-d6se01269h-4fbfdd",
+      "date": "2027-01-01",
+      "title": "Interface-Engineered High-Performance Flexible DSSC Platform Based on B-Doped TiO 2 Photoelectrode and ZnO Nanorod-Decorated Laser-Induced Graphene Counter Electrodes",
+      "authors": "Mücella Özbay Karakuş, Merve Acar, Sekip Esat HAYBER",
+      "institutions": [],
+      "journal": "Sustainable Energy &amp; Fuels",
+      "doi": "10.1039/d6se01269h",
+      "url": "https://doi.org/10.1039/d6se01269h",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Energy & Batteries"
+      ],
+      "glyph": "carbon",
+      "summary": "High efficiency in fully flexible dye-sensitized solar cells (FX-DSSCs) can be achieved only by simultaneously optimizing light harvesting, interfacial recombination, and redox regeneration throughout the device. In this study, a...",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "https-europepmc-org-article-pmc-pmc13879464-6fb4b0",
+      "date": "2026-12-18",
+      "title": "Repeated Laser Exposure Enhances Electrochemical Response in Ag/Laser-Induced Graphene Electrodes with a Hierarchical Assessment of Fabrication Reproducibility",
+      "authors": "Sylvain R, Hanlon H, Barsch M, Dykstra G, Fungura A, Rao S, Liu Y",
+      "institutions": [
+        "Michigan Technological University"
+      ],
+      "journal": "ACS omega",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13879464",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Precision Micromachining & Trimming",
+        "Perovskites & 2D"
+      ],
+      "glyph": "carbon",
+      "summary": "Laser-induced graphene (LIG) provides a scalable, maskless route to porous carbon electrodes, but variability among independently fabricated devices and batches limits reliable manufacturing. Here, a controlled Ag/LIG workflow was used to examine how a one- to three-pass laser sequence affects material structure, electrochemical response, and fabrication reproducibility. SEM indicated pass-dependent network restructuring within the sampled fields, Raman spectroscopy showed greater but spatially nonuniform graphitic ordering, and X-ray photoelectron spectroscopy indicated greater sp2 character and modest surface deoxygenation with repeated laser exposure. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1021-acscatal-6c05968-52007d",
+      "date": "2026-12-18",
+      "title": "Femtosecond Laser-Enabled Defect-Anchored Pt Single-Atom/Cluster Ensembles for Enhanced Photocatalysis",
+      "authors": "Rui Wang, Yao Fu, Changhua Wang, Xinmiao Yu, Yingying Li, Ziyi Chen, Peng Zhang, Bunsho Ohtani, Huailiang Xu, Yichun Liu, Xintong Zhang",
+      "institutions": [
+        "Northeast Normal University",
+        "Jilin University",
+        "Dalhousie University"
+      ],
+      "journal": "ACS Catalysis",
+      "doi": "10.1021/acscatal.6c05968",
+      "url": "https://doi.org/10.1021/acscatal.6c05968",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metals & Alloys",
+        "Energy & Batteries"
+      ],
+      "glyph": "pulse",
+      "summary": "Single-atom/cluster ensembles are an emerging catalytic architecture that combines the maximal atom efficiency of single atoms with the electronic cooperativity and abundant active sites of clusters. However, their controlled synthesis remains challenging because insufficient anchoring and residual precursor ligands often destabilize atomically dispersed species and limit their accessibility. Here, we demonstrate a femtosecond laser-enabled approach that couples defect engineering with precursor de-ligation to construct defect-anchored Pt atom-cluster ensembles on TiO2 in a single step. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-opt7060089-77d13f",
+      "date": "2026-12-18",
+      "title": "Measuring Steady Photothermal Temperature Rise of 2D Semiconductor Heterostructures Using Negative-Delay Femtosecond Laser Pump–Probe Spectroscopy",
+      "authors": "Zhen Yue, Yujie Wang, Yuchen Yin, Feiyang Hou, Quanjin Kuang, Chenzhe Li, Yang Liao, Bing Gu, Chunxiang Xu, Qiannan Cui",
+      "institutions": [
+        "School of Biological Science and Medical Engineering",
+        "School of Electronic Science and Engineering",
+        "Shanghai Institute of Optics and Fine Mechanics"
+      ],
+      "journal": "Optics",
+      "doi": "10.3390/opt7060089",
+      "url": "https://doi.org/10.3390/opt7060089",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Diagnostics & Pump-Probe",
+        "Thermal Management"
+      ],
+      "glyph": "probe",
+      "summary": "The thermal management performance of optoelectronic chips through three-dimensional stacking of nanolayers is critically determined by thermal transfer efficiency across heterointerfaces. A fast and noninvasive detection technique for evaluating the interfacial thermal transfer quality is highly desired. In this work, we develop an all-optical thermometry method based on femtosecond laser pump–probe spectroscopy by simply fixing the time delay of pump-probe pulses at a negative-delay time. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-2351-7-0002078-79fc84",
+      "date": "2026-12-18",
+      "title": "Laser surface texturing of aluminum alloys: A review on wettability regulation mechanisms and functional applications",
+      "authors": "Yanlong Xu, Wenge Li, Yuantao Zhao, Wei Liu, Yu Li, Haoxiang Li, Xiancheng Rong",
+      "institutions": [
+        "Merchant Marine College",
+        "Ltd. 2"
+      ],
+      "journal": "Journal of Laser Applications",
+      "doi": "10.2351/7.0002078",
+      "url": "https://doi.org/10.2351/7.0002078",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Selective Etching & Microfluidics",
+        "Spatiotemporal & Burst Control",
+        "Metals & Alloys",
+        "Thermal Management"
+      ],
+      "glyph": "etch",
+      "summary": "Aluminum alloys are widely used in aerospace, marine engineering, new energy vehicles, and other fields due to their low specific gravity, corrosion resistance, and good low temperature characteristics. The wettability state of aluminum alloy surfaces critically influences their performance by governing solid–liquid interfacial interactions: superhydrophobic states (contact angle θ > 150°) create an air barrier at the interface, while superhydrophilic states (θ < 10°) promote direct liquid spreading and wetting. In recent years, regulating the wettability of aluminum alloy surfaces by laser microfabrication has gradually emerged as a prominent research frontier. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-622457-4f80b3",
+      "date": "2026-12-18",
+      "title": "Two-Step Drilling of Silicon Nitride Ceramics via Water-Assisted Picosecond Laser",
+      "authors": "Kaibo Xia, Shanfeng Zheng, Weihaocheng Gao, Yuanjie Zheng, Qing Lin, Naifei Ren",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.622457",
+      "url": "https://doi.org/10.1364/ao.622457",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Precision Micromachining & Trimming",
+        "Ceramics & Coatings"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsami-6c18453-925bcd",
+      "date": "2026-12-18",
+      "title": "Secondary Laser-Induced Template-Integrated Growth of Coral-Reef Gradient LIG/MXene: Ultra-Wide-Range Pressure Monitoring and Multifunctional Sensing",
+      "authors": "Zhongrui Zhao, Biao Dai, Huiwen Yang, Ruoyuan Zhou, Yu Song, Rui Zhang, Sergey Victorovich Panin, Shaowei Lu",
+      "institutions": [
+        "Shenyang Aerospace University",
+        "Institute of Strength Physics and Materials Science SB RAS"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "doi": "10.1021/acsami.6c18453",
+      "url": "https://doi.org/10.1021/acsami.6c18453",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "weld",
+      "summary": "Flexible sensors based on laser-induced graphene (LIG) have attracted significant attention in intelligent wearables due to their mask-free processing, high efficiency, and customizable patterning. However, the compatibility between sensing range and sensitivity remains a major bottleneck in the development of high-performance sensors. In this work, we propose a secondary laser-induced strategy to construct a high-performance, coral-reef-like gradient LIG/MXene sensor. This two-step photothermal process combines surface scraping, MXene printing, and secondary laser direct writing to decouple template preparation from composite growth on dense LIG templates. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s43246-026-01450-0-a25266",
+      "date": "2026-12-18",
+      "title": "Architected silica glass metamaterials with compressive strain-stiffening",
+      "authors": "Evangelos Skoulas, Enrico Storti, Maria Watroba, Christos Ntoulias, Sergey Shevchik, Michael Stuer",
+      "institutions": [],
+      "journal": "Communications Materials",
+      "doi": "10.1038/s43246-026-01450-0",
+      "url": "https://doi.org/10.1038/s43246-026-01450-0",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Glass & Silica",
+        "Imaging & Displays"
+      ],
+      "glyph": "tpp",
+      "summary": "A strain-stiffening (“J-shaped”) stress–strain response, characterized by low initial stiffness followed by progressive stiffening, is common in soft polymers, fibrous composites and, under tension, biological tissues. Replicating it in hard, brittle materials remains challenging due to limited ductility and lack of microstructural adaptability. Here we report a three-dimensional re-entrant-type silica microlattice exhibiting robust compressive strain-stiffening, enabled by microarchitectural design operating within the elastic strain limits intrinsic to glass. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1088-1361-6587-aed042-1a4c54",
@@ -299,6 +587,31 @@
       ],
       "glyph": "carbon",
       "summary": "Laser-induced graphene (LIG) has been widely explored as an alternative material to cleanroom-processed graphene, reducing manufacturing costs while offering distinct benefits such as ease of polymer layer integration and disposable biosensor fabrication. However, due to the process-dependent variability in its morphology, LIG’s implementation as biosensors has been limited. Notable challenges include reliability in printing microsensor architectures, stable surface characteristics, and chemical tunability for deployment as sensor electrodes. This work presents a novel strategy to optimize LIG deposition and its implementation as an electrochemical impedance sensor architecture. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1111-jocd-71401-07d5d3",
+      "date": "2026-12-17",
+      "title": "Comments on “Integrated Topical Skincare Enhances Picosecond Laser Treatment Outcomes for Photoaging: A Prospective Split‐Face Trial”",
+      "authors": "Syeda Aima Zahra Gilani, Mohsin Naseer",
+      "institutions": [
+        "Sialkot Medical College Sialkot Pakistan",
+        "International University of Karghyzstan Bishkek Kyrgyzstan"
+      ],
+      "journal": "Journal of Cosmetic Dermatology",
+      "doi": "10.1111/jocd.71401",
+      "url": "https://doi.org/10.1111/jocd.71401",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
       "why": "",
       "pick": false,
       "feature": false,
@@ -456,6 +769,29 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27452-3ffd86",
+      "date": "2026-12-16",
+      "title": "Post-fabrication aging of fused-silica optical waveguides written with 1030-nm femtosecond pulses",
+      "authors": "Jennifer R. Besner, Melika Afshar, Manuel F. Ferrer-Garcia, Ravi Bhardwaj, Jeff S. Lundeen",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.27452",
+      "url": "https://arxiv.org/abs/2612.27452",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Glass & Silica"
+      ],
+      "glyph": "waveguide",
+      "summary": "The light scattered from a laser-written optical waveguide depends on both the guided power and the scattering properties of the laser-modified material. Here, we investigate the post-fabrication evolution of these quantities in waveguides inscribed in fused silica using 1030-nm femtosecond laser pulses. Continuous guiding structures were obtained for pulse energies between approximately 1.6 and 1.7 μJ. Over a 21-day monitoring period, the spatially averaged scattering signal recorded from above the waveguide decreased to 21% and 9% of its initial value after 7 and 14 days, respectively. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-2351-7-0002211-fd05ff",
@@ -843,6 +1179,34 @@
       ],
       "glyph": "carbon",
       "summary": "Laser-induced graphene (LIG) is conventionally fabricated in air, where laser-processing parameters simultaneously govern electrical properties and surface wettability, limiting their independent optimization. LIG formation in liquid environments remains underexplored. Here, water-mediated laser carbonization of polyimide is employed to produce underwater laser-induced graphene (UW-LIG), a conductive, oxygen-deficient graphenic surface exhibiting robust parahydrophobicity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-microc-2026-120660-54a19d",
+      "date": "2026-12-14",
+      "title": "Laser-induced graphene meets sol–gel BiVO4: a smart dual-matrix flexible sensor for heavy-metal monitoring in soil and seawater",
+      "authors": "Neha, Brij Mohan, Dan Zhang, Huang Yitian, Dongdong Lv, Wei Sun",
+      "institutions": [
+        "Hainan Normal University",
+        "University of Lisbon",
+        "Instituto Superior Técnico"
+      ],
+      "journal": "Microchemical Journal",
+      "doi": "10.1016/j.microc.2026.120660",
+      "url": "https://doi.org/10.1016/j.microc.2026.120660",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
       "why": "",
       "pick": false,
       "feature": false,
@@ -1383,6 +1747,130 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-apsusc-2026-169158-4b75e0",
+      "date": "2026-12-01",
+      "title": "Interplay of laser parameters, material properties and morphology of deep subwavelength highly oriented self-organized MoS2 nanowires",
+      "authors": "Anton Pletzer, Malte Jonas Marius Julian Becher, Detlef Rogalla, Aleksander Kostka, Alexander Steitz, Evgeny L. Gurevich, Claudia Bock",
+      "institutions": [
+        "Ruhr University Bochum",
+        "FH Münster University of Applied Sciences",
+        "Anhui University"
+      ],
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2026.169158",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.169158",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Thin Films & 2D Materials",
+        "Metals & Alloys",
+        "Sensing"
+      ],
+      "glyph": "lipss",
+      "summary": "Formation of laser-induced periodic surface structures (LIPSS) is an effective method of creating self-organized nanostructures. When applied to two-dimensional (2D) materials, which are currently the focus of research and already possess highly anisotropic properties, these nanostructures open up a range of possibilities for modifying material’s properties. This study uses ultra-short pulse laser technology to investigate how various nanostructures form on molybdenum disulfide films deposited by plasma-enhanced atomic layer deposition. The formation of these nanostructures depends on the initial film thickness (2 nm ≤ d ≤ 34 nm) and the selected laser parameters. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-matdes-2026-117823-b24f87",
+      "date": "2026-12-01",
+      "title": "Direct welding of soda-lime glass with Cu through femtosecond laser",
+      "authors": "Shucong Xu, Yuanjie Peng, Hua Liu, Siyang Chen, Kairun Liu, Mengjia Xu",
+      "institutions": [],
+      "journal": "Materials &amp; Design",
+      "doi": "10.1016/j.matdes.2026.117823",
+      "url": "https://doi.org/10.1016/j.matdes.2026.117823",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Glass & Silica"
+      ],
+      "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-cjme-2026-100478-eba02a",
+      "date": "2026-12-01",
+      "title": "Liquid-assisted femtosecond laser micro-drilling of SiO2f/SiO2 ceramic matrix composites: Process capability, hole quality and material removal mechanisms",
+      "authors": "Cheng Li, Yukui Cai, Yunsheng Wang, Xing Li, Shihai Sun, Jiguang Jia, Xiaoliang Liang, Yunqing Tang, Zhanqiang Liu",
+      "institutions": [],
+      "journal": "Chinese Journal of Mechanical Engineering",
+      "doi": "10.1016/j.cjme.2026.100478",
+      "url": "https://doi.org/10.1016/j.cjme.2026.100478",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Precision Micromachining & Trimming",
+        "Ceramics & Coatings"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-surfcoat-2026-134281-6dd2d7",
+      "date": "2026-12-01",
+      "title": "Surface modification of Cf/SiC composites via laser-selective etching for enhancing Cf/SiC–Nb laser-brazed joint performance: Etching mechanism, interfacial behavior and mechanical properties",
+      "authors": "Zhecheng Jiang, Wanli Wang, Yuxin Hui, Yan Huang, Zheng Ye, Jian Yang, Shuhai Chen, Jihua Huang",
+      "institutions": [],
+      "journal": "Surface and Coatings Technology",
+      "doi": "10.1016/j.surfcoat.2026.134281",
+      "url": "https://doi.org/10.1016/j.surfcoat.2026.134281",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Surface Structuring & LIPSS",
+        "SiC & Wide-Bandgap"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-memsci-2026-126534-fb1790",
+      "date": "2026-12-01",
+      "title": "Thermoresponsive Laser-Induced Graphene Composite Membranes with Switchable Wettability for Controllable Ionic Liquid-Water Separation",
+      "authors": "Yuanfu Wang, Jiandong Qiu, Yunfei Xie, Yang Wu, Zehui Ren, Zhanpeng Gao, Zhi Chen, Li Chang",
+      "institutions": [],
+      "journal": "Journal of Membrane Science",
+      "doi": "10.1016/j.memsci.2026.126534",
+      "url": "https://doi.org/10.1016/j.memsci.2026.126534",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-3390-surfaces9040098-11ef08",
       "date": "2026-11-27",
       "title": "Picosecond Dynamics of Transient Laser-Induced Periodic Structures on the Surface of Stainless Steel",
@@ -1458,6 +1946,74 @@
       "source": "crossref"
     },
     {
+      "id": "10-3724-ope-20263419-3056-2568ce",
+      "date": "2026-10-20",
+      "title": "High-speed dynamic focus tracking and error compensation for wafer laser stealth dicing",
+      "authors": "Dai DONG, Hu SUN, Jianhua CUI, Yajun SONG, Huining ZHAO, Haojie XIA",
+      "institutions": [],
+      "journal": "Optics and Precision Engineering",
+      "doi": "10.3724/ope.20263419.3056",
+      "url": "https://doi.org/10.3724/ope.20263419.3056",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-co-2026-0054-b62816",
+      "date": "2026-10-09",
+      "title": "Nanoscale etching of silicon carbide for deep-subwavelength features based on spatiotemporally shaped ultrafast laser pulses",
+      "authors": "Chen GAO, Lin CHEN, Zhong-yin ZHANG, Guo-dong ZHANG, Jiang WANG, Guang-hua CHENG",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.2026-0054",
+      "url": "https://doi.org/10.3724/co.2026-0054",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SiC & Wide-Bandgap"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-co-2026-0047-a4997d",
+      "date": "2026-10-09",
+      "title": "Ultrafast laser processing of glass materials: mechanisms, applications, and prospects",
+      "authors": "Xin-tian WANG, Zhang-yu SONG, Mu-yang QIN, Hao YUAN, Fan-gao BU, Wei GONG, Guo-hong LIU, Zhen-ze LI, Lei WANG, Yan-hao YU, Qi-dai CHEN",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.2026-0047",
+      "url": "https://doi.org/10.3724/co.2026-0047",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Glass & Silica"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1186-s12951-026-05072-z-566055",
       "date": "2026-09-26",
       "title": "Femtosecond laser photoporation enables efficient delivery of apoptotic vesicles for enhanced osteogenesis",
@@ -1488,8 +2044,30 @@
         "credit": "CC BY-NC-ND · via link.springer.com"
       },
       "source": "europepmc"
+    },
+    {
+      "id": "10-3724-cjlcd-2026-0132-d03c78",
+      "date": "2026-09-21",
+      "title": "Liquid crystal geometric phase planar optical elements based on polarized laser direct writing induced photoalignment",
+      "authors": "Chenying ZHANG, Zhe YANG, Qingqi ZHU, Liang LIU, Sensen LI, Lujian CHEN",
+      "institutions": [],
+      "journal": "Chinese Journal of Liquid Crystals and Displays",
+      "doi": "10.3724/cjlcd.2026-0132",
+      "url": "https://doi.org/10.3724/cjlcd.2026-0132",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
