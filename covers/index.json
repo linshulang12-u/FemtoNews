@@ -163,5 +163,10 @@
     "src": "covers/nanoscale-advances.jpg",
     "kind": "cover",
     "credit": "Journal cover · Nanoscale Advances"
+  },
+  "bmc ophthalmology": {
+    "src": "covers/bmc-ophthalmology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · BMC Ophthalmology"
   }
 }

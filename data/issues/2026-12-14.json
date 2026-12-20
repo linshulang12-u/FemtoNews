@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-19"
+    "2026-12-20"
   ],
   "articles": [
     {
@@ -275,6 +275,115 @@
       "source": "crossref"
     },
     {
+      "id": "10-20965-jrm-2026-p1700-6edbae",
+      "date": "2026-12-20",
+      "title": "AI-Assisted In-Process Optical Imaging for Screening the Final Morphology of Laser-Induced Periodic Surface Structures",
+      "authors": "Shuhei Kodama, Taisuke Seino, Tsuzuku Hosokawa",
+      "institutions": [
+        "Tokyo City University"
+      ],
+      "journal": "Journal of Robotics and Mechatronics",
+      "doi": "10.20965/jrm.2026.p1700",
+      "url": "https://doi.org/10.20965/jrm.2026.p1700",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "AI & Process Optimization",
+        "Metals & Alloys"
+      ],
+      "glyph": "lipss",
+      "summary": "Laser-induced periodic surface structures (LIPSSs) formed using femtosecond laser irradiation are evaluated post-process using scanning electron microscopy (SEM), which limits their direct use in measurement-driven process control. This paper proposes an artificial intelligence (AI)-assisted in-process optical image-analysis framework for screening the final LIPSS morphology on SUS304 stainless steel from images acquired during femtosecond laser irradiation. The in-process image frames were standardized through annotation removal, percentile-based intensity normalization, and fixed region-of-interest extraction after manual confirmation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72368-b409a4",
+      "date": "2026-12-19",
+      "title": "Recent Advances in Femtosecond Laser Processing of Semiconductor Thin Films and Flexible Electronics",
+      "authors": "Weiyang Wang, Zihang Shang, Yadi Wang, Yong Pang, Shufeng Sun, Jin Wang, Fengyun Zhang, Xi Wang, Yankuo Guo, Yoshio Hayasaki, Honghao Zhang",
+      "institutions": [
+        "Center For Optical Research and Education (CORE) Utsunomiya University Utsunomiya Japan"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72368",
+      "url": "https://doi.org/10.1002/lpor.72368",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Thin Films & 2D Materials",
+        "Spatiotemporal & Burst Control",
+        "Sensing",
+        "Reviews"
+      ],
+      "glyph": "etch",
+      "summary": "Femtosecond laser processing offers local routes to pattern, transform, transfer, and integrate semiconductor thin films and flexible functional layers. Its short energy‐delivery time and nonlinear absorption can confine initial excitation, although repetition rate, pulse overlap, film thickness, and substrate‐mediated heat flow still determine the final thermal load. This review links the delivered optical field, resulting material state, and measured device response. It compares femtosecond interactions with longer‐pulse regimes and examines surface patterning, selective etching, phase transformation, thin‐film transfer and formation, doping, and defect or interface modification. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s12886-026-05622-x-8e80dd",
+      "date": "2026-12-19",
+      "title": "Femtosecond laser-assisted arcuate keratotomy versus toric intraocular lens implantation for astigmatism correction in cataract surgery: an updated systematic review and meta-analysis",
+      "authors": "Sultan Abdulrahman A Alhassan, Abdulrahman Khaled Alfehaid, Amwaj Aldhaferi, Bader Albaqami, Rana Almansour, Nawaf Aali Alghamdi, Ahmed Abdullatif Almufarrij, Fajr Saad Alkhalifa, Shahad Altowairqi, Reem Alenezi, Mohammad Alansari, Fahad Albaqami, Aalaa Saleh, Ali Mohammed AlShahrani",
+      "institutions": [],
+      "journal": "BMC Ophthalmology",
+      "doi": "10.1186/s12886-026-05622-x",
+      "url": "https://doi.org/10.1186/s12886-026-05622-x",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Biomedical & Life Science"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/bmc-ophthalmology.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · BMC Ophthalmology"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsabm-6c01728-0b7daf",
+      "date": "2026-12-19",
+      "title": "Laser-Induced Periodic Surface Structures Suppress E. coli Biofouling by Impairing Bacterial Surface Sensing",
+      "authors": "Liliana Papa, Adam Hansson, Mattias Berglin, Patrik Stenlund, Caterina Gaudiuso, Antonio Ancona, Anders Lundgren",
+      "institutions": [
+        "University of Bari Aldo Moro and Polytechnic University of Bari",
+        "National Research Council (CNR)",
+        "RISE Research Institutes of Sweden AB"
+      ],
+      "journal": "ACS Applied Bio Materials",
+      "doi": "10.1021/acsabm.6c01728",
+      "url": "https://doi.org/10.1021/acsabm.6c01728",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Selective Etching & Microfluidics",
+        "Glass & Silica",
+        "Sensing"
+      ],
+      "glyph": "etch",
+      "summary": "Surface nanotopographies have emerged as a promising strategy for reducing biomaterial-associated biofilm formation without relying on bactericidal agents or the release of antimicrobial compounds. Their antibiofilm activity is commonly explained by reduced bacterial adhesion or membrane damage upon contact. However, such interpretations largely stem from end-point measurements which cannot resolve important post-attachment processes such as bond maturation, extracellular polymeric substance (EPS) production, and the transition to a three-dimensional growth phase that define persistent clinically problematic biofilms. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "https-europepmc-org-article-pmc-pmc13879464-6fb4b0",
       "date": "2026-12-18",
       "title": "Repeated Laser Exposure Enhances Electrochemical Response in Ag/Laser-Induced Graphene Electrodes with a Hierarchical Assessment of Fabrication Reproducibility",
@@ -461,6 +570,39 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00170-026-19764-1-d4ad3b",
+      "date": "2026-12-18",
+      "title": "Polarization-controlled MHz burst-mode femtosecond laser slicing of n-type 4 H-SiC wafers",
+      "authors": "Kai-Chieh Hsu, Jia-Fan Kuo, Chung‐Wei Cheng",
+      "institutions": [
+        "National Yang Ming Chiao Tung University",
+        "National Taiwan University of Science and Technology"
+      ],
+      "journal": "The International Journal of Advanced Manufacturing Technology",
+      "doi": "10.1007/s00170-026-19764-1",
+      "url": "https://doi.org/10.1007/s00170-026-19764-1",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Bulk Modification & Nanocrystals",
+        "Spatiotemporal & Burst Control",
+        "SiC & Wide-Bandgap",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "dicing",
+      "summary": "This study investigates polarization-dependent internal modification and separation of 4° off-axis n-type 4 H-SiC using 5 × 5 mm² coupons. Four polarization orientations relative to the scanning direction (0°, 45°, 90°, and 135°, denoted as E0, E45, E90, and E135, respectively) were compared using dual-pulse femtosecond bursts with an intraburst repetition rate of approximately 18 MHz under fixed incident-face, scanning, and burst conditions. Mean nominal separation stresses were 20.0, 13.2, 13.4, and 20.5 MPa, respectively (three specimens per condition). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1007-s00170-026-19764-1-d4ad3b.jpg",
+        "kind": "figure",
+        "credit": "CC BY · via link.springer.com"
+      },
+      "source": "openalex"
     },
     {
       "id": "10-1088-1361-6587-aed042-1a4c54",
@@ -1871,6 +2013,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-sse-2026-109464-5f58a0",
+      "date": "2026-12-01",
+      "title": "High-precision controllable removal and low thermal damage of AuSn alloy layers under ultrafast physical mechanisms of femtosecond lasers",
+      "authors": "Yinyu Li, Jianli He, Yan Pan, Shuang Liu, Xinling Xia, Guanghua Cheng",
+      "institutions": [],
+      "journal": "Solid-State Electronics",
+      "doi": "10.1016/j.sse.2026.109464",
+      "url": "https://doi.org/10.1016/j.sse.2026.109464",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metals & Alloys"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-3390-surfaces9040098-11ef08",
       "date": "2026-11-27",
       "title": "Picosecond Dynamics of Transient Laser-Induced Periodic Structures on the Surface of Stainless Steel",
@@ -2069,5 +2233,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
