@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-21",
+  "number": 8,
+  "date": "2026-12-21",
+  "window": [
+    "2026-12-21",
+    "2026-12-21"
+  ],
+  "articles": [
+    {
+      "id": "10-1002-lpor-72229-8d776a",
+      "date": "2026-12-20",
+      "title": "Programmable Metasurface for Amplitude‐Phase‐Independent Microwave Meta‐Printing and Synchronous Holography in Information Encryption (Laser Photonics Rev. 20(24)/2026)",
+      "authors": "Quan Wei Wu, Yan Shi, Yuan Hu, Chong Rui Wang, Long Li",
+      "institutions": [],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72229",
+      "url": "https://doi.org/10.1002/lpor.72229",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Optical Data Storage",
+        "Micro-Optics & Metasurfaces",
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "storage",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-apsusc-2026-169310-76637d",
+      "date": "2026-12-01",
+      "title": "Regulation of surface wettability of GH4169 superalloy: construction of superhydrophobic surfaces with femtosecond laser-fabricated multiscale structures and PFDTES interface modification",
+      "authors": "Yizhuo Huo, Fang Li, Rongrong Xu, Sijia Liu, Yiming Ma",
+      "institutions": [],
+      "journal": "Applied Surface Science",
+      "doi": "10.1016/j.apsusc.2026.169310",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.169310",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Surface Structuring & LIPSS",
+        "Metals & Alloys",
+        "Aerospace & Nuclear"
+      ],
+      "glyph": "lipss",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-21"
+}
