@@ -168,5 +168,10 @@
     "src": "covers/bmc-ophthalmology.jpg",
     "kind": "cover",
     "credit": "Journal cover · BMC Ophthalmology"
+  },
+  "european archives of oto-rhino-laryngology": {
+    "src": "covers/european-archives-of-oto-rhino-laryngology.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · European Archives of Oto-Rhino-Laryngology"
   }
 }

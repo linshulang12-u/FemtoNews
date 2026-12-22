@@ -4,9 +4,262 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-21"
+    "2026-12-22"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117503-ceec76",
+      "date": "2027-05-01",
+      "title": "Fabrication and application evaluation of radial infrared gradient-index lenses in chalcogenide glass via femtosecond laser-induced crystallization",
+      "authors": "Guanxiang Yang, Yan Gao, Shuotong Chen, Kelun Xia, Zijun Liu, Xiang Shen, Shengzhi Sun, Feifei Chen",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117503",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117503",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "Bulk Modification & Nanocrystals",
+        "Glass & Silica"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1039-d6an01400c-38ba67",
+      "date": "2027-01-01",
+      "title": "Ultra-sensitive detection of tetracycline residues in food using an electrochemical molecularly imprinted sensor with a Pd–Ag-doped laser-induced graphene nanocomposite electrode",
+      "authors": "Jiaqi Geng, Zhitan Huang, Yanxin Lv, Faman Lin, Dongdong Lv, Mika Sillanpää, Shuhai He, Wei Sun",
+      "institutions": [
+        "Xi'an University of Architecture and Technology",
+        "School of Mining",
+        "Hainan Ecological Environment Monitoring Center"
+      ],
+      "journal": "The Analyst",
+      "doi": "10.1039/d6an01400c",
+      "url": "https://doi.org/10.1039/d6an01400c",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "An electrochemical MIP sensor based on Pd–Ag-doped laser-induced graphene can realize rapid and selective detection of tetracycline in food.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-optcon-622410-15101a",
+      "date": "2026-12-21",
+      "title": "Group velocity and third-order dispersion of liquids from two-photon imaging of sub-10 femtosecond laser pulses",
+      "authors": "Asad Mahmood, Raúl Puente, Herman Batelaan, Rafeeq Syed, Cornelis Uiterwaal",
+      "institutions": [],
+      "journal": "Optics Continuum",
+      "doi": "10.1364/optcon.622410",
+      "url": "https://doi.org/10.1364/optcon.622410",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2631-7990-aed197-544b03",
+      "date": "2026-12-21",
+      "title": "Femtosecond Laser-Integrated Aerosol Jet Printing for High-Conductivity and Tunable In-Situ Circuit Fabrication",
+      "authors": "Yanfeng Li, Lan Jiang, Xiangyu Zhang, Jianing Zhu, Mulin Li, Shenyu Liu, Yuzhou Ruan, Depiao Liu, Yihao Yan, Zhaopu Yao, Xiaowei Li",
+      "institutions": [
+        "Beijing Institute of Technology",
+        "Beijing Institute of Control Engineering"
+      ],
+      "journal": "International Journal of Extreme Manufacturing",
+      "doi": "10.1088/2631-7990/aed197",
+      "url": "https://doi.org/10.1088/2631-7990/aed197",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Biological Tissue",
+        "Integrated Photonics & Telecom"
+      ],
+      "glyph": "pulse",
+      "summary": "Aerosol jet printing is an emerging precision additive manufacturing technology that enables highly customizable, high-resolution pattern deposition on diverse substrates. However, the resulting loosely packed nanoparticle deposits typically require global post-treatment to achieve the desired interconnection or conductivity. This not only adds process complexity but, more critically, forfeits the flexibility of gradient tunability. To address these challenges, we develop a femtosecond laser-integrated aerosol jet in-situ printing (FL-AJP) technology that achieves high conductivity, a broad conductivity tuning range, and eliminates the need for global post-processing. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0358305-331aa9",
+      "date": "2026-12-21",
+      "title": "Freestream velocimetry in an inductively coupled plasma (ICP) wind tunnel using femtosecond laser electronic excitation tagging (FLEET) and electrostatic probe",
+      "authors": "Yupeng Li, Yuzhi Luo, Yujian Yin, Hui Zhang, Zhuang Yu, Jiwei Li, Jinwen Cao, Yejun Wang, Heji Huang, Qiu Wang, Wei Zhao",
+      "institutions": [
+        "Institute of Mechanics",
+        "School of Low-carbon Energy and Power Engineering",
+        "School of Engineering Sciences"
+      ],
+      "journal": "Physics of Fluids",
+      "doi": "10.1063/5.0358305",
+      "url": "https://doi.org/10.1063/5.0358305",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Biological Tissue"
+      ],
+      "glyph": "pulse",
+      "summary": "Inductively coupled plasma (ICP) wind tunnels serve as essential test facilities for simulating high-enthalpy flow environments to investigate complex flow mechanisms of hypersonic flows. Accurate velocity characterization of plasma flows is critical for aerothermodynamic evaluations. Nevertheless, reliable velocimetry diagnostics for air-fed high-enthalpy plasma flow remain challenging due to severe collisional quenching caused by oxygen species and intense background plasma radiation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00170-026-19795-8-e1ee1e",
+      "date": "2026-12-21",
+      "title": "Two-photon polymerization of microstructures with femtosecond bessel beam: modeling and experimental investigations",
+      "authors": "Isaac Obembe, Kh M Asif Raihan, Mingman Sun, Meng Zhang",
+      "institutions": [],
+      "journal": "The International Journal of Advanced Manufacturing Technology",
+      "doi": "10.1007/s00170-026-19795-8",
+      "url": "https://doi.org/10.1007/s00170-026-19795-8",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Two-Photon Polymerization",
+        "Beam Shaping & SLM",
+        "Polymers & Resins"
+      ],
+      "glyph": "tpp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/the-international-journal-of-advanced-manufacturing-technolo.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · The International Journal of Advanced Manufacturing Technology"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-jatis-12-4-048003-b4e57e",
+      "date": "2026-12-21",
+      "title": "Comparative analysis of fiber Bragg grating filter losses inscribed by continuous wave UV and femtosecond-IR lasers for astrophotonics",
+      "authors": "Aashia Rahman, Ria G. Krämer, Julius Göhring, Samuel L. Döpfner, Tim Schleifer, Kalaga Madhav, Martin M. Roth",
+      "institutions": [
+        "Leibniz Institute for Astrophysics Potsdam (AIP)",
+        "Friedrich Schiller University Jena"
+      ],
+      "journal": "Journal of Astronomical Telescopes, Instruments, and Systems",
+      "doi": "10.1117/1.jatis.12.4.048003",
+      "url": "https://doi.org/10.1117/1.jatis.12.4.048003",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Fiber Gratings & Devices",
+        "Micro-Optics & Metasurfaces"
+      ],
+      "glyph": "fiber",
+      "summary": "Fiber Bragg grating (FBG) filters have been demonstrated as promising components in astrophotonic instrumentation for near-infrared ground-based observations. Given the photon-starved nature of astronomical applications, it is critical to minimize insertion losses across astrophotonic components. In addition to the insertion loss (IL) introduced by specialty fibers and inscription techniques, FBGs exhibit cladding mode (CM) losses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-2j4n-gvst-772ee3",
+      "date": "2026-12-21",
+      "title": "Ultrafast laser-stimulated field emission from a metal: Nonequilibrium Green’s functions approach",
+      "authors": "Luciano Jacopo D’Onofrio, Adolfo Avella, Martin Eckstein",
+      "institutions": [],
+      "journal": "Physical Review B",
+      "doi": "10.1103/2j4n-gvst",
+      "url": "https://doi.org/10.1103/2j4n-gvst",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metals & Alloys"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-622348-d6159a",
+      "date": "2026-12-21",
+      "title": "Effects of Pulse Duration on Kerr Self-Focusing and Weld Formation in Ultrafast Laser Welding of Fused Silica",
+      "authors": "Yitong Chen, Nan Li, Zhijie Han, yuxuan LI, Qingwei Zhang, Zihui Dong, Yuming Sun, Zhe Lin, Gangyi Zhu, Shanglu Yang",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.622348",
+      "url": "https://doi.org/10.1364/ol.622348",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Bulk Modification & Nanocrystals",
+        "Spatiotemporal & Burst Control",
+        "Glass & Silica"
+      ],
+      "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00405-026-10815-7-c89ef8",
+      "date": "2026-12-21",
+      "title": "Tumor volume and tumor–internal carotid artery distance as preoperative predictors of clear margin resection in transoral laser microsurgery for oropharyngeal squamous cell carcinoma",
+      "authors": "Matthias Santer, Hannes Thomas Fischer, Charles Schmit, Marcel Kloppenburg, Philipp Zelger, Gerlig Widmann, Julian Mangesius, Samuel Moritz Vorbach, Herbert Riechelmann, Volker Hans Schartinger, Joachim Schmutzhard, Benedikt Gabriel Hofauer, Daniel Dejaco",
+      "institutions": [],
+      "journal": "European Archives of Oto-Rhino-Laryngology",
+      "doi": "10.1007/s00405-026-10815-7",
+      "url": "https://doi.org/10.1007/s00405-026-10815-7",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Biological Tissue"
+      ],
+      "glyph": "pulse",
+      "summary": "Background Resectability of oropharyngeal squamous cell carcinoma (OPSCC) is currently determined primarily by the TNM classification, with no established quantitative imaging metrics. We evaluated tumor volume (TuVol) and the tumor–internal carotid artery distance (TICAD) as predictors for clear margin resection (CMR) in OPSCC-patients undergoing curative intent primary microscopic transoral laser microsurgery (TLM). Methods In a retrospective cohort of patients with OPSCC, standardized high-resolution contrast-enhanced computed tomography (CT) scans were analyzed. TuVol and TICAD were measured, and CMR was the primary endpoint. All patients underwent TLM as upfront curative treatment. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/european-archives-of-oto-rhino-laryngology.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · European Archives of Oto-Rhino-Laryngology"
+      },
+      "source": "crossref"
+    },
     {
       "id": "10-1002-lpor-72229-8d776a",
       "date": "2026-12-20",
@@ -54,8 +307,78 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-cej-2026-185611-a8de7b",
+      "date": "2026-12-01",
+      "title": "Laser scanning path regulation of flexible laser-induced graphene strain sensors for cross-subject gesture recognition and soft robotic hand control",
+      "authors": "Xianbai Luo, Chenghong Lu, Jie Wang, Ye Wei, Kai Guo",
+      "institutions": [],
+      "journal": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2026.185611",
+      "url": "https://doi.org/10.1016/j.cej.2026.185611",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-bios-2026-119532-d8e744",
+      "date": "2026-12-01",
+      "title": "3in1: Integrated Platform for Nonlinear Imaging, Ultrafast Laser Surgery and Electrophysiology on Single Live Cells",
+      "authors": "Marta Bukumira, Tanja Pajić, Katarina Stevanović, Stanko Nikolić, Miroslav Živić, Nataša Vujičić, Mihailo D. Rabasović, Nataša V. Todorović, Aleksandar J. Krmpot",
+      "institutions": [],
+      "journal": "Biosensors and Bioelectronics",
+      "doi": "10.1016/j.bios.2026.119532",
+      "url": "https://doi.org/10.1016/j.bios.2026.119532",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Biological Tissue"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-colsurfa-2026-142638-715e0c",
+      "date": "2026-12-01",
+      "title": "Laser-Induced Graphene-Bridged Wood-Film Nanocomposites: Simultaneous Achievement of Electromagnetic Interference Shielding, Flame Retardancy and De-icing",
+      "authors": "Ruofan Yang, Wei Cai, Xiang Ao, Yunhuan Liu, De-Yi Wang",
+      "institutions": [],
+      "journal": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+      "doi": "10.1016/j.colsurfa.2026.142638",
+      "url": "https://doi.org/10.1016/j.colsurfa.2026.142638",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Perovskites & 2D"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
