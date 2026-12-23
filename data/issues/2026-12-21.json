@@ -4,7 +4,7 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-23"
   ],
   "articles": [
     {
@@ -54,6 +54,164 @@
       "glyph": "carbon",
       "summary": "An electrochemical MIP sensor based on Pd–Ag-doped laser-induced graphene can realize rapid and selective detection of tetracycline in food.",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1674-1056-aed2b0-d71548",
+      "date": "2026-12-23",
+      "title": "Distinct Local-Coordination and Stacking-Fault Dynamics in Femtosecond-Laser-Induced Melting of Nickel",
+      "authors": "Yue Zhou, Lei Lei, Shiyu Zhu, Tianqi Lu, Xue Hai, Zhenhui Li, Cuilan Ren, Ping Huai",
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "ShanghaiTech University"
+      ],
+      "journal": "Chinese Physics B",
+      "doi": "10.1088/1674-1056/aed2b0",
+      "url": "https://doi.org/10.1088/1674-1056/aed2b0",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Modeling & Simulation",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "model",
+      "summary": "Femtosecond-laser excitation drives metals rapidly out of equilibrium, yet the microscopic structural pathways by which crystalline order is lost before complete melting remain insufficiently resolved. Two-temperature model coupled with molecular dynamics simulations are employed to investigate the transient structural evolution of single-crystal FCC Ni under femtosecond-laser irradiation. The simulations reveal two physically distinct transient structural responses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-smll-76903-7866f0",
+      "date": "2026-12-22",
+      "title": "Breaking the Efficiency-Bandwidth Trade-Off of Nonlinear Metasurfaces via Rainbow Nonlinear Diffraction",
+      "authors": "Li X, Peng L, Liu J, Zeng M, Qiu L, Liu L, Chen B, Zhao Y, Duan X, Hong L, Li ZY",
+      "institutions": [
+        "School of Physics and Optoelectronics",
+        "Guangdong Jingqi Laser Technology Corporation Limited",
+        "Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications"
+      ],
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "doi": "10.1002/smll.76903",
+      "url": "https://doi.org/10.1002/smll.76903",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Micro-Optics & Metasurfaces",
+        "Thin Films & 2D Materials",
+        "Sapphire & Crystals"
+      ],
+      "glyph": "microoptics",
+      "summary": "Nonlinear metasurfaces have revolutionized light-field engineering by providing unprecedented control over the wavefront and frequency of light, yet simultaneously achieving high conversion efficiency, broad spectral response, and rich angular degrees of freedom remains a formidable challenge. Here, we demonstrate a robust and versatile platform for multidimensional nonlinear light-field manipulation based on ultra-efficient, ultrabroadband \"rainbow\" nonlinear Raman-Nath diffraction (NRND) in submicron-thick thin-film periodically poled lithium niobate (TF-PPLN). …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1364-aop-587565-1464a7",
+      "date": "2026-12-22",
+      "title": "PULSED LASER ABLATION IN LIQUIDS FOR NANOPARTICLE GENERATION AND MODIFICATION: FROM FUNDAMENTAL MODELS TO EMERGING APPLICATIONS",
+      "authors": "Subhash Singh, Chunlei Guo",
+      "institutions": [],
+      "journal": "Advances in Optics and Photonics",
+      "doi": "10.1364/aop.587565",
+      "url": "https://doi.org/10.1364/aop.587565",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nanoparticles & Ablation in Liquids"
+      ],
+      "glyph": "nano",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s12649-026-03792-9-c24f3e",
+      "date": "2026-12-22",
+      "title": "Sustainable Fabrication of Laser-Induced Graphene Electrodes from Tangerine Peel Waste for Supercapacitors",
+      "authors": "Guilherme K. Maron, Eduarda V. Morais, Bruno S. Noremberg, Caroline I. Silveira, Camila P. Villanova, Raphael D. C. Balboni, Mateus G. Masteghin, Steven J. Hinder, S. Ravi P. Silva, Neftali L. V. Carreno",
+      "institutions": [],
+      "journal": "Waste and Biomass Valorization",
+      "doi": "10.1007/s12649-026-03792-9",
+      "url": "https://doi.org/10.1007/s12649-026-03792-9",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Thin Films & 2D Materials",
+        "Perovskites & 2D",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "carbon",
+      "summary": "The growing concern about the environmental impacts caused by the extensive use of fossil fuels has intensified the search for sustainable energy-storage technologies derived from renewable resources. Here, we present a novel CO 2 laser‐scribing method to fabricate bio‐derived laser‐induced graphene (bLIG) on films composed primarily of tangerine‐peel biomass. A comprehensive structural and chemical characterization was performed by X-ray diffraction (XRD), Raman spectroscopy, Fourier-transform infrared spectroscopy (FTIR) and X-ray photoelectron spectroscopy (XPS), formation of a porous carbon network with graphene-like structural features. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adfm-79941-487b47",
+      "date": "2026-12-22",
+      "title": "Capturing Copper at the Atomic Limit: Fast Laser‐Induced Graphene Single‐Atom Catalysts for CO 2 Conversion to Value‐Added Products",
+      "authors": "Manish Kumar Yadav, Asmita Dutta, Hani Porat, Ronit Lavi, Noa Soffer‐Lugassy, Alon Khabra, Gaurav Mukharjee, Itay Pitussi, Tomer Zidki, David Eisenberg, Kirill A. Lomachenko, Ryuichi Shimogawa, Anatoly I. Frenkel, Richard B. Kaner, Arie Borenstein",
+      "institutions": [
+        "Department of Chemical Sciences Ariel University Ariel Israel",
+        "Department of Chemistry Bar Ilan University Ramat Gan Israel",
+        "Mitsubishi Chemical Corporation Science and Innovation Center Yokohama Japan"
+      ],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.79941",
+      "url": "https://doi.org/10.1002/adfm.79941",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metals & Alloys"
+      ],
+      "glyph": "pulse",
+      "summary": "Electrochemical CO 2 reduction (CO 2 RR) offers a sustainable strategy to mitigate greenhouse gas emissions, producing value‐added carbon‐based fuels. However, selectivity and efficient conversion remain challenging because of limited catalyst stability and poor utilization of active sites. In this context, conventional nano‐structuring is insufficient, since maximizing atomic efficiency requires catalyst engineering at the atomic scale. Single‐atom catalysts (SACs) represent an ideal solution; nevertheless, their synthesis is intrinsically difficult because metal diffusion and agglomeration, particularly at elevated temperatures, must be suppressed. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsomega-6c12469-1b19ae",
+      "date": "2026-12-22",
+      "title": "Fabrication of High-Performance Carbon-Based Microsupercapacitors through Ultraviolet Maskless Lithography and Ultrafast Lasers",
+      "authors": "Zhiyu Deng, Heng Guo, Shih-Chi Chen",
+      "institutions": [
+        "The Chinese University of Hong Kong"
+      ],
+      "journal": "ACS Omega",
+      "doi": "10.1021/acsomega.6c12469",
+      "url": "https://doi.org/10.1021/acsomega.6c12469",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Laser-Induced Graphene & Carbon",
+        "Modeling & Simulation",
+        "Polymers & Resins",
+        "Energy & Batteries"
+      ],
+      "glyph": "etch",
+      "summary": "Microsupercapacitors are emerging power sources for miniaturized electronics. Direct laser carbonization of polymers offers a scalable, mask-free route for electrode patterning. However, this method suffers from rapid photothermal gas expansion, resulting in structural swelling with unwanted voids. To address this limitation, we present a lithography-assisted carbonization (LAC) strategy to directly fabricate high-performance supercapacitors via femtosecond lasers. By creating periodic microhole arrays on the precursor through ultraviolet lithography prior to carbonization, we establish efficient gas-venting pathways that regulate the release of volatile byproducts. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -261,6 +419,105 @@
       "source": "crossref"
     },
     {
+      "id": "10-1364-oe-619294-5119a0",
+      "date": "2026-12-21",
+      "title": "Holographic beam-pointing stabilization using a spatial light modulator",
+      "authors": "Satoshi Hasegawa, Yoshio Hayasaki",
+      "institutions": [
+        "Utsunomiya University"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.619294",
+      "url": "https://doi.org/10.1364/oe.619294",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Beam Shaping & SLM",
+        "Imaging & Displays"
+      ],
+      "glyph": "beam",
+      "summary": "Laser beam intensity and pointing fluctuations degrade the precision of laser processing and are conventionally corrected using separate actuators and control loops. We propose holographic beam stabilization, an alternative method in which a spatial light modulator (SLM) serves as the sole actuator, controlled using optical detectors to correct beam pointing and, in principle, beam intensity. The phase modulation depth and spatial frequency of a phase grating displayed on the SLM are adaptively updated by selecting the grating corresponding to the required correction from a set of pre-computed candidate gratings. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-lwcz-k7d4-6a8912",
+      "date": "2026-12-21",
+      "title": "Implementation of an optomechanical orbital Beth oscillator at the microscale",
+      "authors": "Georgiy V. Tkachenko, Mangirdas Malinauskas, Saulius Juodkazis, Etienne Brasselet",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/lwcz-k7d4",
+      "url": "https://doi.org/10.1103/lwcz-k7d4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Beam Shaping & SLM"
+      ],
+      "glyph": "beam",
+      "summary": "Almost a century ago, Beth demonstrated the mechanical detection of spin angular momentum transfer from light to matter using the extreme torque sensitivity of a macroscopic torsion pendulum holding a waveplate acting as a polarization converter. Several decades later, Allen and coworkers proposed an orbital analogue of Beth’s experiment, predicting that light carrying orbital angular momentum should similarly exert a measurable torque when transmitted through a suspended spatial mode converter. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1088-2631-7990-aed198-2c02ba",
+      "date": "2026-12-21",
+      "title": "Wearable Microfluidic Electrochemical Sensors for Epidermal Biofluids: Device Design, Materials, and Fabrication",
+      "authors": "Heng Wang, Guodong Liu, Nan Zhao, Yumei Zhou, Qifeng Tan, 洪筱瑜, Lian Duan, Bowen Yao, Jieliang Zhao, Chaojiang Li",
+      "institutions": [
+        "Beijing Institute of Technology",
+        "Beijing University of Chinese Medicine",
+        "Jiangsu University of Technology"
+      ],
+      "journal": "International Journal of Extreme Manufacturing",
+      "doi": "10.1088/2631-7990/aed198",
+      "url": "https://doi.org/10.1088/2631-7990/aed198",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Selective Etching & Microfluidics",
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Sensing"
+      ],
+      "glyph": "etch",
+      "summary": "Continuous monitoring of epidermal biomarkers of sweat and interstitial fluid represents a transformative paradigm for personalized healthcare. Wearable microfluidic electrochemical sensors (WMES) enable real-time physiological tracking by precisely isolating trace biofluids and delivering fresh samples. Their long-term reliability and sensitivity depend on the cross-disciplinary integration of microfluidics and electrochemistry. This review examines the developments of WMES, highlighting the deep integration of biofluid management and electrochemical detection across structural design, materials, and fabrication. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-34899-d30e3a",
+      "date": "2026-12-21",
+      "title": "Integrated Amplification and Multicolor Frequency Conversion in Cr:ZnS and ZnS Waveguides",
+      "authors": "Alexander Rudenkov, Vladimir L. Kalashnikov, Christos Grivas, Evgeni Sorokin, Irina T. Sorokina",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.34899",
+      "url": "https://arxiv.org/abs/2612.34899",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Waveguides & Photonic Chips",
+        "Modeling & Simulation"
+      ],
+      "glyph": "waveguide",
+      "summary": "Laser-inscribed Cr2+:ZnS waveguides combine mid-infrared femtosecond amplification and nonlinear frequency conversion in a single guided-wave element. Experiments with 49-fs pulses near 2.316~μm yield up to 1.8~W of output power, with fundamental spectral broadening from 174 to 305~nm in a 34-mm guide and distinct second-, third-, and fourth-harmonic bands. Cascaded amplification and external nonlinear plates provide complementary spectral comparisons, while passive-guide transmission and transverse index measurements constrain the interpretation of the fabricated structures. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1002-lpor-72229-8d776a",
       "date": "2026-12-20",
       "title": "Programmable Metasurface for Amplitude‐Phase‐Independent Microwave Meta‐Printing and Synchronous Holography in Information Encryption (Laser Photonics Rev. 20(24)/2026)",
@@ -277,6 +534,56 @@
         "Beam Shaping & SLM"
       ],
       "glyph": "storage",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-31718-a24ff2",
+      "date": "2026-12-18",
+      "title": "Ultrafast laser-interface interaction as a mechanism of laser-induced damage and ablation of optical multilayers",
+      "authors": "Vitali E. Gruzdev, Kirill Baranov, Darya Kokovina",
+      "institutions": [
+        "ITMO University"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.31718",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Sources & Systems",
+        "Ceramics & Coatings"
+      ],
+      "glyph": "source",
+      "summary": "Laser-induced damage (LID) in multilayer optical coatings remains a primary bottleneck for ultrafast high-power laser systems. Although LID is traditionally attributed to isolated defects, anomalously high damage thresholds of rugate filters and formation of flat-bottom pits challenge this paradigm, suggesting that laser-interface interactions play a crucial role in LID initiation. We show that free-carrier generation, electron diffusion, charge separation, local electric-field buildup, and the Franz-Keldysh effect at a coating interface collectively transform the pristine interface into an absorbing layer few nanometers thick. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3791-70688-d81702",
+      "date": "2026-12-04",
+      "title": "Experimental Study on Process Windows and Threshold Behavior for Layer-Specific Laser Scribing of Perovskite Photovoltaic Modules",
+      "authors": "Pei Li, Haoran Sun, Yunguang Yang, Chengji Lu, Zhi Liao, Huan Zhang",
+      "institutions": [],
+      "journal": "Journal of Visualized Experiments",
+      "doi": "10.3791/70688",
+      "url": "https://doi.org/10.3791/70688",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Thin Films & 2D Materials",
+        "AI & Process Optimization",
+        "Perovskites & 2D",
+        "Energy & Batteries"
+      ],
+      "glyph": "film",
       "summary": "",
       "why": "",
       "pick": false,
@@ -377,8 +684,124 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-rinp-2026-108809-5aab31",
+      "date": "2026-12-01",
+      "title": "Origin of prompt optical emission of femtosecond laser filaments in nitrogen at different pressures",
+      "authors": "Mozhdeh Hooshyar, Kavin Wijesekara, Azer Yalin, Ciprian Dumitrache",
+      "institutions": [],
+      "journal": "Results in Physics",
+      "doi": "10.1016/j.rinp.2026.108809",
+      "url": "https://doi.org/10.1016/j.rinp.2026.108809",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Other Processing"
+      ],
+      "glyph": "pulse",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ceramint-2026-156097-d9ed16",
+      "date": "2026-12-01",
+      "title": "Liquid-Film-Assisted Femtosecond Laser Micro-welding of Fused Silica and 4H-SiC",
+      "authors": "Chenghao Zhang, Junwen Tang, Mengqi Lü, Hongxin Wu, Yanhui Chen, Shufang Li, Jianjun Cao, Quanzhong Zhao",
+      "institutions": [],
+      "journal": "Ceramics International",
+      "doi": "10.1016/j.ceramint.2026.156097",
+      "url": "https://doi.org/10.1016/j.ceramint.2026.156097",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Ultrafast Welding & Joining",
+        "Thin Films & 2D Materials",
+        "Glass & Silica"
+      ],
+      "glyph": "weld",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ceramint-2026-156033-0a5369",
+      "date": "2026-12-01",
+      "title": "Multi-objective optimization of laser slicing for 4H-SiC wafers based on response surface methodology",
+      "authors": "Linlin Che, Haoyu Fan, Xing Zhang, Yufeng Xue, Jiawei Wang, Yangyang Jia, Xiangang Xu, Xiufang Chen, Rongkun Wang, Muqing Zhang, Qiu Chen",
+      "institutions": [],
+      "journal": "Ceramics International",
+      "doi": "10.1016/j.ceramint.2026.156033",
+      "url": "https://doi.org/10.1016/j.ceramint.2026.156033",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Hard & Brittle Materials",
+        "SiC & Wide-Bandgap",
+        "Semiconductor & Packaging"
+      ],
+      "glyph": "dicing",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-carbon-2026-122468-564ad5",
+      "date": "2026-12-01",
+      "title": "Spatial Differentiation of BN Frameworks and Porous Fe3O4-Decorated Laser-Induced Graphene Domains for Broadband Microwave Absorption and Thermal Management",
+      "authors": "Zhiyuan Yang, Yanping Song, Nian Li, Wenjie Shao, Jun Kang, Na Hong, Shuai Han, Shihao Wang, Zhao Li, Zhuang Miao, Cui Liu, Min Xi, Shudong Zhang, Zhenyang Wang",
+      "institutions": [],
+      "journal": "Carbon",
+      "doi": "10.1016/j.carbon.2026.122468",
+      "url": "https://doi.org/10.1016/j.carbon.2026.122468",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Laser-Induced Graphene & Carbon",
+        "Perovskites & 2D",
+        "Thermal Management"
+      ],
+      "glyph": "carbon",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-addlet-2026-100437-79b99e",
+      "date": "2026-12-01",
+      "title": "Cyanoacrylate Vapor Deposition and Optical Scanning for Evaluation of Print Quality in Tomographic Volumetric Additive Manufacturing",
+      "authors": "Carl Sander Kruse, Jon Spangenberg, Morteza Alehosseini, Alireza Dolatshahi-Pirouz, Carsten Gundlach, Frieder Lucklum, Aminul Islam",
+      "institutions": [],
+      "journal": "Additive Manufacturing Letters",
+      "doi": "10.1016/j.addlet.2026.100437",
+      "url": "https://doi.org/10.1016/j.addlet.2026.100437",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Two-Photon Polymerization"
+      ],
+      "glyph": "tpp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
